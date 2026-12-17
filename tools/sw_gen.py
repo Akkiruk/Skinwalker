@@ -1499,7 +1499,7 @@ handle = lambda key, s: text(key, s).split(";")[0]
 write("ClassDescriptions/ClassDescriptions.lsx", "ClassDescriptions",
       '                <node id="ClassDescription">\n'
       + a("CharacterCreationPose", "guid", "0f07ec6e-4ef0-434e-9a51-1353260ccff8")
-      + f'                    <attribute id="Description" type="TranslatedString" handle="{handle("subdesc", "Skinwalkers take trophies from the beasts and monsters they kill: claws, jaws, hides, eyes, legs and hearts. Each long rest they choose which ones to wear, and fight with whatever those creatures had.")}" version="1"/>\n'
+      + f'                    <attribute id="Description" type="TranslatedString" handle="{handle("subdesc", "Skinwalkers take trophies from the beasts and monsters they kill: claws, jaws, hides, eyes, legs and hearts. Outside a fight they choose which ones to wear, and fight with whatever those creatures had.")}" version="1"/>\n'
       + f'                    <attribute id="DisplayName" type="TranslatedString" handle="{handle("subname", "Skinwalker")}" version="1"/>\n'
       + a("LearningStrategy", "uint8", 1) + a("Name", "FixedString", "Skinwalker") + a("ParentGuid", "guid", RANGER)
       + a("PrimaryAbility", "uint8", 2) + a("ProgressionTableUUID", "guid", TABLE)
