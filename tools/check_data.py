@@ -132,9 +132,10 @@ for name, fields in ours.items():
         if other != name:
             bad.append(f"{other} and {name} are both called {shown}")
 
-kb = sqlite3.connect(KB)
+# the stats kb and the unpacked game stats only exist on the PC this is built on, elsewhere skip those checks
+kb = sqlite3.connect(KB) if os.path.exists(KB) else None
 def known(name):
-    return name in ours or kb.execute("select 1 from stats_content where c0=?", (name,)).fetchone()
+    return name in ours or kb is None or kb.execute("select 1 from stats_content where c0=?", (name,)).fetchone()
 bad += [f"{who}.UseCosts: no resource {name}" for who, name in costs if name not in resources]
 for who, field, name in refs:
     # status groups (RemoveStatus(SG_Poisoned)) aren't stats entries
