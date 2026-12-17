@@ -12,10 +12,10 @@ def uid(key):
     return str(uuid.uuid5(NS, key))
 
 loca = {}
-def text(key, s):
-    h = "h" + uid("loca:" + key).replace("-", "g")
-    loca[h] = s
-    return h + ";1"
+def text(key, value):
+    loca_handle = "h" + uid("loca:" + key).replace("-", "g")
+    loca[loca_handle] = value
+    return loca_handle + ";1"
 
 SLOTS = ["Claws", "Jaws", "Hide", "Senses", "Legs", "Heart"]
 SAVE_STR = "not SavingThrow(Ability.Strength, SourceSpellDC())"
@@ -32,8 +32,8 @@ BLINDSIGHT = "Tag(BLINDSIGHT);StatusImmunity(SG_Blinded);DarkvisionRangeMin(3)"
 # aura cut down to N m (SW_BLINDSIGHT_N), and the poltergeists in Jannath's estate drop theirs on its reveal too
 REVEAL = "invisible enemies within {}m make a Dexterity save or are revealed"
 
-def upfirst(s):
-    return s[:1].upper() + s[1:]
+def upfirst(phrase):
+    return phrase[:1].upper() + phrase[1:]
 SEE_DARK = "DarkvisionRangeMin(24)"
 # vanilla Devil's Sight minus its character light. IgnoreSurfaceCover has no range, so it can't stop at 12m
 DEVILS_SIGHT = "DarkvisionRangeMin(12);StatusImmunity(BLINDED_DARKNESS);IgnoreSurfaceCover(SurfaceDarknessCloud)"
@@ -64,9 +64,9 @@ ONE_RIDER = "Only your first claw, bite or Barbed Shots hit each turn carries it
 
 # bonus rider dice go through a hidden status so a save in front of them is only rolled once
 extra_dice = set()
-def extra(die, dmg):
-    extra_dice.add((die, dmg))
-    return f"ApplyStatus(SW_EXTRA_{dmg}_{die},100,0)"
+def extra(die, damage_type):
+    extra_dice.add((die, damage_type))
+    return f"ApplyStatus(SW_EXTRA_{damage_type}_{die},100,0)"
 
 # one row per trophy. adding a trophy = adding a row here (plus TROPHIES.md).
 # creatures are character stats names; Lua walks the stats "using" chain until one matches.
@@ -386,8 +386,8 @@ TROPHIES = [
     dict(id="SpellSnack", name="Spell Snack", slot="Heart", creatures=["Gremishka"], tag="MONSTROSITY",
          passive={"Properties": "OncePerTurn", "StatsFunctorContext": "OnDamaged",
                   "Conditions": "IsSpell() and Enemy() and HasActionResource('SW_HeartCharge',1,0,false,false,context.Target)",
-                  "StatsFunctors": ";".join(f"IF(SpellPowerLevelEqualTo({n})):ApplyStatus(SW_SPELL_SNACK_{n},100,-1)"
-                                            for n in range(1, 10))},
+                  "StatsFunctors": ";".join(f"IF(SpellPowerLevelEqualTo({level})):ApplyStatus(SW_SPELL_SNACK_{level},100,-1)"
+                                            for level in range(1, 10))},
          desc="Once per short rest, when an enemy's spell damages you, you gain temporary hit points equal to 3 times its level."),
     dict(id="ArcaneHide", name="Arcane Hide", slot="Hide", creatures=["Gremishka"], tag="MONSTROSITY",
          boosts="Resistance(Force,Resistant)", desc="You resist Force damage."),
@@ -544,8 +544,8 @@ BOSS_ONLY = ["WYR_Alioramus_Female", "LOW_DevilsFee_Minotaur", "HookHorror_boss"
 ICONS = json.load(open(os.path.join(os.path.dirname(__file__), "trophy_icons.json"), encoding="utf-8"))
 SLOT_ICONS = {"Claws": "Action_Bear_Claws", "Jaws": "Action_Wolf_Bite", "Hide": "Spell_Abjuration_Stoneskin",
               "Senses": "PassiveFeature_Darkvision", "Legs": "Action_Jump", "Heart": "Spell_Conjuration_MistyStep"}
-for t in TROPHIES:
-    t["icon"] = ICONS.get(t["name"], SLOT_ICONS[t["slot"]])
+for trophy in TROPHIES:
+    trophy["icon"] = ICONS.get(trophy["name"], SLOT_ICONS[trophy["slot"]])
 
 # looks and sounds, all lifted from the vanilla spell named next to each. a creature's own animation
 # T-poses on a humanoid, so the animation comes from something a player rig can play
@@ -609,7 +609,7 @@ FX = {
 }
 
 copies = {}  # spells that are another spell with a new name and icon (Rothe Charge), for the duplicate check
-def entry(name, typ, fields, using=None):
+def entry(name, entry_type, fields, using=None):
     if using and set(fields) <= {"DisplayName", "Description", "Icon"}:
         copies[name] = using
     if name.startswith("Target_SW_Claws_"):
@@ -617,147 +617,153 @@ def entry(name, typ, fields, using=None):
     elif name.startswith("Target_SW_Bite_"):
         fields = {**BITE_FX, **fields}
     fields = {**fields, **FX.get(name, {})}
-    s = f'new entry "{name}"\ntype "{typ}"\n'
+    block = f'new entry "{name}"\ntype "{entry_type}"\n'
     if using:
-        s += f'using "{using}"\n'
-    for k, v in fields.items():
-        s += f'data "{k}" "{v}"\n'
-    return s + "\n"
+        block += f'using "{using}"\n'
+    for field, value in fields.items():
+        block += f'data "{field}" "{value}"\n'
+    return block + "\n"
 
 passives, targets, shouts, projectiles, rushes, statuses, interrupts, teleports, zones = [], [], [], [], [], [], [], [], []
 
-def tally(dmg):
-    return "".join(f";IF(HasPassive('SW_Tally_{n}',context.Source)):DealDamage({n},{dmg},Magical)" for n in (1, 2, 3))
+def tally(damage_type):
+    return "".join(f";IF(HasPassive('SW_Tally_{tier}',context.Source)):DealDamage({tier},{damage_type},Magical)"
+                   for tier in (1, 2, 3))
 
 PREDATOR = "HasPassive('SW_PerfectPredator',context.Source)"
 MONK_DEX = "HasPassive('MartialArts_DextrousUnarmedAttacks',context.Source)"
 HEART_LINE = "Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15."
 BEAST = "HasStatus('SW_BEAST',context.Source)"
 
-def bigger(die):
-    return min(die + 2, 12)
+def bigger(sides):
+    return min(sides + 2, 12)
 
 # the trophy's die in four flavours: Become the Beast adds a die, Perfect Predator steps it up one size.
 # done in stats rather than Lua so the hit needs no guessing which damage event is the dice one
-def trophy_damage(die, dmg, mod="+UnarmedMeleeAbilityModifier", only=None):
+def trophy_damage(die, damage_type, modifier="+UnarmedMeleeAbilityModifier", only=None):
     size = int(die.split("d")[1])
-    out = []
-    for pp in (False, True):
-        if pp and size == 12:
+    parts = []
+    for predator in (False, True):
+        if predator and size == 12:
             continue
         for beast in (False, True):
-            conds = [only] if only else []
+            conditions = [only] if only else []
             if size < 12:
-                conds.append(PREDATOR if pp else f"not {PREDATOR}")
-            conds.append(BEAST if beast else f"not {BEAST}")
-            n, d = (2 if beast else 1), (bigger(size) if pp else size)
-            out.append(f"IF({' and '.join(conds)}):DealDamage({n}d{d}{mod},{dmg},Magical)")
-    return ";".join(out)
+                conditions.append(PREDATOR if predator else f"not {PREDATOR}")
+            conditions.append(BEAST if beast else f"not {BEAST}")
+            dice, sides = (2 if beast else 1), (bigger(size) if predator else size)
+            parts.append(f"IF({' and '.join(conditions)}):DealDamage({dice}d{sides}{modifier},{damage_type},Magical)")
+    return ";".join(parts)
 
 # popup line for claws/jaws, e.g. "1d8 slashing, Str save or shoved 3m away"
 SAVE_SHORT = {"Strength": "Str", "Constitution": "Con", "Dexterity": "Dex", "Wisdom": "Wis"}
-def hit_line(t):
-    s = re.sub(r"The target makes a (\w+) save or (is |starts )?",
-               lambda m: SAVE_SHORT[m.group(1)] + " save or ", t["rider"][2]).rstrip(".")
-    if s[:3] not in SAVE_SHORT.values():
-        s = s[0].lower() + s[1:]
-    plus = " + unarmed" if t["slot"] == "Claws" else ""
-    if "bonus" in t:
-        plus += " " + t["bonus"][3]
-    return f"{t['die']} {t['dmg'].lower()}{plus}, {s}"
+def hit_line(trophy):
+    line = re.sub(r"The target makes a (\w+) save or (is |starts )?",
+                  lambda match: SAVE_SHORT[match.group(1)] + " save or ", trophy["rider"][2]).rstrip(".")
+    if line[:3] not in SAVE_SHORT.values():
+        line = line[0].lower() + line[1:]
+    plus = " + unarmed" if trophy["slot"] == "Claws" else ""
+    if "bonus" in trophy:
+        plus += " " + trophy["bonus"][3]
+    return f"{trophy['die']} {trophy['dmg'].lower()}{plus}, {line}"
 
-for t in TROPHIES:
-    desc = t.get("desc", "")
-    boosts = t.get("boosts", "")
-    extra = {}
-    if t["slot"] in ("Claws", "Jaws"):
-        cond, fun, rtext = t["rider"]
-        t["hit"] = text("T" + t["id"] + ":hit", hit_line(t)).split(";")[0]
-        rtext += " " + ONE_RIDER
-        if "bonus" in t:
-            rtext = t["bonus"][2] + " " + rtext
-        sid = ("Target_SW_Claws_" if t["slot"] == "Claws" else "Target_SW_Bite_") + t["id"]
+for trophy in TROPHIES:
+    desc = trophy.get("desc", "")
+    boosts = trophy.get("boosts", "")
+    extra_fields = {}
+    if trophy["slot"] in ("Claws", "Jaws"):
+        rider_cond, rider_effect, rider_text = trophy["rider"]
+        trophy["hit"] = text("T" + trophy["id"] + ":hit", hit_line(trophy)).split(";")[0]
+        rider_text += " " + ONE_RIDER
+        if "bonus" in trophy:
+            rider_text = trophy["bonus"][2] + " " + rider_text
+        spell_id = ("Target_SW_Claws_" if trophy["slot"] == "Claws" else "Target_SW_Bite_") + trophy["id"]
         # the roll is an unarmed one, so Str. top it up to Dex for this spell only (vanilla Rend the Blasphemous does
         # the same). a monk's martial arts already rolls with Dex, MonkWeaponAttackOverride itself leaked to staves
-        boosts = (f"UnlockSpell({sid});IF(SpellId('{sid}') and not {MONK_DEX}):"
+        boosts = (f"UnlockSpell({spell_id});IF(SpellId('{spell_id}') and not {MONK_DEX}):"
                   f"RollBonus(Attack,max(0,DexterityModifier-StrengthModifier))")
-        if t.get("boosts"):
-            boosts += ";" + t["boosts"]
-        if t["slot"] == "Claws":
+        if trophy.get("boosts"):
+            boosts += ";" + trophy["boosts"]
+        if trophy["slot"] == "Claws":
             # the die sits on top of the game's own UnarmedDamage, so whatever boosts unarmed attacks (Iron Fist,
             # CharacterUnarmedDamage gloves, tavern brawler) boosts claws too. UnarmedDamage is 1 + Str but never
             # under 1, so the top-up is Dex minus whatever Str it already counted (a flat 0 when Str is better)
-            hit = f"DealDamage({t['die']},{t['dmg']});DealDamage(UnarmedDamage,{t['dmg']})"
-            topup = "max(0,DexterityModifier-max(StrengthModifier,0))"
-            success = (trophy_damage(t["die"], t["dmg"], "") + f";DealDamage(UnarmedDamage,{t['dmg']},Magical)"
-                       + f";IF(not {MONK_DEX}):DealDamage({topup},{t['dmg']},Magical)")
+            hit_damage = f"DealDamage({trophy['die']},{trophy['dmg']});DealDamage(UnarmedDamage,{trophy['dmg']})"
+            dex_topup = "max(0,DexterityModifier-max(StrengthModifier,0))"
+            success = (trophy_damage(trophy["die"], trophy["dmg"], "")
+                       + f";DealDamage(UnarmedDamage,{trophy['dmg']},Magical)"
+                       + f";IF(not {MONK_DEX}):DealDamage({dex_topup},{trophy['dmg']},Magical)")
             desc = (f"Claw an enemy for [1] on top of your unarmed strike damage. Claws are unarmed attacks, so gear "
                     f"and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or "
-                    f"Dexterity, whichever is higher. Not while holding a shield. {rtext}")
+                    f"Dexterity, whichever is higher. Not while holding a shield. {rider_text}")
             # the designer's nerf: claws and a shield together got a ranger to AC 26
             fields = {"UseCosts": "ActionPoint:1", "RequirementConditions": "not HasShieldEquipped(context.Source)"}
-            if "reach" in t:
-                fields["TargetRadius"] = str(t["reach"])
+            if "reach" in trophy:
+                fields["TargetRadius"] = str(trophy["reach"])
         else:
-            mod = "+max(StrengthModifier,DexterityModifier)"
-            hit = f"DealDamage({t['die']}{mod},{t['dmg']})"
-            success = trophy_damage(t["die"], t["dmg"], mod)
+            modifier = "+max(StrengthModifier,DexterityModifier)"
+            hit_damage = f"DealDamage({trophy['die']}{modifier},{trophy['dmg']})"
+            success = trophy_damage(trophy["die"], trophy["dmg"], modifier)
             desc = (f"After you hit with a melee attack, you can bite as a bonus action for [1]. "
-                    f"Uses Strength or Dexterity, whichever is higher. {rtext}")
+                    f"Uses Strength or Dexterity, whichever is higher. {rider_text}")
             fields = {"UseCosts": "BonusActionPoint:1", "RequirementConditions": "HasStatus('SW_JAWS_READY')",
                       "SpellProperties": "RemoveStatus(SELF,SW_JAWS_READY)"}
-            extra = {"StatsFunctorContext": "OnDamage",
-                     "Conditions": f"IsMeleeAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not SpellId('{sid}')",
-                     "StatsFunctors": "ApplyStatus(SELF,SW_JAWS_READY,100,1)"}
-        success += tally(t["dmg"])
-        if "bonus" in t:
-            success += f";IF({t['bonus'][0]}):{t['bonus'][1]}"
-        free = rider_free(t["slot"])
-        success += f";IF({free} and {cond}):{fun}" if cond else f";IF({free}):{fun}"
+            extra_fields = {"StatsFunctorContext": "OnDamage",
+                            "Conditions": f"IsMeleeAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not SpellId('{spell_id}')",
+                            "StatsFunctors": "ApplyStatus(SELF,SW_JAWS_READY,100,1)"}
+        success += tally(trophy["dmg"])
+        if "bonus" in trophy:
+            success += f";IF({trophy['bonus'][0]}):{trophy['bonus'][1]}"
+        rider_check = rider_free(trophy["slot"])
+        success += (f";IF({rider_check} and {rider_cond}):{rider_effect}" if rider_cond
+                    else f";IF({rider_check}):{rider_effect}")
         success += f";{RIDER_MARK}"
-        targets.append(entry(sid, "SpellData", {
-            "DisplayName": text(sid, t["name"]), "Description": text(sid + ":d", desc.replace("[1]", "[1] (magical)")),
-            "DescriptionParams": hit, "Icon": t["icon"], "SpellSuccess": success, "TooltipDamageList": hit,
-            "DamageType": t["dmg"], **fields}, using="Target_UnarmedAttack"))
+        targets.append(entry(spell_id, "SpellData", {
+            "DisplayName": text(spell_id, trophy["name"]),
+            "Description": text(spell_id + ":d", desc.replace("[1]", "[1] (magical)")),
+            "DescriptionParams": hit_damage, "Icon": trophy["icon"], "SpellSuccess": success, "TooltipDamageList": hit_damage,
+            "DamageType": trophy["dmg"], **fields}, using="Target_UnarmedAttack"))
         # the passive's text has no damage param, the hit line shows the die
         desc = (desc.replace("Claw an enemy for [1] on top of your unarmed strike damage. ",
                              "Your claws add their die on top of your unarmed strike damage. ")
                 .replace(" for [1]", ""))
-        if "also" in t:
-            desc += " " + t["also"]
-    elif "spell" in t:
-        boosts = ";".join(b for b in (f"UnlockSpell({t['spell']})", boosts) if b)
-    elif "interrupt" in t:
-        boosts = f"UnlockInterrupt({t['interrupt']})"
-    if t["slot"] == "Heart" and t.get("charge", True):
-        boosts = ";".join(b for b in (boosts, "ActionResource(SW_HeartCharge,1,0)") if b)
+        if "also" in trophy:
+            desc += " " + trophy["also"]
+    elif "spell" in trophy:
+        boosts = ";".join(part for part in (f"UnlockSpell({trophy['spell']})", boosts) if part)
+    elif "interrupt" in trophy:
+        boosts = f"UnlockInterrupt({trophy['interrupt']})"
+    if trophy["slot"] == "Heart" and trophy.get("charge", True):
+        boosts = ";".join(part for part in (boosts, "ActionResource(SW_HeartCharge,1,0)") if part)
         # charges scale with level now (Server.lua adds the extra ones), so every heart says it the same way
         desc = desc.replace(", once per short rest.", ".").replace(" Once per short rest.", "")
         if desc.startswith("Once per short rest, "):
             desc = desc[21].upper() + desc[22:]
         desc += " " + HEART_LINE
-    extra = {**extra, **t.get("passive", {})}
-    assert ("Tag(BLINDSIGHT)" in boosts) == ("sight" in t), t["id"] + ": blindsight without a reveal aura, or the other way"
-    if "sight" in t:
-        t["aura"] = f"SW_BLINDSIGHT_{t['sight']}"
-    if "aura" in t:
+    extra_fields = {**extra_fields, **trophy.get("passive", {})}
+    assert ("Tag(BLINDSIGHT)" in boosts) == ("sight" in trophy), \
+        trophy["id"] + ": blindsight without a reveal aura, or the other way"
+    if "sight" in trophy:
+        trophy["aura"] = f"SW_BLINDSIGHT_{trophy['sight']}"
+    if "aura" in trophy:
         # Lua puts it on when the trophy goes on and takes it off again. this is the backstop after a death or a rest
-        assert not t.get("passive"), t["id"] + ": the aura backstop would replace its passive"
-        extra = {"StatsFunctorContext": "OnCreate;OnTurn;OnCombatStarted;OnShortRest;OnLongRest",
-                 "Conditions": f"not HasStatus('{t['aura']}',context.Source)",
-                 "StatsFunctors": f"ApplyStatus(SELF,{t['aura']},100,-1)"}
+        assert not trophy.get("passive"), trophy["id"] + ": the aura backstop would replace its passive"
+        extra_fields = {"StatsFunctorContext": "OnCreate;OnTurn;OnCombatStarted;OnShortRest;OnLongRest",
+                        "Conditions": f"not HasStatus('{trophy['aura']}',context.Source)",
+                        "StatsFunctors": f"ApplyStatus(SELF,{trophy['aura']},100,-1)"}
     if boosts.split(";")[0] == "AC(1)":
         boosts += f";IF({PREDATOR}):AC(1)"
         desc = desc.replace("+1 Armour Class.", "+1 Armour Class (+2 with Perfect Predator).")
-    passives.append(entry("SW_T_" + t["id"], "PassiveData", {
-        "DisplayName": text("T" + t["id"], t["name"]), "Description": text("T" + t["id"] + ":d", desc),
-        "Icon": t["icon"], "Boosts": boosts, **extra}))
+    passives.append(entry("SW_T_" + trophy["id"], "PassiveData", {
+        "DisplayName": text("T" + trophy["id"], trophy["name"]), "Description": text("T" + trophy["id"] + ":d", desc),
+        "Icon": trophy["icon"], "Boosts": boosts, **extra_fields}))
     # picked at First Hunt or Hunter's Memory, Lua moves it into the rack
-    if not t.get("boss") or t.get("oldpick"):
-        passives.append(entry("SW_Start_" + t["id"], "PassiveData", {
-            "DisplayName": text("S" + t["id"], t["name"]),
-            "Description": text("S" + t["id"] + ":d", f"Add {t['name']} to your trophy rack ({t['slot']}). {desc}"),
-            "Icon": t["icon"], "Properties": "Highlighted"}))
+    if not trophy.get("boss") or trophy.get("oldpick"):
+        passives.append(entry("SW_Start_" + trophy["id"], "PassiveData", {
+            "DisplayName": text("S" + trophy["id"], trophy["name"]),
+            "Description": text("S" + trophy["id"] + ":d",
+                                f"Add {trophy['name']} to your trophy rack ({trophy['slot']}). {desc}"),
+            "Icon": trophy["icon"], "Properties": "Highlighted"}))
 
 statuses.append(entry("SW_JAWS_READY", "StatusData", {
     "StatusType": "BOOST", "DisplayName": text("jawsready", "Jaws Ready"),
@@ -927,10 +933,10 @@ statuses.append(entry("SW_FLEE", "StatusData", {
 statuses.append(entry("SW_BLOOD_BITE", "StatusData", {
     "StatusType": "BOOST", "DisplayName": text("TBloodBite", "Blood Bite"), "OnApplyFunctors": "RegainHitPoints(1)",
     "StatusPropertyFlags": "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"}))
-for die, dmg in sorted(extra_dice):
-    statuses.append(entry(f"SW_EXTRA_{dmg}_{die}", "StatusData", {
-        "StatusType": "BOOST", "DisplayName": text(f"extra{dmg}{die}", f"+{die} {dmg.lower()}"),
-        "OnApplyFunctors": trophy_damage(die, dmg, mod=""),
+for die, damage_type in sorted(extra_dice):
+    statuses.append(entry(f"SW_EXTRA_{damage_type}_{die}", "StatusData", {
+        "StatusType": "BOOST", "DisplayName": text(f"extra{damage_type}{die}", f"+{die} {damage_type.lower()}"),
+        "OnApplyFunctors": trophy_damage(die, damage_type, modifier=""),
         "StatusPropertyFlags": "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"}))
 
 # stage 4b spells and statuses
@@ -1053,11 +1059,11 @@ statuses.append(entry("SW_DISGUISED", "StatusData", {
     "Boosts": "Invisibility();DetectDisturbancesBlock(true);DamageBonus(2d6)",
     "RemoveEvents": "OnAttack;OnSpellCast"}, using="INVISIBLE"))
 # temp hp has to be a TemporaryHP boost on a status like vanilla False Life, GainTemporaryHitPoints did nothing
-for n in range(1, 10):
-    statuses.append(entry(f"SW_SPELL_SNACK_{n}", "StatusData", {
+for spell_level in range(1, 10):
+    statuses.append(entry(f"SW_SPELL_SNACK_{spell_level}", "StatusData", {
         "StatusType": "BOOST", "DisplayName": text("TSpellSnack", "Spell Snack"),
         "Description": text("spellsnack:d", "Fed on a spell: temporary hit points."), "Icon": ICONS["Spell Snack"],
-        "StackId": "SW_SPELL_SNACK", "Boosts": f"TemporaryHP({3 * n})",
+        "StackId": "SW_SPELL_SNACK", "Boosts": f"TemporaryHP({3 * spell_level})",
         "OnApplyFunctors": "UseActionResource(SW_HeartCharge,1)"}))
 projectiles.append(entry("Projectile_SW_VenomSpit", "SpellData", {
     "DisplayName": text("venomspit", "Venom Spit"),
@@ -1135,8 +1141,9 @@ statuses.append(entry("SW_TALONS_REND", "StatusData", {
     "StatusPropertyFlags": "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"}))
 
 # new bosses. each one built on the creature's own spell or status, with a player pose where the creature's would T-pose
-ALL_BUT_PSYCHIC = ";".join(f"Resistance({d},Resistant)" for d in ("Acid", "Bludgeoning", "Cold", "Fire", "Force", "Lightning",
-                                                                   "Necrotic", "Piercing", "Poison", "Radiant", "Slashing", "Thunder"))
+ALL_BUT_PSYCHIC = ";".join(f"Resistance({damage},Resistant)" for damage in ("Acid", "Bludgeoning", "Cold", "Fire", "Force",
+                                                                             "Lightning", "Necrotic", "Piercing", "Poison",
+                                                                             "Radiant", "Slashing", "Thunder"))
 shouts.append(entry("Shout_SW_FrenzyMusk", "SpellData", {
     "DisplayName": text("frenzymusk", "Frenzy Musk"),
     "Description": text("frenzymusk:d", "Drench yourself in the Colossa's musk and go into a frenzy: you resist all damage "
@@ -1198,7 +1205,7 @@ statuses.append(entry("SW_SHADOW_VEIL", "StatusData", {
     "RemoveEvents": "OnObscurityChanged;OnMove"}, using="SHADOWVEIL_MASTIFF"))
 # vanilla SEE_INVISIBILITY's aura with a shorter reach. written out instead of using= so the 9m and its AI helper
 # status don't come along
-for reach in sorted({t["sight"] for t in TROPHIES if "sight" in t}):
+for reach in sorted({trophy["sight"] for trophy in TROPHIES if "sight" in trophy}):
     statuses.append(entry(f"SW_BLINDSIGHT_{reach}", "StatusData", {
         "StatusType": "BOOST", "DisplayName": text("blindsight", "Blindsight"),
         "Description": text(f"blindsight{reach}:d", upfirst(REVEAL.format(reach)) + "."),
@@ -1308,7 +1315,7 @@ targets.append(entry(EYE_RAY, "SpellData", {
     "DisplayName": text("eyeray", "Eye Ray"),
     "Description": text("eyeray:d", "Fire one of a spectator's eye rays at a creature within 18m: paralyze, fear or wound it."),
     "Icon": ICONS["Eye Ray"], "UseCosts": "ActionPoint:1;" + HEART, "SpellContainerID": "", "SpellFlags": RAY_FLAGS,
-    "ContainerSpells": ";".join(f"{EYE_RAY}_{r[0]}" for r in RAYS)}, using=f"{EYE_RAY}_Paralyze"))
+    "ContainerSpells": ";".join(f"{EYE_RAY}_{ray[0]}" for ray in RAYS)}, using=f"{EYE_RAY}_Paralyze"))
 # vanilla eldritch strike's trick: the save penalty only counts against whoever put it on
 statuses.append(entry("SW_GAZED", "StatusData", {
     "StatusType": "BOOST", "DisplayName": text("gazed", "Gazed"),
@@ -1390,120 +1397,123 @@ FEATURES = [
      "You add 1d4 to saving throws against creatures of a type you wear a trophy from (beasts, monstrosities, "
      "fiends...)."),
 ]
-for pid, name, icon, desc in FEATURES:
-    passives.append(entry(pid, "PassiveData", {"DisplayName": text(pid, name), "Description": text(pid + ":d", desc),
-                                               "Icon": icon, "Properties": "Highlighted"}))
+for passive_id, name, icon, desc in FEATURES:
+    passives.append(entry(passive_id, "PassiveData", {"DisplayName": text(passive_id, name),
+                                                      "Description": text(passive_id + ":d", desc),
+                                                      "Icon": icon, "Properties": "Highlighted"}))
 # vanilla's fighter 11 third attack, only started by a claw. the queue priorities sort it out with the ranger's own
 # ExtraAttack the same way they do for a fighter
 # split in two, check_data caps an "or" chain at 10 (a long one hung the menu load). only one claw matches a cast,
 # and the second EXTRA_ATTACK_2 is skipped by vanilla's own HasAnyExtraAttack() check
-claws = [f"SpellId('Target_SW_Claws_{t['id']}')" for t in TROPHIES if t["slot"] == "Claws"]
+claws = [f"SpellId('Target_SW_Claws_{trophy['id']}')" for trophy in TROPHIES if trophy["slot"] == "Claws"]
 FLURRY = ["SW_FeralFlurry", "SW_FeralFlurry_2"]
 # a third passive would need a new progression row, and level 11+ saves never get it. so the two just grow
 half = (len(claws) + 1) // 2
-for n, pid in enumerate(FLURRY):
-    chunk = " or ".join(claws[n * half:(n + 1) * half])
+for index, passive_id in enumerate(FLURRY):
+    chunk = " or ".join(claws[index * half:(index + 1) * half])
     fields = {"Conditions": "not HasPassive('ExtraAttack_3',context.Source) and ((context.HasContextFlag(StatsFunctorContext.OnCast) "
               f"and ({chunk}) and HasUseCosts('ActionPoint', true) and not Tagged('EXTRA_ATTACK_BLOCKED',context.Source) "
               "and TurnBased(context.Source)) or (context.HasContextFlag(StatsFunctorContext.OnStatusApplied) "
               "and StatusId('EXTRA_ATTACK_2_Q')))"}
-    if n == 0:
+    if index == 0:
         fields.update({"DisplayName": text("SW_FeralFlurry", "Feral Flurry"), "Icon": "PassiveFeature_ExtraAttack",
                        "Description": text("SW_FeralFlurry:d",
                                            "When you attack with your claws, you can attack three times instead of twice.")})
     else:
         fields["Properties"] = "IsHidden"
-    passives.append(entry(pid, "PassiveData", fields, using="ExtraAttack_2"))
+    passives.append(entry(passive_id, "PassiveData", fields, using="ExtraAttack_2"))
 # 10 claws a passive plus the one "or" around them is check_data's limit
 assert half <= 10, "more claws than the two flurry passives cover"
 # the extra charges, Server.lua puts them on while a heart with charges is worn
-for n in (1, 2, 3):
-    passives.append(entry(f"SW_HeartExtra_{n}", "PassiveData", {"Properties": "IsHidden",
-                                                                 "Boosts": "ActionResource(SW_HeartCharge,1,0)"}))
-for n in (1, 2, 3):
-    passives.append(entry(f"SW_Tally_{n}", "PassiveData", {"DisplayName": text(f"tally{n}", f"Hunter's Tally: +{n}"),
-        "Description": text(f"tally{n}:d", f"Your claw and bite attacks get +{n} to hit and +{n} damage."),
-        "Icon": "PassiveFeature_FavoredEnemy_BountyHunter", "Boosts": f"RollBonus(MeleeUnarmedAttack,{n})"}))
-TYPES = sorted({t["tag"] for t in TROPHIES})
+for number in (1, 2, 3):
+    passives.append(entry(f"SW_HeartExtra_{number}", "PassiveData", {"Properties": "IsHidden",
+                                                                      "Boosts": "ActionResource(SW_HeartCharge,1,0)"}))
+for tier in (1, 2, 3):
+    passives.append(entry(f"SW_Tally_{tier}", "PassiveData", {"DisplayName": text(f"tally{tier}", f"Hunter's Tally: +{tier}"),
+        "Description": text(f"tally{tier}:d", f"Your claw and bite attacks get +{tier} to hit and +{tier} damage."),
+        "Icon": "PassiveFeature_FavoredEnemy_BountyHunter", "Boosts": f"RollBonus(MeleeUnarmedAttack,{tier})"}))
+TYPES = sorted({trophy["tag"] for trophy in TROPHIES})
 for tag in TYPES:
     passives.append(entry(f"SW_Know_{tag}", "PassiveData", {"DisplayName": text("know" + tag, "Know Your Prey"),
         "Properties": "IsHidden", "Boosts": f"IF(Tagged('{tag}',context.Source)):RollBonus(SavingThrow,1d4)"}))
 
 # one small passive per rider. a single passive OR-ing all of them froze the game's stats load for minutes
 barbed = []
-for t in TROPHIES:
-    if not t.get("rider"):
+for trophy in TROPHIES:
+    if not trophy.get("rider"):
         continue
-    cond, fun, _ = t["rider"]
-    pid = f"SW_Barbed_{t['id']}"
-    barbed.append(pid)
-    free = rider_free(t["slot"])
-    passives.append(entry(pid, "PassiveData", {"DisplayName": text("SW_BarbedShots", "Barbed Shots"),
+    rider_cond, rider_effect, _ = trophy["rider"]
+    passive_id = f"SW_Barbed_{trophy['id']}"
+    barbed.append(passive_id)
+    rider_check = rider_free(trophy["slot"])
+    passives.append(entry(passive_id, "PassiveData", {"DisplayName": text("SW_BarbedShots", "Barbed Shots"),
         "Properties": "IsHidden;OncePerTurn", "StatsFunctorContext": "OnDamage",
         "Conditions": f"IsRangedWeaponAttack() and HasDamageEffectFlag(DamageFlags.Hit) and "
-                      f"HasPassive('SW_T_{t['id']}',context.Source) and {free}",
+                      f"HasPassive('SW_T_{trophy['id']}',context.Source) and {rider_check}",
         # checked again here in case claws and jaws both pass the condition on the same arrow
-        "StatsFunctors": (f"IF({free} and {cond}):{fun}" if cond else f"IF({free}):{fun}")
+        "StatsFunctors": (f"IF({rider_check} and {rider_cond}):{rider_effect}" if rider_cond
+                          else f"IF({rider_check}):{rider_effect}")
                          + f";{RIDER_MARK}"}))
 
 # designer's rule (2026-12-16): every creature needs at least one trophy of its own. shared plain ones are fine.
 # two rows that do the same thing ("same as Boar Charge") count as shared. creatures whose rows nest inside
 # another's (owlbear and mother owlbear, dog and mastiff) are one animal here
-def effect_of(t):
-    if t["slot"] in ("Claws", "Jaws"):
-        return (t["slot"], t["die"], t["dmg"], t["rider"][:2], t.get("bonus", ())[:2], t.get("reach"))
-    spell = t.get("spell")
+def effect_of(trophy):
+    if trophy["slot"] in ("Claws", "Jaws"):
+        return (trophy["slot"], trophy["die"], trophy["dmg"], trophy["rider"][:2], trophy.get("bonus", ())[:2],
+                trophy.get("reach"))
+    spell = trophy.get("spell")
     while spell in copies:
         spell = copies[spell]
-    return (t["slot"], t.get("boosts", ""), spell, t.get("interrupt"), json.dumps(t.get("passive"), sort_keys=True),
-            t.get("aura"))
+    return (trophy["slot"], trophy.get("boosts", ""), spell, trophy.get("interrupt"),
+            json.dumps(trophy.get("passive"), sort_keys=True), trophy.get("aura"))
 same = {}
-for t in TROPHIES:
-    same.setdefault(effect_of(t), []).append(t["id"])
+for trophy in TROPHIES:
+    same.setdefault(effect_of(trophy), []).append(trophy["id"])
 rows_of = {}
-for t in TROPHIES:
-    for c in t["creatures"]:
-        rows_of.setdefault(c, set()).add(t["id"])
-def kin(a, b):
-    return rows_of[a] <= rows_of[b] or rows_of[b] <= rows_of[a]
+for trophy in TROPHIES:
+    for creature in trophy["creatures"]:
+        rows_of.setdefault(creature, set()).add(trophy["id"])
+def kin(first, second):
+    return rows_of[first] <= rows_of[second] or rows_of[second] <= rows_of[first]
 plain = []
-for creature, ids in sorted(rows_of.items()):
-    own = [t for t in TROPHIES if t["id"] in ids and len(same[effect_of(t)]) == 1
-           and all(kin(creature, other) for other in t["creatures"])]
+for creature, trophy_ids in sorted(rows_of.items()):
+    own = [trophy for trophy in TROPHIES if trophy["id"] in trophy_ids and len(same[effect_of(trophy)]) == 1
+           and all(kin(creature, other) for other in trophy["creatures"])]
     if not own:
         plain.append(creature)
 if plain:
     sys.exit("no trophy of its own (every one is shared or a copy): " + ", ".join(plain))
 
-pub = os.path.join(root, "Public", FOLDER)
-data = os.path.join(pub, "Stats", "Generated", "Data")
-os.makedirs(data, exist_ok=True)
-for fname, items in (("Passive.txt", passives), ("Spell_Target.txt", targets), ("Spell_Shout.txt", shouts),
-                     ("Spell_Projectile.txt", projectiles), ("Spell_Rush.txt", rushes),
-                     ("Status_BOOST.txt", statuses), ("Interrupt.txt", interrupts), ("Spell_Teleportation.txt", teleports),
-                     ("Spell_Zone.txt", zones)):
-    open(os.path.join(data, fname), "w", newline="\n").write("".join(items))
+public_dir = os.path.join(root, "Public", FOLDER)
+stats_dir = os.path.join(public_dir, "Stats", "Generated", "Data")
+os.makedirs(stats_dir, exist_ok=True)
+for file_name, items in (("Passive.txt", passives), ("Spell_Target.txt", targets), ("Spell_Shout.txt", shouts),
+                         ("Spell_Projectile.txt", projectiles), ("Spell_Rush.txt", rushes),
+                         ("Status_BOOST.txt", statuses), ("Interrupt.txt", interrupts),
+                         ("Spell_Teleportation.txt", teleports), ("Spell_Zone.txt", zones)):
+    open(os.path.join(stats_dir, file_name), "w", newline="\n").write("".join(items))
 
-head = ('<?xml version="1.0" encoding="UTF-8"?>\n<save>\n    <version major="4" minor="8" revision="0" build="500"/>\n'
-        '    <region id="%s">\n        <node id="root">\n            <children>\n')
-tail = '            </children>\n        </node>\n    </region>\n</save>\n'
-a = lambda k, t, v: f'                    <attribute id="{k}" type="{t}" value="{v}"/>\n'
-def write(rel, region, body):
-    path = os.path.join(pub, rel)
+xml_head = ('<?xml version="1.0" encoding="UTF-8"?>\n<save>\n    <version major="4" minor="8" revision="0" build="500"/>\n'
+            '    <region id="%s">\n        <node id="root">\n            <children>\n')
+xml_tail = '            </children>\n        </node>\n    </region>\n</save>\n'
+attr = lambda attr_id, attr_type, value: f'                    <attribute id="{attr_id}" type="{attr_type}" value="{value}"/>\n'
+def write(rel_path, region, body):
+    path = os.path.join(public_dir, rel_path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    open(path, "w", newline="\n").write(head % region + body + tail)
+    open(path, "w", newline="\n").write(xml_head % region + body + xml_tail)
 
 TABLE = uid("progression-table")
 SUBCLASS = uid("classdescription")
-handle = lambda key, s: text(key, s).split(";")[0]
+handle = lambda key, value: text(key, value).split(";")[0]
 write("ClassDescriptions/ClassDescriptions.lsx", "ClassDescriptions",
       '                <node id="ClassDescription">\n'
-      + a("CharacterCreationPose", "guid", "0f07ec6e-4ef0-434e-9a51-1353260ccff8")
+      + attr("CharacterCreationPose", "guid", "0f07ec6e-4ef0-434e-9a51-1353260ccff8")
       + f'                    <attribute id="Description" type="TranslatedString" handle="{handle("subdesc", "Skinwalkers take trophies from the beasts and monsters they kill: claws, jaws, hides, eyes, legs and hearts. Outside a fight they choose which ones to wear, and fight with whatever those creatures had.")}" version="1"/>\n'
       + f'                    <attribute id="DisplayName" type="TranslatedString" handle="{handle("subname", "Skinwalker")}" version="1"/>\n'
-      + a("LearningStrategy", "uint8", 1) + a("Name", "FixedString", "Skinwalker") + a("ParentGuid", "guid", RANGER)
-      + a("PrimaryAbility", "uint8", 2) + a("ProgressionTableUUID", "guid", TABLE)
-      + a("SoundClassType", "FixedString", "Ranger") + a("SpellCastingAbility", "uint8", 5) + a("UUID", "guid", SUBCLASS)
+      + attr("LearningStrategy", "uint8", 1) + attr("Name", "FixedString", "Skinwalker") + attr("ParentGuid", "guid", RANGER)
+      + attr("PrimaryAbility", "uint8", 2) + attr("ProgressionTableUUID", "guid", TABLE)
+      + attr("SoundClassType", "FixedString", "Ranger") + attr("SpellCastingAbility", "uint8", 5) + attr("UUID", "guid", SUBCLASS)
       + '                </node>\n')
 
 # the old pool, every non-boss trophy. hunter's memory is gone but the list stays for saves that point at it
@@ -1511,16 +1521,16 @@ POOL = uid("passivelist:memory-late")
 STARTER_POOL = uid("passivelist:starters")
 STARTERS = ["Pincer", "WolfJaws", "FilthyBite", "HoundBite", "SewerHide", "ThickFat", "WolfNose", "CatEyes",
             "TruffleSnout", "RavenEyes", "CatLanding", "FrogLegs", "ChickenHeart", "Distract"]
-assert all(any(t["id"] == s and not t.get("boss") for t in TROPHIES) for s in STARTERS)
+assert all(any(trophy["id"] == starter and not trophy.get("boss") for trophy in TROPHIES) for starter in STARTERS)
 write("Lists/PassiveLists.lsx", "PassiveLists",
-      '                <node id="PassiveList">\n' + a("Name", "FixedString", "SkinwalkerTrophies")
+      '                <node id="PassiveList">\n' + attr("Name", "FixedString", "SkinwalkerTrophies")
       # passive lists split on commas, spell lists on semicolons
-      + a("Passives", "LSString", ",".join("SW_Start_" + t["id"] for t in TROPHIES if not t.get("boss")))
-      + a("UUID", "guid", POOL) + '                </node>\n'
+      + attr("Passives", "LSString", ",".join("SW_Start_" + trophy["id"] for trophy in TROPHIES if not trophy.get("boss")))
+      + attr("UUID", "guid", POOL) + '                </node>\n'
       # first hunt only offers plain act 1 critters, the good stuff has to be hunted
-      + '                <node id="PassiveList">\n' + a("Name", "FixedString", "SkinwalkerStarters")
-      + a("Passives", "LSString", ",".join("SW_Start_" + t for t in STARTERS))
-      + a("UUID", "guid", STARTER_POOL) + '                </node>\n')
+      + '                <node id="PassiveList">\n' + attr("Name", "FixedString", "SkinwalkerStarters")
+      + attr("Passives", "LSString", ",".join("SW_Start_" + starter for starter in STARTERS))
+      + attr("UUID", "guid", STARTER_POOL) + '                </node>\n')
 
 RESOURCES = [
     ("SW_HeartCharge", "Heart", "ShortRest", "Uses of your Heart trophy's ability left before your next short rest: "
@@ -1531,15 +1541,15 @@ RESOURCES = [
     ("SW_CavernLeap", "Cavern Leap", "ShortRest", "Cavern Leap uses left before your next short rest."),
     ("SW_ShadowyRetreat", "Shadowy Retreat", "ShortRest", "Shadowy Retreat uses left before your next short rest."),
 ]
-res = ""
+resources_xml = ""
 for key, label, rest, desc in RESOURCES:
-    res += ('                <node id="ActionResourceDefinition">\n'
+    resources_xml += ('                <node id="ActionResourceDefinition">\n'
             + f'                    <attribute id="Description" type="TranslatedString" handle="{handle(key + ":d", desc)}" version="1"/>\n'
             + f'                    <attribute id="DisplayName" type="TranslatedString" handle="{handle(key, label)}" version="1"/>\n'
-            + a("Name", "FixedString", key) + a("ReplenishType", "FixedString", rest)
-            + a("ShowOnActionResourcePanel", "bool", "true") + a("UUID", "guid", uid("resource:" + key))
+            + attr("Name", "FixedString", key) + attr("ReplenishType", "FixedString", rest)
+            + attr("ShowOnActionResourcePanel", "bool", "true") + attr("UUID", "guid", uid("resource:" + key))
             + '                </node>\n')
-write("ActionResourceDefinitions/ActionResourceDefinitions.lsx", "ActionResourceDefinitions", res)
+write("ActionResourceDefinitions/ActionResourceDefinitions.lsx", "ActionResourceDefinitions", resources_xml)
 
 # hunter's memory picks at 5-15 were cut, levelling up handed out trophies that harvesting should earn
 ROWS = [  # level, spells (always prepared), passives, extra selectors. 13 and up only exist with PtA
@@ -1558,51 +1568,54 @@ ROWS = [  # level, spells (always prepared), passives, extra selectors. 13 and u
     (17, "Target_HoldMonster", "", ""),
     (20, "", "SW_EndlessHunt", ""),
 ]
-prog, lists = "", ""
-for lvl, spells, pas, sel in ROWS:
-    sels = []
+progressions, spell_lists = "", ""
+for level, spells, passive_names, selector in ROWS:
+    selectors = []
     if spells:
-        sl = uid(f"spelllist:{lvl}")
-        sels.append(f"AddSpells({sl},,,,AlwaysPrepared)")
-        lists += ('                <node id="SpellList">\n' + a("Comment", "LSString", f"Skinwalker {lvl}")
-                  + a("Spells", "LSString", spells) + a("UUID", "guid", sl) + '                </node>\n')
-    if sel:
-        sels.append(sel)
-    prog += '                <node id="Progression">\n' + a("Level", "uint8", lvl) + a("Name", "LSString", "Skinwalker")
-    if pas:
-        prog += a("PassivesAdded", "LSString", pas)
-    prog += a("ProgressionType", "uint8", 1)
-    if sels:
-        prog += a("Selectors", "LSString", ";".join(sels))
-    prog += a("TableUUID", "guid", TABLE) + a("UUID", "guid", uid(f"progression:{lvl}")) + '                </node>\n'
+        list_id = uid(f"spelllist:{level}")
+        selectors.append(f"AddSpells({list_id},,,,AlwaysPrepared)")
+        spell_lists += ('                <node id="SpellList">\n' + attr("Comment", "LSString", f"Skinwalker {level}")
+                        + attr("Spells", "LSString", spells) + attr("UUID", "guid", list_id) + '                </node>\n')
+    if selector:
+        selectors.append(selector)
+    progressions += ('                <node id="Progression">\n' + attr("Level", "uint8", level)
+                     + attr("Name", "LSString", "Skinwalker"))
+    if passive_names:
+        progressions += attr("PassivesAdded", "LSString", passive_names)
+    progressions += attr("ProgressionType", "uint8", 1)
+    if selectors:
+        progressions += attr("Selectors", "LSString", ";".join(selectors))
+    progressions += (attr("TableUUID", "guid", TABLE) + attr("UUID", "guid", uid(f"progression:{level}"))
+                     + '                </node>\n')
 # the old level 12 list, still named as the spell's source in saves from before the move
-lists += ('                <node id="SpellList">\n' + a("Comment", "LSString", "Skinwalker 12 (old)")
-          + a("Spells", "LSString", "Shout_SW_BecomeTheBeast") + a("UUID", "guid", uid("spelllist:12")) + '                </node>\n')
-write("Progressions/Progressions.lsx", "Progressions", prog)
-write("Lists/SpellLists.lsx", "SpellLists", lists)
+spell_lists += ('                <node id="SpellList">\n' + attr("Comment", "LSString", "Skinwalker 12 (old)")
+                + attr("Spells", "LSString", "Shout_SW_BecomeTheBeast") + attr("UUID", "guid", uid("spelllist:12"))
+                + '                </node>\n')
+write("Progressions/Progressions.lsx", "Progressions", progressions)
+write("Lists/SpellLists.lsx", "SpellLists", spell_lists)
 
 # picker tab titles, keyed on the selector id (otherwise the tab says "Class Passives")
 titles = [("SkinwalkerFirstHunt", "First Hunt", "Choose two trophies to start your rack with."),
           ("SkinwalkerHuntersMemory", "Hunter's Memory", "Choose two trophies from hunts you remember.")]
-pdesc = ""
-for sel_id, label, desc in titles:
-    pdesc += ('                <node id="ProgressionDescription">\n'
-              + f'                    <attribute id="Description" type="TranslatedString" handle="{handle("pdesc:" + sel_id + ":d", desc)}" version="1"/>\n'
-              + f'                    <attribute id="DisplayName" type="TranslatedString" handle="{handle("pdesc:" + sel_id, label)}" version="1"/>\n'
-              + a("SelectorId", "FixedString", sel_id) + a("UUID", "guid", uid("pdesc:" + sel_id))
-              + '                </node>\n')
-write("Progressions/ProgressionDescriptions.lsx", "ProgressionDescriptions", pdesc)
+prog_descs = ""
+for selector_id, label, desc in titles:
+    prog_descs += ('                <node id="ProgressionDescription">\n'
+                   + f'                    <attribute id="Description" type="TranslatedString" handle="{handle("pdesc:" + selector_id + ":d", desc)}" version="1"/>\n'
+                   + f'                    <attribute id="DisplayName" type="TranslatedString" handle="{handle("pdesc:" + selector_id, label)}" version="1"/>\n'
+                   + attr("SelectorId", "FixedString", selector_id) + attr("UUID", "guid", uid("pdesc:" + selector_id))
+                   + '                </node>\n')
+write("Progressions/ProgressionDescriptions.lsx", "ProgressionDescriptions", prog_descs)
 
 # corpse markers. tags rather than statuses since dead characters keep their tags
 TAGS = {"Harvestable": uid("tag:Harvestable")}
-for s, tid in TAGS.items():
-    name = "SW_" + s.upper()
-    open_tag = os.path.join(pub, "Tags", tid + ".lsx")
-    os.makedirs(os.path.dirname(open_tag), exist_ok=True)
-    open(open_tag, "w", newline="\n").write(
+for tag_name, tag_id in TAGS.items():
+    name = "SW_" + tag_name.upper()
+    tag_path = os.path.join(public_dir, "Tags", tag_id + ".lsx")
+    os.makedirs(os.path.dirname(tag_path), exist_ok=True)
+    open(tag_path, "w", newline="\n").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<save>\n    <version major="4" minor="8" revision="0" build="500"/>\n'
         '    <region id="Tags">\n        <node id="Tags">\n'
-        f'            <attribute id="UUID" type="guid" value="{tid}"/>\n'
+        f'            <attribute id="UUID" type="guid" value="{tag_id}"/>\n'
         f'            <attribute id="Name" type="FixedString" value="{name}"/>\n'
         '            <attribute id="Description" type="LSString" value="Skinwalker corpse marker"/>\n'
         '            <attribute id="Icon" type="FixedString" value=""/>\n'
@@ -1612,42 +1625,44 @@ for s, tid in TAGS.items():
         '        </node>\n    </region>\n</save>\n')
 
 lua = "-- generated by tools/sw_gen.py\nSW = SW or {}\nSW.Subclass = \"%s\"\nSW.Slots = {%s}\nSW.Tags = {\n" % (
-    SUBCLASS, ", ".join(f'"{s}"' for s in SLOTS))
-for s, tid in TAGS.items():
-    lua += f'    {s} = "{tid}",\n'
+    SUBCLASS, ", ".join(f'"{slot}"' for slot in SLOTS))
+for tag_name, tag_id in TAGS.items():
+    lua += f'    {tag_name} = "{tag_id}",\n'
 lua += "}\nSW.Trophies = {\n"
-for t in TROPHIES:
-    lua += (f'    {t["id"]} = {{ slot = "{t["slot"]}", tag = "{t["tag"]}", name = "{text("T" + t["id"], t["name"]).split(";")[0]}", '
-            f'creatures = {{{", ".join(chr(34) + c + chr(34) for c in t["creatures"])}}}, '
-            f'boss = {str(bool(t.get("boss"))).lower()}, charge = {str(t.get("charge", True)).lower()}, '
-            f'starter = {str(t["id"] in STARTERS).lower()}, '
-            f'icon = "{t["icon"]}", '
-            f'desc = "h{uid("loca:T" + t["id"] + ":d").replace("-", "g")}"'
-            + (f', hit = "{t["hit"]}"' if "hit" in t else "")
-            + (f', sight = "{t["aura"]}"' if "aura" in t else "") + ' },\n')
-lua += "}\nSW.KnowTags = {%s}\n" %", ".join(f'"{t}"' for t in TYPES)
-lua += "SW.KnockStatuses = {%s}\n" % ", ".join(f"{k} = true" for k in KNOCK_STATUSES)
-lua += "SW.BossOnly = {%s}\n" % ", ".join(f"{k} = true" for k in BOSS_ONLY)
+for trophy in TROPHIES:
+    lua += (f'    {trophy["id"]} = {{ slot = "{trophy["slot"]}", tag = "{trophy["tag"]}", '
+            f'name = "{text("T" + trophy["id"], trophy["name"]).split(";")[0]}", '
+            f'creatures = {{{", ".join(chr(34) + creature + chr(34) for creature in trophy["creatures"])}}}, '
+            f'boss = {str(bool(trophy.get("boss"))).lower()}, charge = {str(trophy.get("charge", True)).lower()}, '
+            f'starter = {str(trophy["id"] in STARTERS).lower()}, '
+            f'icon = "{trophy["icon"]}", '
+            f'desc = "h{uid("loca:T" + trophy["id"] + ":d").replace("-", "g")}"'
+            + (f', hit = "{trophy["hit"]}"' if "hit" in trophy else "")
+            + (f', sight = "{trophy["aura"]}"' if "aura" in trophy else "") + ' },\n')
+lua += "}\nSW.KnowTags = {%s}\n" %", ".join(f'"{tag}"' for tag in TYPES)
+lua += "SW.KnockStatuses = {%s}\n" % ", ".join(f"{status} = true" for status in KNOCK_STATUSES)
+lua += "SW.BossOnly = {%s}\n" % ", ".join(f"{stat_name} = true" for stat_name in BOSS_ONLY)
 lua += f'SW.HeartCharge = "{uid("resource:SW_HeartCharge")}"\n'
 
 # bestiary names come from the creature column of TROPHIES.md, e.g. "Giant spider (Spider_Giant)".
 # the boss table is further down, so FOR_Owlbear ends up as the mother owlbear
 md_names = {}
 for line in open(os.path.join(os.path.dirname(__file__), "..", "TROPHIES.md"), encoding="utf-8"):
-    m = re.match(r"\| ([^|(]+?) \(([^)]*)\) \|", line)
-    if m:
-        for stat in re.findall(r"[A-Z][A-Za-z_]+", m.group(2)):
-            md_names[stat] = m.group(1)
-used = sorted({c for t in TROPHIES for c in t["creatures"]})
-lua += "SW.Creatures = {\n" + "".join(f'    {c} = "{md_names.get(c, c)}",\n' for c in used) + "}\n"
-luadir = os.path.join(root, "Mods", FOLDER, "ScriptExtender", "Lua")
-os.makedirs(luadir, exist_ok=True)
-open(os.path.join(luadir, "Trophies.lua"), "w", newline="\n").write(lua)
+    match = re.match(r"\| ([^|(]+?) \(([^)]*)\) \|", line)
+    if match:
+        for stat in re.findall(r"[A-Z][A-Za-z_]+", match.group(2)):
+            md_names[stat] = match.group(1)
+used = sorted({creature for trophy in TROPHIES for creature in trophy["creatures"]})
+lua += "SW.Creatures = {\n" + "".join(f'    {creature} = "{md_names.get(creature, creature)}",\n' for creature in used) + "}\n"
+lua_dir = os.path.join(root, "Mods", FOLDER, "ScriptExtender", "Lua")
+os.makedirs(lua_dir, exist_ok=True)
+open(os.path.join(lua_dir, "Trophies.lua"), "w", newline="\n").write(lua)
 
 from xml.sax.saxutils import escape
 os.makedirs(os.path.join(root, "Localization", "English"), exist_ok=True)
 open(os.path.join(root, "Localization", "English", "Skinwalker.xml"), "w", encoding="utf-8", newline="\n").write(
     '<?xml version="1.0" encoding="utf-8"?>\n<contentList>\n'
-    + "".join(f'  <content contentuid="{h}" version="1">{escape(s)}</content>\n' for h, s in loca.items())
+    + "".join(f'  <content contentuid="{loca_handle}" version="1">{escape(value)}</content>\n'
+              for loca_handle, value in loca.items())
     + "</contentList>\n")
 print(len(TROPHIES), "trophies,", len(loca), "strings")

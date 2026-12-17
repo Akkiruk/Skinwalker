@@ -1,7 +1,8 @@
 local window, body, toast, toastLine
 
-local function hex(s, alpha)
-    return { tonumber(s:sub(2, 3), 16) / 255, tonumber(s:sub(4, 5), 16) / 255, tonumber(s:sub(6, 7), 16) / 255, alpha or 1 }
+local function hex(code, alpha)
+    return { tonumber(code:sub(2, 3), 16) / 255, tonumber(code:sub(4, 5), 16) / 255, tonumber(code:sub(6, 7), 16) / 255,
+        alpha or 1 }
 end
 
 -- BG3's own look: dark warm panels, gold trim. boss trophies get the legendary gold
@@ -9,65 +10,65 @@ local PANEL, PANEL_LIGHT = hex("#17130f"), hex("#2a221a")
 local GOLD, GOLD_TEXT, DIM = hex("#c9a45c"), hex("#e8cf8f"), hex("#8a7a5c")
 local BOSS_GOLD, PLAIN = hex("#e0a83a"), hex("#e9e1d1")
 
-local function styleWindow(win)
-    win:SetColor("WindowBg", PANEL)
-    win:SetColor("ChildBg", PANEL)
-    win:SetColor("PopupBg", PANEL)
-    win:SetColor("TitleBg", PANEL)
-    win:SetColor("TitleBgActive", PANEL_LIGHT)
-    win:SetColor("TitleBgCollapsed", PANEL)
-    win:SetColor("Border", GOLD)
-    win:SetColor("Separator", GOLD)
-    win:SetColor("Text", GOLD_TEXT)
-    win:SetColor("TextDisabled", DIM)
-    win:SetColor("FrameBg", PANEL_LIGHT)
-    win:SetColor("FrameBgHovered", hex("#3a2f22"))
-    win:SetColor("FrameBgActive", hex("#4a3b29"))
-    win:SetColor("CheckMark", GOLD)
-    win:SetColor("Button", PANEL_LIGHT)
-    win:SetColor("ButtonHovered", hex("#4a3b29"))
-    win:SetColor("ButtonActive", hex("#5c4a33"))
-    win:SetColor("Header", PANEL_LIGHT)
-    win:SetColor("HeaderHovered", hex("#3a2f22"))
-    win:SetColor("Tab", PANEL_LIGHT)
-    win:SetColor("TabHovered", hex("#4a3b29"))
-    win:SetColor("TabActive", hex("#5c4a33"))
-    win:SetColor("ScrollbarBg", PANEL)
-    win:SetColor("ScrollbarGrab", hex("#5c4a33"))
-    win:SetStyle("WindowBorderSize", 1.5)
-    win:SetStyle("FrameBorderSize", 1)
-    win:SetStyle("WindowRounding", 4)
-    win:SetStyle("FrameRounding", 2)
-    win:SetStyle("WindowPadding", 12, 10)
-    win:SetStyle("ItemSpacing", 8, 6)
+local function styleWindow(target)
+    target:SetColor("WindowBg", PANEL)
+    target:SetColor("ChildBg", PANEL)
+    target:SetColor("PopupBg", PANEL)
+    target:SetColor("TitleBg", PANEL)
+    target:SetColor("TitleBgActive", PANEL_LIGHT)
+    target:SetColor("TitleBgCollapsed", PANEL)
+    target:SetColor("Border", GOLD)
+    target:SetColor("Separator", GOLD)
+    target:SetColor("Text", GOLD_TEXT)
+    target:SetColor("TextDisabled", DIM)
+    target:SetColor("FrameBg", PANEL_LIGHT)
+    target:SetColor("FrameBgHovered", hex("#3a2f22"))
+    target:SetColor("FrameBgActive", hex("#4a3b29"))
+    target:SetColor("CheckMark", GOLD)
+    target:SetColor("Button", PANEL_LIGHT)
+    target:SetColor("ButtonHovered", hex("#4a3b29"))
+    target:SetColor("ButtonActive", hex("#5c4a33"))
+    target:SetColor("Header", PANEL_LIGHT)
+    target:SetColor("HeaderHovered", hex("#3a2f22"))
+    target:SetColor("Tab", PANEL_LIGHT)
+    target:SetColor("TabHovered", hex("#4a3b29"))
+    target:SetColor("TabActive", hex("#5c4a33"))
+    target:SetColor("ScrollbarBg", PANEL)
+    target:SetColor("ScrollbarGrab", hex("#5c4a33"))
+    target:SetStyle("WindowBorderSize", 1.5)
+    target:SetStyle("FrameBorderSize", 1)
+    target:SetStyle("WindowRounding", 4)
+    target:SetStyle("FrameRounding", 2)
+    target:SetStyle("WindowPadding", 12, 10)
+    target:SetStyle("ItemSpacing", 8, 6)
 end
 
-local function trophyName(id)
-    return Ext.Loca.GetTranslatedString(SW.Trophies[id].name)
+local function trophyName(trophyId)
+    return Ext.Loca.GetTranslatedString(SW.Trophies[trophyId].name)
 end
 
-local function nameColour(id)
-    return SW.Trophies[id].boss and BOSS_GOLD or PLAIN
+local function nameColour(trophyId)
+    return SW.Trophies[trophyId].boss and BOSS_GOLD or PLAIN
 end
 
 -- hovering the icon or the name says what the trophy does
-local function trophyTip(widget, id)
-    local t = SW.Trophies[id]
-    local tip = widget:Tooltip()
-    tip:AddText(trophyName(id)):SetColor("Text", nameColour(id))
-    tip:AddText(t.boss and t.slot .. ", boss" or t.slot):SetColor("Text", DIM)
-    if t.hit then
-        local hit = tip:AddText(Ext.Loca.GetTranslatedString(t.hit))
-        hit:SetColor("Text", GOLD_TEXT)
-        hit.TextWrapPos = 380
+local function trophyTip(widget, trophyId)
+    local trophy = SW.Trophies[trophyId]
+    local tooltip = widget:Tooltip()
+    tooltip:AddText(trophyName(trophyId)):SetColor("Text", nameColour(trophyId))
+    tooltip:AddText(trophy.boss and trophy.slot .. ", boss" or trophy.slot):SetColor("Text", DIM)
+    if trophy.hit then
+        local hitText = tooltip:AddText(Ext.Loca.GetTranslatedString(trophy.hit))
+        hitText:SetColor("Text", GOLD_TEXT)
+        hitText.TextWrapPos = 380
     end
-    tip:AddText(Ext.Loca.GetTranslatedString(t.desc)).TextWrapPos = 380
+    tooltip:AddText(Ext.Loca.GetTranslatedString(trophy.desc)).TextWrapPos = 380
 end
 
 -- the name widget goes after it with SameLine
-local function trophyLine(parent, id)
-    local icon = parent:AddImage(SW.Trophies[id].icon, { 32, 32 })
-    trophyTip(icon, id)
+local function trophyLine(parent, trophyId)
+    local icon = parent:AddImage(SW.Trophies[trophyId].icon, { 32, 32 })
+    trophyTip(icon, trophyId)
 end
 
 local HINTS = {
@@ -78,10 +79,10 @@ local HINTS = {
 local function addBestiary(tab, owned)
     tab:AddText("Every creature you can harvest and what it gives.")
     local byCreature = {}
-    for id, t in pairs(SW.Trophies) do
-        for _, creature in ipairs(t.creatures) do
+    for trophyId, trophy in pairs(SW.Trophies) do
+        for _, creature in ipairs(trophy.creatures) do
             byCreature[creature] = byCreature[creature] or {}
-            table.insert(byCreature[creature], id)
+            table.insert(byCreature[creature], trophyId)
         end
     end
     local creatures = {}
@@ -90,16 +91,16 @@ local function addBestiary(tab, owned)
     local slotOrder = {}
     for i, slot in ipairs(SW.Slots) do slotOrder[slot] = i end
     for _, creature in ipairs(creatures) do
-        local ids = byCreature[creature]
-        table.sort(ids, function(a, b) return slotOrder[SW.Trophies[a].slot] < slotOrder[SW.Trophies[b].slot] end)
+        local trophyIds = byCreature[creature]
+        table.sort(trophyIds, function(a, b) return slotOrder[SW.Trophies[a].slot] < slotOrder[SW.Trophies[b].slot] end)
         tab:AddSeparatorText(SW.Creatures[creature])
-        for _, id in ipairs(ids) do
-            trophyLine(tab, id)
-            local label = tab:AddText(string.format("%s  (%s)", trophyName(id), SW.Trophies[id].slot))
+        for _, trophyId in ipairs(trophyIds) do
+            trophyLine(tab, trophyId)
+            local label = tab:AddText(string.format("%s  (%s)", trophyName(trophyId), SW.Trophies[trophyId].slot))
             label.SameLine = true
-            label:SetColor("Text", nameColour(id))
-            trophyTip(label, id)
-            local mark = tab:AddText(owned[id] and "on your rack" or "")
+            label:SetColor("Text", nameColour(trophyId))
+            trophyTip(label, trophyId)
+            local mark = tab:AddText(owned[trophyId] and "on your rack" or "")
             mark.SameLine = true
             mark:SetColor("Text", GOLD)
         end
@@ -107,39 +108,45 @@ local function addBestiary(tab, owned)
 end
 
 -- the game's own menu sounds, played on the HUD emitter like its context menus
-local function uiSound(name)
-    Ext.Audio.PostEvent("HUD", name)
+local function uiSound(eventName)
+    Ext.Audio.PostEvent("HUD", eventName)
 end
 
 local function showRack(data)
+    -- a new window starts out Open, so check before making it
+    local opening = not window or not window.Open
     if not window then
         window = Ext.IMGUI.NewWindow("Trophy Rack")
         window.Closeable = true
         window.OnClose = function() uiSound("UI_HUD_Shared_Close") end
-        window:SetSize({760, 720})
         styleWindow(window)
     end
     if body then body:Destroy() end
     body = window:AddGroup("rack")
-    if not window.Open then uiSound("UI_HUD_ContextMenu_Open") end
+    if opening then
+        -- every open, so it doesn't come back at whatever size it was left
+        local viewport = Ext.IMGUI.GetViewportSize()
+        window:SetSize({ math.max(760, viewport[1] * 0.34), math.max(720, viewport[2] * 0.7) }, "Always")
+        uiSound("UI_HUD_ContextMenu_Open")
+    end
     window.Open = true
 
     local worn = {}
-    for slot, id in pairs(data.worn) do worn[slot] = id end
+    for slot, trophyId in pairs(data.worn) do worn[slot] = trophyId end
     local function wornCount()
-        local n = 0
-        for _ in pairs(worn) do n = n + 1 end
-        return n
+        local count = 0
+        for _ in pairs(worn) do count = count + 1 end
+        return count
     end
     local function bossCount()
-        local n = 0
-        for _, id in pairs(worn) do
-            if SW.Trophies[id].boss then n = n + 1 end
+        local count = 0
+        for _, trophyId in pairs(worn) do
+            if SW.Trophies[trophyId].boss then count = count + 1 end
         end
-        return n
+        return count
     end
     local owned = {}
-    for _, id in ipairs(data.rack) do owned[id] = true end
+    for _, trophyId in ipairs(data.rack) do owned[trophyId] = true end
     local picking = data.mode ~= "view"
 
     local counter = body:AddText("")
@@ -164,29 +171,33 @@ local function showRack(data)
     if data.spare > 0 then
         body:AddSeparatorText(data.spare > 1 and string.format("Choose a trophy (%d left)", data.spare)
             or "Choose a trophy"):SetColor("Text", GOLD)
-        local why = body:AddText("You picked a trophy you already had, choose another common one.")
-        why:SetColor("Text", DIM)
+        local reason = body:AddText("You picked a trophy you already had, choose another common one.")
+        reason:SetColor("Text", DIM)
         local choices = {}
-        for id, t in pairs(SW.Trophies) do
-            if t.starter and not owned[id] then choices[#choices + 1] = id end
+        for trophyId, trophy in pairs(SW.Trophies) do
+            if trophy.starter and not owned[trophyId] then choices[#choices + 1] = trophyId end
         end
         -- every common one owned already, then anything that isn't a boss
         if #choices == 0 then
-            for id, t in pairs(SW.Trophies) do
-                if not t.boss and not owned[id] then choices[#choices + 1] = id end
+            for trophyId, trophy in pairs(SW.Trophies) do
+                if not trophy.boss and not owned[trophyId] then choices[#choices + 1] = trophyId end
             end
         end
         table.sort(choices, function(a, b) return trophyName(a) < trophyName(b) end)
         local names = {}
-        for i, id in ipairs(choices) do names[i] = trophyName(id) .. " (" .. SW.Trophies[id].slot .. ")" end
+        for i, trophyId in ipairs(choices) do
+            names[i] = trophyName(trophyId) .. " (" .. SW.Trophies[trophyId].slot .. ")"
+        end
         local combo = body:AddCombo("##spare")
         combo.Options = names
         combo.SelectedIndex = 0
-        local take = body:AddButton("Take it")
-        take.SameLine = true
-        take.OnClick = function()
-            local id = choices[combo.SelectedIndex + 1]
-            if id then Ext.Net.PostMessageToServer("SW_SparePick", Ext.Json.Stringify({ char = data.char, id = id })) end
+        local takeButton = body:AddButton("Take it")
+        takeButton.SameLine = true
+        takeButton.OnClick = function()
+            local trophyId = choices[combo.SelectedIndex + 1]
+            if trophyId then
+                Ext.Net.PostMessageToServer("SW_SparePick", Ext.Json.Stringify({ char = data.char, id = trophyId }))
+            end
         end
     end
 
@@ -195,36 +206,37 @@ local function showRack(data)
     local overview
 
     -- icon, name in its colour, then the hit line and what it does
-    local function describe(cell, id, full)
-        local t = SW.Trophies[id]
-        local name = cell:AddText(trophyName(id) .. (t.boss and "  (boss)" or ""))
-        name:SetColor("Text", nameColour(id))
-        trophyTip(name, id)
-        if t.hit then
-            local hit = cell:AddText(Ext.Loca.GetTranslatedString(t.hit))
-            hit:SetColor("Text", GOLD_TEXT)
-            hit.TextWrapPos = 0
+    local function describe(cell, trophyId, withDesc)
+        local trophy = SW.Trophies[trophyId]
+        local nameText = cell:AddText(trophyName(trophyId) .. (trophy.boss and "  (boss)" or ""))
+        nameText:SetColor("Text", nameColour(trophyId))
+        trophyTip(nameText, trophyId)
+        if trophy.hit then
+            local hitText = cell:AddText(Ext.Loca.GetTranslatedString(trophy.hit))
+            hitText:SetColor("Text", GOLD_TEXT)
+            hitText.TextWrapPos = 0
         end
-        if full or not t.hit then
-            local desc = cell:AddText(Ext.Loca.GetTranslatedString(t.desc))
-            desc:SetColor("Text", DIM)
-            desc.TextWrapPos = 0
+        if withDesc or not trophy.hit then
+            local descText = cell:AddText(Ext.Loca.GetTranslatedString(trophy.desc))
+            descText:SetColor("Text", DIM)
+            descText.TextWrapPos = 0
         end
     end
 
-    local function newTable(parent, name, first)
-        local tbl = parent:AddTable(name, 3)
+    local function newTable(parent, tableName, firstHeader)
+        local trophyTable = parent:AddTable(tableName, 3)
         -- this SE build has each table flag as its own bool, there's no Flags property
-        tbl.RowBg = true
-        tbl.BordersInnerH = true
-        tbl.PadOuterX = true
-        tbl:SetColor("TableRowBg", PANEL)
-        tbl:SetColor("TableRowBgAlt", hex("#1e1913"))
-        tbl:SetColor("TableBorderLight", hex("#3a2f22"))
-        tbl:AddColumn(first, "WidthFixed", 70)
-        tbl:AddColumn("", "WidthFixed", 44)
-        tbl:AddColumn("", "WidthStretch")
-        return tbl
+        trophyTable.RowBg = true
+        trophyTable.BordersInnerH = true
+        trophyTable.PadOuterX = true
+        trophyTable:SetColor("TableRowBg", PANEL)
+        trophyTable:SetColor("TableRowBgAlt", hex("#1e1913"))
+        trophyTable:SetColor("TableBorderLight", hex("#3a2f22"))
+        -- no width, it fits the Wear checkbox at any UI scale
+        trophyTable:AddColumn(firstHeader, "WidthFixed")
+        trophyTable:AddColumn("", "WidthFixed", 44)
+        trophyTable:AddColumn("", "WidthStretch")
+        return trophyTable
     end
 
     local function fillOverview()
@@ -234,17 +246,17 @@ local function showRack(data)
             local row = overview:AddRow()
             row.MinHeight = 44
             row:AddCell():AddText(slot):SetColor("Text", GOLD)
-            local iconCell, info = row:AddCell(), row:AddCell()
-            local id = worn[slot]
-            if id then
-                trophyTip(iconCell:AddImage(SW.Trophies[id].icon, { 40, 40 }), id)
-                describe(info, id, false)
+            local iconCell, infoCell = row:AddCell(), row:AddCell()
+            local trophyId = worn[slot]
+            if trophyId then
+                trophyTip(iconCell:AddImage(SW.Trophies[trophyId].icon, { 40, 40 }), trophyId)
+                describe(infoCell, trophyId, false)
             else
-                local spare = false
-                for _, other in ipairs(data.rack) do
-                    if SW.Trophies[other] and SW.Trophies[other].slot == slot then spare = true end
+                local hasSpare = false
+                for _, otherId in ipairs(data.rack) do
+                    if SW.Trophies[otherId] and SW.Trophies[otherId].slot == slot then hasSpare = true end
                 end
-                info:AddText(spare and string.format("empty, pick one in the %s tab", slot) or "empty")
+                infoCell:AddText(hasSpare and string.format("empty, pick one in the %s tab", slot) or "empty")
                     :SetColor("Text", DIM)
             end
         end
@@ -268,35 +280,35 @@ local function showRack(data)
 
     local allBoxes = {}
     for _, slot in ipairs(SW.Slots) do
-        local ids = {}
-        for _, id in ipairs(data.rack) do
-            if SW.Trophies[id] and SW.Trophies[id].slot == slot then ids[#ids + 1] = id end
+        local trophyIds = {}
+        for _, trophyId in ipairs(data.rack) do
+            if SW.Trophies[trophyId] and SW.Trophies[trophyId].slot == slot then trophyIds[#trophyIds + 1] = trophyId end
         end
-        table.sort(ids, function(a, b) return trophyName(a) < trophyName(b) end)
+        table.sort(trophyIds, function(a, b) return trophyName(a) < trophyName(b) end)
         local tab = tabs:AddTabItem(slot)
-        if #ids == 0 then
-            local none = tab:AddText(string.format("No %s trophies yet. The Bestiary tab shows which creatures have them.",
+        if #trophyIds == 0 then
+            local noneText = tab:AddText(string.format("No %s trophies yet. The Bestiary tab shows which creatures have them.",
                 slot:lower()))
-            none:SetColor("Text", DIM)
-            none.TextWrapPos = 0
+            noneText:SetColor("Text", DIM)
+            noneText.TextWrapPos = 0
         else
-            local tbl = newTable(tab, slot, "")
+            local trophyTable = newTable(tab, slot, "")
             local boxes = {}
-            for _, id in ipairs(ids) do
-                local row = tbl:AddRow()
+            for _, trophyId in ipairs(trophyIds) do
+                local row = trophyTable:AddRow()
                 row.MinHeight = 44
-                local pick = row:AddCell()
-                trophyTip(row:AddCell():AddImage(SW.Trophies[id].icon, { 40, 40 }), id)
-                describe(row:AddCell(), id, true)
+                local pickCell = row:AddCell()
+                trophyTip(row:AddCell():AddImage(SW.Trophies[trophyId].icon, { 40, 40 }), trophyId)
+                describe(row:AddCell(), trophyId, true)
                 if picking then
-                    local box = pick:AddCheckbox("Wear##" .. id, worn[slot] == id)
-                    boxes[id] = box
-                    allBoxes[id] = box
-                    box.OnChange = function(b)
+                    local checkbox = pickCell:AddCheckbox("Wear##" .. trophyId, worn[slot] == trophyId)
+                    boxes[trophyId] = checkbox
+                    allBoxes[trophyId] = checkbox
+                    checkbox.OnChange = function(changed)
                         note.Visible = false
-                        if b.Checked then
+                        if changed.Checked then
                             if not worn[slot] and wornCount() >= data.cap then
-                                b.Checked = false
+                                changed.Checked = false
                                 uiSound("UI_HUD_Shared_Close")
                                 note.Label = string.format("You're already wearing %d of %d. Untick one in another "
                                     .. "slot first (the Worn tab shows which).", data.cap, data.cap)
@@ -305,30 +317,30 @@ local function showRack(data)
                             end
                             if worn[slot] and boxes[worn[slot]] then boxes[worn[slot]].Checked = false end
                             -- one boss trophy at a time (two with apex predator), at the limit a new one drops an old one
-                            if SW.Trophies[id].boss then
+                            if SW.Trophies[trophyId].boss then
                                 local bosses = 0
-                                for other, wornId in pairs(worn) do
-                                    if other ~= slot and SW.Trophies[wornId].boss then bosses = bosses + 1 end
+                                for otherSlot, wornId in pairs(worn) do
+                                    if otherSlot ~= slot and SW.Trophies[wornId].boss then bosses = bosses + 1 end
                                 end
-                                for other, wornId in pairs(worn) do
-                                    if bosses >= data.bossCap and other ~= slot and SW.Trophies[wornId].boss then
-                                        worn[other] = nil
+                                for otherSlot, wornId in pairs(worn) do
+                                    if bosses >= data.bossCap and otherSlot ~= slot and SW.Trophies[wornId].boss then
+                                        worn[otherSlot] = nil
                                         bosses = bosses - 1
                                         if allBoxes[wornId] then allBoxes[wornId].Checked = false end
                                     end
                                 end
                             end
-                            worn[slot] = id
+                            worn[slot] = trophyId
                             uiSound("UI_HUD_Learn_Spell")
-                        elseif worn[slot] == id then
+                        elseif worn[slot] == trophyId then
                             worn[slot] = nil
                             uiSound("UI_HUD_ContextMenu_Select")
                         end
                         Ext.Net.PostMessageToServer("SW_Wear", Ext.Json.Stringify({ char = data.char, worn = worn }))
                         refresh()
                     end
-                elseif worn[slot] == id then
-                    pick:AddText("worn"):SetColor("Text", GOLD)
+                elseif worn[slot] == trophyId then
+                    pickCell:AddText("worn"):SetColor("Text", GOLD)
                 end
             end
         end
@@ -352,7 +364,7 @@ local picker, pickBody, pickMsg
 -- a newer message keeps the window up for its own full time
 local toastCount = 0
 
-local function showToast(text, colour, ms)
+local function showToast(text, colour, duration)
     if not toast then
         toast = Ext.IMGUI.NewWindow("Skinwalker")
         toast.Closeable = true
@@ -365,9 +377,9 @@ local function showToast(text, colour, ms)
     toast:SetSize({ 0, 0 })
     toast.Open = true
     toastCount = toastCount + 1
-    local mine = toastCount
-    Ext.Timer.WaitFor(ms or 5000, function()
-        if toastCount == mine then toast.Open = false end
+    local thisToast = toastCount
+    Ext.Timer.WaitFor(duration or 5000, function()
+        if toastCount == thisToast then toast.Open = false end
     end)
 end
 
@@ -383,31 +395,32 @@ local AFTER = {
 }
 
 Ext.RegisterNetListener("SW_Harvested", function(_, payload)
-    local msg = Ext.Json.Parse(payload)
+    local message = Ext.Json.Parse(payload)
     -- the server has settled it, so the popup has nothing left to answer
     if picker then
         pickMsg = nil
         picker.Open = false
     end
-    if msg.id then
-        showToast(string.format(AFTER[msg.result] or AFTER.rack, trophyName(msg.id)), nameColour(msg.id), 6000)
+    if message.id then
+        showToast(string.format(AFTER[message.result] or AFTER.rack, trophyName(message.id)), nameColour(message.id),
+            6000)
     else
-        showToast(msg.nothing and "Nothing left to harvest." or "Nothing new to take from this body.", nil, 4000)
+        showToast(message.nothing and "Nothing left to harvest." or "Nothing new to take from this body.", nil, 4000)
     end
 end)
 
--- now = fresh kill, on straight away in a fight. the server checks it's still there
-local function answerPick(id, wear, now)
+-- putOnNow = fresh kill, on straight away in a fight. the server checks it's still there
+local function answerPick(trophyId, wear, putOnNow)
     if not pickMsg then return end
-    uiSound(id and "UI_HUD_ContextMenu_Select" or "UI_HUD_Shared_Close")
+    uiSound(trophyId and "UI_HUD_ContextMenu_Select" or "UI_HUD_Shared_Close")
     Ext.Net.PostMessageToServer("SW_HarvestChoice", Ext.Json.Stringify({ char = pickMsg.char, corpse = pickMsg.corpse,
-        id = id, wear = wear == true, now = now == true }))
+        id = trophyId, wear = wear == true, now = putOnNow == true }))
     pickMsg = nil
     picker.Open = false
 end
 
 Ext.RegisterNetListener("SW_HarvestPick", function(_, payload)
-    local msg = Ext.Json.Parse(payload)
+    local message = Ext.Json.Parse(payload)
     if not picker then
         picker = Ext.IMGUI.NewWindow("Harvest##pick")
         picker.Closeable = true
@@ -416,90 +429,90 @@ Ext.RegisterNetListener("SW_HarvestPick", function(_, payload)
     end
     if pickBody then pickBody:Destroy() end
     pickBody = picker:AddGroup("pick")
-    pickMsg = msg
+    pickMsg = message
 
-    local title = pickBody:AddSeparatorText(msg.name ~= "" and msg.name or "Corpse")
+    local title = pickBody:AddSeparatorText(message.name ~= "" and message.name or "Corpse")
     title:SetColor("Text", GOLD)
     local anyNew = false
-    for _, offer in ipairs(msg.offers) do
+    for _, offer in ipairs(message.offers) do
         if not offer.owned then anyNew = true end
     end
     local intro = pickBody:AddText(anyNew and "Take one trophy:"
         or "Nothing new on this body, but Fresh Kill can put on one you have:")
     intro.TextWrapPos = 480
-    if msg.freshKill and anyNew then
-        local ready = pickBody:AddText("Fresh Kill is ready: one trophy from this body can go on right now, "
+    if message.freshKill and anyNew then
+        local readyText = pickBody:AddText("Fresh Kill is ready: one trophy from this body can go on right now, "
             .. "a new one or one you already have.")
-        ready:SetColor("Text", DIM)
-        ready.TextWrapPos = 480
+        readyText:SetColor("Text", DIM)
+        readyText.TextWrapPos = 480
     end
-    for _, offer in ipairs(msg.offers) do
-        local t = SW.Trophies[offer.id]
-        local icon = pickBody:AddImage(t.icon, { 40, 40 })
+    for _, offer in ipairs(message.offers) do
+        local trophy = SW.Trophies[offer.id]
+        local icon = pickBody:AddImage(trophy.icon, { 40, 40 })
         -- owned ones only light up when fresh kill can put them on
-        local greyed = offer.owned and not (msg.freshKill and offer.fits)
-        local tag = offer.worn and "  (wearing)" or offer.owned and "  (on your rack)" or ""
-        local name = pickBody:AddText(trophyName(offer.id) .. tag)
-        name.SameLine = true
-        name:SetColor("Text", greyed and DIM or nameColour(offer.id))
-        trophyTip(name, offer.id)
+        local greyed = offer.owned and not (message.freshKill and offer.fits)
+        local suffix = offer.worn and "  (wearing)" or offer.owned and "  (on your rack)" or ""
+        local nameText = pickBody:AddText(trophyName(offer.id) .. suffix)
+        nameText.SameLine = true
+        nameText:SetColor("Text", greyed and DIM or nameColour(offer.id))
+        trophyTip(nameText, offer.id)
         if greyed then icon.Tint = { 0.5, 0.5, 0.5, 0.6 } end
-        local slot = pickBody:AddText(t.boss and t.slot .. ", boss" or t.slot)
-        slot.SameLine = true
-        slot:SetColor("Text", greyed and DIM or GOLD)
+        local slotText = pickBody:AddText(trophy.boss and trophy.slot .. ", boss" or trophy.slot)
+        slotText.SameLine = true
+        slotText:SetColor("Text", greyed and DIM or GOLD)
         -- claws and jaws all open with the same natural weapon sentence, their own hit says more
-        local effect = pickBody:AddText(Ext.Loca.GetTranslatedString(t.hit or t.desc))
+        local effect = pickBody:AddText(Ext.Loca.GetTranslatedString(trophy.hit or trophy.desc))
         effect:SetColor("Text", greyed and DIM or GOLD_TEXT)
         -- a bit under the window width, a late scrollbar ate the end of 520-wide lines
         effect.TextWrapPos = 480
         -- say what each button does to what she's wearing, so the rack never has to be opened just for this
         if offer.fits and offer.replaces and not greyed then
-            local swap = pickBody:AddText("Wearing it takes off " .. trophyName(offer.replaces) .. ".")
-            swap:SetColor("Text", DIM)
+            local swapText = pickBody:AddText("Wearing it takes off " .. trophyName(offer.replaces) .. ".")
+            swapText:SetColor("Text", DIM)
         end
-        if msg.freshKill and offer.fits then
-            local now = pickBody:AddButton("Wear now (Fresh Kill)##n" .. offer.id)
-            now.OnClick = function() answerPick(offer.id, true, true) end
+        if message.freshKill and offer.fits then
+            local nowButton = pickBody:AddButton("Wear now (Fresh Kill)##n" .. offer.id)
+            nowButton.OnClick = function() answerPick(offer.id, true, true) end
         end
         if not offer.owned then
-            local later = msg.fight and " after the fight" or ""
+            local afterFight = message.fight and " after the fight" or ""
             -- the takes-off line sits above on its own, a long name pushed Keep on rack off the window
             if offer.fits and offer.replaces then
-                local wear = pickBody:AddButton(string.format("Take and wear%s##w%s", later, offer.id))
-                wear.OnClick = function() answerPick(offer.id, true) end
-                local keep = pickBody:AddButton("Keep on rack##k" .. offer.id)
-                keep.SameLine = true
-                keep.OnClick = function() answerPick(offer.id, false) end
+                local wearButton = pickBody:AddButton(string.format("Take and wear%s##w%s", afterFight, offer.id))
+                wearButton.OnClick = function() answerPick(offer.id, true) end
+                local keepButton = pickBody:AddButton("Keep on rack##k" .. offer.id)
+                keepButton.SameLine = true
+                keepButton.OnClick = function() answerPick(offer.id, false) end
             elseif offer.fits then
-                local wear = pickBody:AddButton(string.format("Take and wear%s##w%s", later, offer.id))
-                wear.OnClick = function() answerPick(offer.id, true) end
+                local wearButton = pickBody:AddButton(string.format("Take and wear%s##w%s", afterFight, offer.id))
+                wearButton.OnClick = function() answerPick(offer.id, true) end
             else
-                local keep = pickBody:AddButton("Take##k" .. offer.id)
-                keep.OnClick = function() answerPick(offer.id, false) end
-                local why = pickBody:AddText("Goes on your rack, no room to wear it right now.")
-                why.SameLine = true
-                why:SetColor("Text", DIM)
+                local keepButton = pickBody:AddButton("Take##k" .. offer.id)
+                keepButton.OnClick = function() answerPick(offer.id, false) end
+                local reason = pickBody:AddText("Goes on your rack, no room to wear it right now.")
+                reason.SameLine = true
+                reason:SetColor("Text", DIM)
             end
         end
         pickBody:AddSpacing()
     end
     pickBody:AddSeparator()
-    local cancel = pickBody:AddButton("Cancel")
-    cancel.OnClick = function() answerPick(nil) end
+    local cancelButton = pickBody:AddButton("Cancel")
+    cancelButton.OnClick = function() answerPick(nil) end
 
     -- middle of the screen, a bit high so it stays clear of the hotbar
-    local view = Ext.IMGUI.GetViewportSize()
+    local viewport = Ext.IMGUI.GetViewportSize()
     -- fixed width, 0 height makes imgui fit the height to what's in it. it measures last frame's content, so fit again
     -- once the new rows have been drawn
     picker:SetSize({ 520, 0 })
-    picker:SetPos({ view[1] / 2, view[2] * 0.42 }, nil, { 0.5, 0.5 })
+    picker:SetPos({ viewport[1] / 2, viewport[2] * 0.42 }, nil, { 0.5, 0.5 })
     uiSound("UI_HUD_ContextMenu_Open")
     picker.Open = true
     -- twice, wrapped lines can take another frame to settle
-    for _, ms in ipairs({ 100, 300 }) do
-        Ext.Timer.WaitFor(ms, function()
+    for _, delay in ipairs({ 100, 300 }) do
+        Ext.Timer.WaitFor(delay, function()
             picker:SetSize({ 520, 0 })
-            picker:SetPos({ view[1] / 2, view[2] * 0.42 }, nil, { 0.5, 0.5 })
+            picker:SetPos({ viewport[1] / 2, viewport[2] * 0.42 }, nil, { 0.5, 0.5 })
         end)
     end
 end)

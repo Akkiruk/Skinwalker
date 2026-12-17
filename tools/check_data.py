@@ -8,59 +8,62 @@ KB = r"C:\Users\rboon\Tools\bg3-dev-mcp\kb\kb.sqlite"
 GAMESTATS = r"C:\Users\rboon\BG3 Modpack Staging\v13\.cache\gamestats"
 bad = []
 
-for f in glob.glob(os.path.join(root, "**", "*.lsx"), recursive=True):
+for lsx_path in glob.glob(os.path.join(root, "**", "*.lsx"), recursive=True):
     try:
-        ET.parse(f)
-    except ET.ParseError as e:
-        bad.append(f"{f}: {e}")
+        ET.parse(lsx_path)
+    except ET.ParseError as err:
+        bad.append(f"{lsx_path}: {err}")
 
-loca = {c.get("contentuid"): c.text for c in ET.parse(glob.glob(os.path.join(root, "Localization", "English", "*.xml"))[0]).getroot()}
+loca = {content.get("contentuid"): content.text
+        for content in ET.parse(glob.glob(os.path.join(root, "Localization", "English", "*.xml"))[0]).getroot()}
 
 ours, refs, costs = {}, [], []
 icons = set(open(os.path.join(os.path.dirname(__file__), "vanilla_icons.txt")).read().split())
 fx = set(open(os.path.join(os.path.dirname(__file__), "vanilla_fx.txt")).read().split())
 line_re = re.compile(r'^(new entry "[^"]+"|type "\w+"|using "[^"]+"|data "\w+" "[^"]*")$')
-for f in glob.glob(os.path.join(root, "Public", "*", "Stats", "Generated", "Data", "*.txt")):
-    cur = None
-    for n, line in enumerate(open(f, encoding="utf-8").read().splitlines(), 1):
+for stats_path in glob.glob(os.path.join(root, "Public", "*", "Stats", "Generated", "Data", "*.txt")):
+    entry_name = None
+    for line_no, line in enumerate(open(stats_path, encoding="utf-8").read().splitlines(), 1):
         if not line:
             continue
         if not line_re.match(line):
-            bad.append(f"{os.path.basename(f)}:{n} odd line: {line}")
+            bad.append(f"{os.path.basename(stats_path)}:{line_no} odd line: {line}")
             continue
-        m = re.match(r'new entry "(.+)"', line)
-        if m:
-            cur = m.group(1)
-            ours[cur] = {}
+        match = re.match(r'new entry "(.+)"', line)
+        if match:
+            entry_name = match.group(1)
+            ours[entry_name] = {}
             continue
-        m = re.match(r'using "(.+)"', line)
-        if m:
-            refs.append((cur, "using", m.group(1)))
-        m = re.match(r'data "(\w+)" "(.*)"', line)
-        if m:
-            k, v = m.groups()
-            ours[cur][k] = v
-            if k in ("DisplayName", "Description") and v.split(";")[0] not in loca:
-                bad.append(f"{cur}.{k}: no loca for {v}")
+        match = re.match(r'using "(.+)"', line)
+        if match:
+            refs.append((entry_name, "using", match.group(1)))
+        match = re.match(r'data "(\w+)" "(.*)"', line)
+        if match:
+            field, value = match.groups()
+            ours[entry_name][field] = value
+            if field in ("DisplayName", "Description") and value.split(";")[0] not in loca:
+                bad.append(f"{entry_name}.{field}: no loca for {value}")
             # a missing icon only shows up as a yellow swirl in game
-            if k == "Icon" and v and v not in icons:
-                bad.append(f"{cur}.Icon: no vanilla icon {v}")
-            if k == "UseCosts":
-                costs += [(cur, c.split(":")[0]) for c in v.split(";") if c.startswith("SW_")]
+            if field == "Icon" and value and value not in icons:
+                bad.append(f"{entry_name}.Icon: no vanilla icon {value}")
+            if field == "UseCosts":
+                costs += [(entry_name, cost.split(":")[0]) for cost in value.split(";") if cost.startswith("SW_")]
             # looks are only ever borrowed from vanilla, a typo there just plays nothing
-            if re.search(r"Effect|Sound|Animation", k):
-                bad += [f"{cur}.{k}: not a vanilla effect or sound: {t}" for t in re.split(r"[,;]", v) if t and t not in fx]
-            if v.count("(") != v.count(")"):
-                bad.append(f"{cur}.{k}: unbalanced parens")
+            if re.search(r"Effect|Sound|Animation", field):
+                bad += [f"{entry_name}.{field}: not a vanilla effect or sound: {token}"
+                        for token in re.split(r"[,;]", value) if token and token not in fx]
+            if value.count("(") != value.count(")"):
+                bad.append(f"{entry_name}.{field}: unbalanced parens")
             # a 35-way "or" condition hung the main menu load for minutes, split those up
-            if v.count(" or ") > 10 or len(v) > 2000:
-                bad.append(f"{cur}.{k}: expression too big ({len(v)} chars, {v.count(' or ')} ors)")
-            for s in re.findall(r"(?:UnlockSpell\(|ApplyStatus\((?:SELF,|SWAP,)?|RemoveStatus\((?:SELF,)?|HasStatus\(')([A-Z][A-Za-z_0-9]+)", v):
-                refs.append((cur, k, s))
-            for s in re.findall(r"HasPassive\('(\w+)'", v):
-                refs.append((cur, k, s))
-            if k in ("ContainerSpells", "SpellContainerID"):
-                refs += [(cur, k, s) for s in v.split(";") if s]
+            if value.count(" or ") > 10 or len(value) > 2000:
+                bad.append(f"{entry_name}.{field}: expression too big ({len(value)} chars, {value.count(' or ')} ors)")
+            for ref_name in re.findall(r"(?:UnlockSpell\(|ApplyStatus\((?:SELF,|SWAP,)?|RemoveStatus\((?:SELF,)?"
+                                       r"|HasStatus\(')([A-Z][A-Za-z_0-9]+)", value):
+                refs.append((entry_name, field, ref_name))
+            for ref_name in re.findall(r"HasPassive\('(\w+)'", value):
+                refs.append((entry_name, field, ref_name))
+            if field in ("ContainerSpells", "SpellContainerID"):
+                refs += [(entry_name, field, ref_name) for ref_name in value.split(";") if ref_name]
 
 # OnDamaged runs with the attacker as source, so SELF lands on whoever hit you. no target = the owner.
 # sticky skin and spider plates are meant for the attacker
@@ -73,37 +76,39 @@ for name, fields in ours.items():
 for name, fields in ours.items():
     if "OnDamaged" not in fields.get("StatsFunctorContext", ""):
         continue
-    for st in re.findall(r"ApplyStatus\(SELF,(\w+)", fields.get("StatsFunctors", "")):
-        if "SourceSpellDC()" in ours.get(st, {}).get("OnApplyFunctors", ""):
-            bad.append(f"{name}: {st} rolls its save against the attacker's own DC")
+    for status in re.findall(r"ApplyStatus\(SELF,(\w+)", fields.get("StatsFunctors", "")):
+        if "SourceSpellDC()" in ours.get(status, {}).get("OnApplyFunctors", ""):
+            bad.append(f"{name}: {status} rolls its save against the attacker's own DC")
 
 resources = set()
-for f in glob.glob(os.path.join(root, "Public", "*", "**", "*.lsx"), recursive=True):
-    for attr in ET.parse(f).getroot().iter("attribute"):
+for lsx_path in glob.glob(os.path.join(root, "Public", "*", "**", "*.lsx"), recursive=True):
+    for attr in ET.parse(lsx_path).getroot().iter("attribute"):
         if attr.get("id") in ("Spells", "PassivesAdded"):
-            refs += [(os.path.basename(f), attr.get("id"), s) for s in attr.get("value").split(";") if s]
+            refs += [(os.path.basename(lsx_path), attr.get("id"), ref_name)
+                     for ref_name in attr.get("value").split(";") if ref_name]
         if attr.get("id") == "Passives":
             # the game reads a semicolon passive list as empty, no error anywhere
             if ";" in attr.get("value"):
-                bad.append(f"{f}: PassiveList Passives must be comma separated")
-            refs += [(os.path.basename(f), "Passives", s) for s in attr.get("value").split(",") if s]
-        if attr.get("id") == "Name" and "ActionResourceDefinitions" in f:
+                bad.append(f"{lsx_path}: PassiveList Passives must be comma separated")
+            refs += [(os.path.basename(lsx_path), "Passives", ref_name)
+                     for ref_name in attr.get("value").split(",") if ref_name]
+        if attr.get("id") == "Name" and "ActionResourceDefinitions" in lsx_path:
             resources.add(attr.get("value"))
         if attr.get("type") == "TranslatedString" and attr.get("handle") not in loca:
-            bad.append(f"{f}: no loca for {attr.get('handle')}")
+            bad.append(f"{lsx_path}: no loca for {attr.get('handle')}")
 
 # the designer's rule: a creature offers at most one trophy per slot (boss trophies count separately)
 seen = {}
-for f in glob.glob(os.path.join(root, "Mods", "*", "ScriptExtender", "Lua", "Trophies.lua")):
-    for m in re.finditer(r'(\w+) = \{ slot = "(\w+)".*?creatures = \{([^}]*)\}.*?boss = (\w+)', open(f).read()):
-        trophy, slot, creatures, boss = m.groups()
+for lua_path in glob.glob(os.path.join(root, "Mods", "*", "ScriptExtender", "Lua", "Trophies.lua")):
+    for match in re.finditer(r'(\w+) = \{ slot = "(\w+)".*?creatures = \{([^}]*)\}.*?boss = (\w+)', open(lua_path).read()):
+        trophy, slot, creatures, boss = match.groups()
         for creature in re.findall(r'"(\w+)"', creatures):
             other = seen.setdefault((creature, slot, boss), trophy)
             if other != trophy:
                 bad.append(f"{creature} offers two {slot} trophies: {other} and {trophy}")
 
     # designer's rule: every heart costs the heart charge. relentless is the one long rest passive
-    for heart in re.findall(r'(\w+) = \{ slot = "Heart"', open(f).read()):
+    for heart in re.findall(r'(\w+) = \{ slot = "Heart"', open(lua_path).read()):
         if heart == "Relentless":
             continue
         passive = ours.get("SW_T_" + heart, {})
@@ -133,9 +138,9 @@ for name, fields in ours.items():
             bad.append(f"{other} and {name} are both called {shown}")
 
 # the stats kb and the unpacked game stats only exist on the PC this is built on, elsewhere skip those checks
-kb = sqlite3.connect(KB) if os.path.exists(KB) else None
+stats_kb = sqlite3.connect(KB) if os.path.exists(KB) else None
 def known(name):
-    return name in ours or kb is None or kb.execute("select 1 from stats_content where c0=?", (name,)).fetchone()
+    return name in ours or stats_kb is None or stats_kb.execute("select 1 from stats_content where c0=?", (name,)).fetchone()
 bad += [f"{who}.UseCosts: no resource {name}" for who, name in costs if name not in resources]
 for who, field, name in refs:
     # status groups (RemoveStatus(SG_Poisoned)) aren't stats entries
@@ -145,18 +150,18 @@ for who, field, name in refs:
 # a container field picked up through "using" turns the hotbar button into an empty spell panel.
 # the kb json has no SpellContainerID, so vanilla comes from the unpacked game stats
 vanilla = {}
-for f in glob.glob(os.path.join(GAMESTATS, "*", "Public", "*", "Stats", "Generated", "Data", "Spell_*.txt")):
-    cur = None
-    for line in open(f, encoding="utf-8", errors="replace"):
-        m = re.match(r'(new entry|using|data) "([^"]+)"(?: "(.*)")?', line)
-        if not m or (cur is None and m.group(1) != "new entry"):
+for stats_path in glob.glob(os.path.join(GAMESTATS, "*", "Public", "*", "Stats", "Generated", "Data", "Spell_*.txt")):
+    current = None
+    for line in open(stats_path, encoding="utf-8", errors="replace"):
+        match = re.match(r'(new entry|using|data) "([^"]+)"(?: "(.*)")?', line)
+        if not match or (current is None and match.group(1) != "new entry"):
             continue
-        if m.group(1) == "new entry":
-            cur = vanilla[m.group(2)] = {}
-        elif m.group(1) == "using":
-            cur["using"] = m.group(2)
+        if match.group(1) == "new entry":
+            current = vanilla[match.group(2)] = {}
+        elif match.group(1) == "using":
+            current["using"] = match.group(2)
         else:
-            cur[m.group(2)] = m.group(3)
+            current[match.group(2)] = match.group(3)
 parents = {who: name for who, field, name in refs if field == "using"}
 for name, fields in ours.items():
     if not name.startswith(("Shout_", "Target_", "Projectile_", "Rush_", "Zone_", "Teleportation_", "Throw_")):
