@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="Progressions">
+        <node id="root">
+            <children>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="3"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_Harvest;SW_TrophyRack;SW_FirstHunt;SW_HuntersTally"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(7a3b9247-0d18-5eae-9be0-f87b6ec65d20,,,,AlwaysPrepared);SelectPassives(79c4494f-24f5-5824-8918-b4af37e1a9bd,2,SkinwalkerFirstHunt)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="39082e24-df43-5929-a67d-de374d5be4dd"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="5"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_BarbedShots;SW_Barbed_WolfJaws;SW_Barbed_BearClaws;SW_Barbed_SpiderJaws;SW_Barbed_OwlbearClaws;SW_Barbed_DireBite;SW_Barbed_BurningTusks;SW_Barbed_DiggingClaws;SW_Barbed_ScavengerBite;SW_Barbed_HoundBite;SW_Barbed_BloodBite;SW_Barbed_EyePeck;SW_Barbed_FilthyBite;SW_Barbed_ViperFangs;SW_Barbed_Pincer;SW_Barbed_PhaseFangs;SW_Barbed_BladeLimbs;SW_Barbed_EttercapClaws;SW_Barbed_CubNip;SW_Barbed_WorgBite;SW_Barbed_Hooks;SW_Barbed_BuletteBite;SW_Barbed_TentacleLash;SW_Barbed_ShadowBite;SW_Barbed_AcidMaw;SW_Barbed_RaptorBite;SW_Barbed_MatriarchTalons;SW_Barbed_ColossaBite;SW_Barbed_GildedHorns;SW_Barbed_AncientHooks;SW_Barbed_EngulfingBite;SW_Barbed_MeenlockClaws;SW_Barbed_GazingBite;SW_Barbed_RedTalon"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(24a2045f-c175-5485-ad87-ee34b31c1dba,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="6f23ee21-76e6-5724-bc0e-c9545edf9866"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="7"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_QuickChange;SW_KnowYourPrey;SW_StrongHeart"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="db3bae46-13ab-5813-a16d-ec2d97c90cf5"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="9"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(7b3f2353-ee9b-5872-8a7d-e17194409e6a,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="ee9d92c6-1628-5edc-9a68-3b4eefbfac3e"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="11"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_ApexPredator;SW_BecomeTheBeast;SW_StrongerHeart;SW_FeralFlurry;SW_FeralFlurry_2"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(1241dbfd-02ad-5aac-a56f-57b8b14f2f40,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="41ba6ce9-1956-5fa9-85d6-f6ba0a5bec07"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="12"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="36279bbc-b010-581f-87bf-589191d93d1b"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="13"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(e8c3ca89-08eb-533b-9b0c-292f11c53dde,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="2e2f6f8d-f8a6-5dc2-8c5c-1b6ab3d34192"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="15"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_PerfectPredator;SW_MightyHeart"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="c016cc49-7a75-5614-b838-c0b5d97ec8da"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="17"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(40b90e46-902b-5d4d-918a-e2d42be87f19,,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="1e185a5a-1979-5ac3-8b3b-e7e3770c4ac5"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="20"/>
+                    <attribute id="Name" type="LSString" value="Skinwalker"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SW_EndlessHunt"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="07f212a5-75fb-5291-82c5-ef0b5a3c85cd"/>
+                    <attribute id="UUID" type="guid" value="e1658dd7-4e32-57c5-83b3-84416148c955"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

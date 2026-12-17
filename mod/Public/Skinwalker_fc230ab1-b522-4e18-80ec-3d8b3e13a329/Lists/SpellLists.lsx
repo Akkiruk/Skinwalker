@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="SpellLists">
+        <node id="root">
+            <children>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 3"/>
+                    <attribute id="Spells" type="LSString" value="Target_Command_Container;Target_SW_Harvest;Shout_SW_TrophyRack"/>
+                    <attribute id="UUID" type="guid" value="7a3b9247-0d18-5eae-9be0-f87b6ec65d20"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 5"/>
+                    <attribute id="Spells" type="LSString" value="Target_EnhanceAbility"/>
+                    <attribute id="UUID" type="guid" value="24a2045f-c175-5485-ad87-ee34b31c1dba"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 9"/>
+                    <attribute id="Spells" type="LSString" value="Target_SpeakWithDead"/>
+                    <attribute id="UUID" type="guid" value="7b3f2353-ee9b-5872-8a7d-e17194409e6a"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 11"/>
+                    <attribute id="Spells" type="LSString" value="Shout_SW_BecomeTheBeast"/>
+                    <attribute id="UUID" type="guid" value="1241dbfd-02ad-5aac-a56f-57b8b14f2f40"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 13"/>
+                    <attribute id="Spells" type="LSString" value="Target_DominateBeast"/>
+                    <attribute id="UUID" type="guid" value="e8c3ca89-08eb-533b-9b0c-292f11c53dde"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 17"/>
+                    <attribute id="Spells" type="LSString" value="Target_HoldMonster"/>
+                    <attribute id="UUID" type="guid" value="40b90e46-902b-5d4d-918a-e2d42be87f19"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Skinwalker 12 (old)"/>
+                    <attribute id="Spells" type="LSString" value="Shout_SW_BecomeTheBeast"/>
+                    <attribute id="UUID" type="guid" value="4ba60d1f-88d0-5fad-9bf3-71c365d8cc2b"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

@@ -1,0 +1,13 @@
+new entry "Interrupt_SW_FacelessGuard"
+type "InterruptData"
+data "DisplayName" "h8f5e3f81gfe32g5fa2g9a18g0ee95e90cfbd;1"
+data "Description" "h83e35983g4e36g5c93gbfdcgc5b5bed0e798;1"
+data "Icon" "Action_Paladin_DivineGuardian"
+data "InterruptContext" "OnPostRoll"
+data "InterruptContextScope" "Nearby"
+data "Container" "YesNoDecision"
+data "Conditions" "IsAbleToReact(context.Observer) and not Self(context.Source,context.Observer) and not Self(context.Target,context.Observer) and Ally(context.Target,context.Observer) and HasInterruptedAttack() and not DistanceToEntityGreaterThan(2,context.ObserverPosition,context.Target) and not AnyEntityIsItem() and IsRerollInterruptInteresting(context.Source) and not InterruptHasDisadvantage() and HasActionResource('SW_HeartCharge',1,0,false,false,context.Observer);"
+data "Properties" "SetDisadvantage();"
+data "Cost" "ReactionActionPoint:1;SW_HeartCharge:1;"
+data "InterruptDefaultValue" "Ask"
+

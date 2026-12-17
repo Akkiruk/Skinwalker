@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="he680483bgf4e6g5a4fgb8e7gc8aff041b473" version="1">1d6 piercing, Str save or knocked Prone</content>
+  <content contentuid="hd4eafb49g0119g59a3g9718g44dbf7beb4ba" version="1">Wolf Bite</content>
+  <content contentuid="haec82a3eg6df4g5294gbbbagfa95aeb99218" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h6e29f948ga7d5g5be2ga0e4gf081a666bbc7" version="1">Wolf Bite</content>
+  <content contentuid="h945bdb96g54c3g5e91g83cegf8617fa97f09" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h507c5accg3380g5c04ga8aag6a7c60183512" version="1">Wolf Bite</content>
+  <content contentuid="h6f2ae454g3149g5d56g912bga6d6c006cf6d" version="1">Add Wolf Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h71738dd7gc305g5924g8986gd96c36bed9e5" version="1">Wolf Nose</content>
+  <content contentuid="h9ddb2037gcb47g5035gb226ga2973461bf92" version="1">You have Advantage on Perception checks.</content>
+  <content contentuid="hdc912d9ag32c8g5256gbb78gb36cde274a92" version="1">Wolf Nose</content>
+  <content contentuid="h21f688bbgcac5g564fgbc91g3f94e2027f3e" version="1">Add Wolf Nose to your trophy rack (Senses). You have Advantage on Perception checks.</content>
+  <content contentuid="hacc5ab54ge429g56e3gbea4g8d38d6a24c8e" version="1">Boar Hide</content>
+  <content contentuid="hfdfa9ee4g4178g50e0ga1e9g4baec5706831" version="1">+1 Armour Class (+2 with Perfect Predator). Stacks with armour.</content>
+  <content contentuid="hbb097b89g62afg5070g9fdeg62b28d7380e0" version="1">Boar Hide</content>
+  <content contentuid="h8dd8c720g0cf7g5b63g8a2bgdf9246891c47" version="1">Add Boar Hide to your trophy rack (Hide). +1 Armour Class (+2 with Perfect Predator). Stacks with armour.</content>
+  <content contentuid="hcfd40c7dg0d2cg534aga169g1df1c382f93b" version="1">1d10 slashing + unarmed, Str save or shoved 3m away</content>
+  <content contentuid="he63073edg6b71g599dg9217gfc659a99bd4c" version="1">Bear Claws</content>
+  <content contentuid="h149d4becgaa3fg567cg9442g064a04302f58" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="haf6d3e17gca17g5abdga7fdg3dc598eeb6ff" version="1">Bear Claws</content>
+  <content contentuid="hc241fad9gc975g53e3g89abg96e31a2ee9c3" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h294163d3gb0f7g529ag8cd0g600bf9133615" version="1">Bear Claws</content>
+  <content contentuid="h313a39d2g6601g5fabgb2b4gd9d2531d0690" version="1">Add Bear Claws to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hb7ed71e2g6c86g5020g9dfdg9a608118811f" version="1">Spider Eyes</content>
+  <content contentuid="hab2a74efgd9a1g5574gb21dgfc69e41615a3" version="1">You have Darkvision out to 12m. Web Sense: invisible enemies standing in a web within 18m make a Dexterity save or are revealed.</content>
+  <content contentuid="h50224635gf7aeg5db7gb45dgaf96c7002e79" version="1">Spider Eyes</content>
+  <content contentuid="h163b942ag24dbg58fbg81d3g462e503d8f6c" version="1">Add Spider Eyes to your trophy rack (Senses). You have Darkvision out to 12m. Web Sense: invisible enemies standing in a web within 18m make a Dexterity save or are revealed.</content>
+  <content contentuid="h2295a98fg6f76g5bedga1bdga3fa8847794f" version="1">Hyena Lope</content>
+  <content contentuid="h4521cc22g4bb2g5ebeg8752g138b1372fe07" version="1">Your movement speed increases by 3m.</content>
+  <content contentuid="h202bd6aag2501g554eg9132gc379a14fd0bc" version="1">Hyena Lope</content>
+  <content contentuid="h4bea2336g9f45g55b8gb63cgc3aae6dcf2c1" version="1">Add Hyena Lope to your trophy rack (Legs). Your movement speed increases by 3m.</content>
+  <content contentuid="hf9343660g79b1g5cbfgbde4gea70938923b6" version="1">Bear Hide</content>
+  <content contentuid="hc27d3a74gca45g56fbgb4dbg88e844be3885" version="1">Your hit point maximum increases by 1 for every Ranger level.</content>
+  <content contentuid="h4a67a677g97f2g520eg8504g9fae017c6a4a" version="1">Bear Hide</content>
+  <content contentuid="ha0b0ba74gea01g5f91gaeb3g80f8390e5870" version="1">Add Bear Hide to your trophy rack (Hide). Your hit point maximum increases by 1 for every Ranger level.</content>
+  <content contentuid="hcd1d3801g6e21g5bbbgad40g2071380c3deb" version="1">Hive Hide</content>
+  <content contentuid="h3edc123ag9cceg5b64ga39eg8d55d1b55a14" version="1">Bees nest in the fur. When a melee attack hits you, the attacker takes 1d4 piercing damage.</content>
+  <content contentuid="h1a9616fdg89c5g5a97g83d4g66d4585e6b8d" version="1">Hive Hide</content>
+  <content contentuid="h6d69d626g4856g59a8g93d3ga909449edb34" version="1">Add Hive Hide to your trophy rack (Hide). Bees nest in the fur. When a melee attack hits you, the attacker takes 1d4 piercing damage.</content>
+  <content contentuid="h897a0ccdgd3ceg5b06gb21eg59fa17fa4f80" version="1">1d6 piercing, Con save or Poisoned for 2 turns</content>
+  <content contentuid="h1bc9aea3g4d00g5ce1g8e95gcb9e0e369954" version="1">Spider Fangs</content>
+  <content contentuid="ha9a6c114g0953g5ff8g9264gea3caa7d356d" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5fc6a965g9fe9g5040gae99gdaa04186134d" version="1">Spider Fangs</content>
+  <content contentuid="hd649d4b6g3ba2g5f00g9ef3g7aa6a892195b" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h152794cbg229fg56a4ga5e0ge03b8b7711a0" version="1">Spider Fangs</content>
+  <content contentuid="ha4d66c19g9e3fg5cbdg91eag1cc8a2630709" version="1">Add Spider Fangs to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha630ba6cg880cg5733g853cg9ecc73dd959d" version="1">Scuttle</content>
+  <content contentuid="h5107a134g517dg5dabgaa74g1ad611b0d0de" version="1">You gain Scuttle: a bonus action leap of up to 9m, up walls and onto ledges.</content>
+  <content contentuid="h55efc730gd76cg5fbegb730gea8876089a12" version="1">Scuttle</content>
+  <content contentuid="hcb5f3aa4g61fbg5145g8c90g6745001f6fb1" version="1">Add Scuttle to your trophy rack (Legs). You gain Scuttle: a bonus action leap of up to 9m, up walls and onto ledges.</content>
+  <content contentuid="h8331f8ceg8aaag5860gba86g9e6dd38e9c1a" version="1">1d10 slashing + unarmed, Str save or shoved 3m away and knocked Prone</content>
+  <content contentuid="h3924cd09gb8c0g55b2g8404g9ceb92edf8bf" version="1">Owlbear Talons</content>
+  <content contentuid="h55f666a2gc5afg5f33gbd43g3567a355d83e" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h2fa9ceb5g14afg5036ga617g9de7358b6820" version="1">Owlbear Talons</content>
+  <content contentuid="h1301f9a1gd301g59c5g9009gbd20dec09178" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hf5b69c95g23d7g5ad0g91d0gb9d5fa8be375" version="1">Owlbear Talons</content>
+  <content contentuid="he1013a82gefdag5b62gaa4ag2d9296ec8a39" version="1">Add Owlbear Talons to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h9c272c6bg193fg56a3gb968g67f297005479" version="1">Phase Step</content>
+  <content contentuid="hf94c651cg0cb8g5178gad22gef4944c7eff9" version="1">You gain Phase Step: teleport up to 9m as a bonus action. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h4945ed4cg4b3dg59a7g8586g29c0b5d70c9c" version="1">Phase Step</content>
+  <content contentuid="h772a2bc3g9865g5612g90e9g6cc918d8094f" version="1">Add Phase Step to your trophy rack (Heart). You gain Phase Step: teleport up to 9m as a bonus action. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h441edf7bgcb4bg51d6g98b5g65801ef515e0" version="1">Ettercap Web</content>
+  <content contentuid="he1149e86gb5d3g562eg9683g58022df1a490" version="1">You gain Ettercap Web: cast Web without a spell slot. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h90523c6bgc85dg57afga721g5a77ebbfeb79" version="1">Ettercap Web</content>
+  <content contentuid="h4d374c34gcd5cg5c14g8712gf75599423a7b" version="1">Add Ettercap Web to your trophy rack (Heart). You gain Ettercap Web: cast Web without a spell slot. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h97cbc465g704bg5d35gb021g0190d243bd1d" version="1">Pack Howl</content>
+  <content contentuid="hed586dfcg9165g5147gadf7g5a2f16ab6b50" version="1">You gain Pack Howl: as a bonus action, allies within 9m add 1d4 to their attack rolls for 2 turns. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h3c7db5d4g2910g5af6g858dg32de3df36efd" version="1">Pack Howl</content>
+  <content contentuid="h798d4961g1fdfg54eaga57cg3d27f701b67f" version="1">Add Pack Howl to your trophy rack (Heart). You gain Pack Howl: as a bonus action, allies within 9m add 1d4 to their attack rolls for 2 turns. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h93f24a20gd592g54a6g9f80g3a5b9210ad3e" version="1">1d8 piercing +1d4 with an ally next to it, Str save or knocked Prone</content>
+  <content contentuid="he02f1d33g203bg562bg9511gfeed6f16bda2" version="1">Dire Bite</content>
+  <content contentuid="h3c474a18g5455g5847gaa73g67099025296d" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing if one of your allies is next to the target. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h8d8c1261g55c8g5039gbfa7g141451897227" version="1">Dire Bite</content>
+  <content contentuid="h0f4c2a6ag6d2cg5b6ag9baegfa6270ef81ee" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing if one of your allies is next to the target. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd5f9d9a9gfad4g5383ga614gdc24ddb8e963" version="1">Dire Bite</content>
+  <content contentuid="h8cfaba66g477cg5030g9054g7e476375de32" version="1">Add Dire Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing if one of your allies is next to the target. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hcdfefc25gf1f3g5730g939ag0c2894295189" version="1">Pack Alert</content>
+  <content contentuid="ha7e2afa8g29e3g5975ga289g1c1c0e790648" version="1">You and allies within 9m can't be Surprised.</content>
+  <content contentuid="h91756c3cge021g5823gaf74g2ef13a444f10" version="1">Pack Alert</content>
+  <content contentuid="h4e20cbe4gdc74g5c8bg9c0eg36e772c8ed98" version="1">Add Pack Alert to your trophy rack (Senses). You and allies within 9m can't be Surprised.</content>
+  <content contentuid="h706f2950g2378g547agaaabg618be9faf1d6" version="1">Alpha Howl</content>
+  <content contentuid="h61e71a5cge1acg5e4fg9b1egda4601031a6c" version="1">You gain Alpha Howl: enemies within 6m make a Wisdom save or are Frightened for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h71e1b305gffaag57deg8ea8g9b424831df32" version="1">Alpha Howl</content>
+  <content contentuid="hd01ee573g8cc2g554cg8a1egd05b262e2e31" version="1">Add Alpha Howl to your trophy rack (Heart). You gain Alpha Howl: enemies within 6m make a Wisdom save or are Frightened for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h6bc8066dgbedcg55bcgb94eg3cc189beef70" version="1">Honey Feast</content>
+  <content contentuid="h06920441g571bg576cg84ecg262a11d82e36" version="1">You gain Honey Feast: as a bonus action, heal 1d10 + your Ranger level and end Poisoned on yourself. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h36bb1e89g79c4g55a6ga181g50d7a0d3c108" version="1">Honey Feast</content>
+  <content contentuid="h638f80c1g760cg59bdg9d61g99a84cc9365d" version="1">Add Honey Feast to your trophy rack (Heart). You gain Honey Feast: as a bonus action, heal 1d10 + your Ranger level and end Poisoned on yourself. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h0b7bbbcfg6542g52f0ga1fagc63e0ec2aaf4" version="1">Maul</content>
+  <content contentuid="h52aa90c8g98ebg5980ga5a9gd65ab2cc2ea2" version="1">You gain Maul: an action that strikes twice like a bear, 1d8 slashing each. After the first hit the target makes a Strength save or is knocked Prone. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hb5f5f6aeg466eg564ega624ga94db79adcbc" version="1">Maul</content>
+  <content contentuid="h7e8c90edgbc6fg55b7g81b3g64941467b63b" version="1">Add Maul to your trophy rack (Heart). You gain Maul: an action that strikes twice like a bear, 1d8 slashing each. After the first hit the target makes a Strength save or is knocked Prone. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h401ca2d4g6cd4g502fg8d1cg55b84a956f35" version="1">Boar Charge</content>
+  <content contentuid="h732e060dgdcb4g5205gba17g168a9d16c276" version="1">You gain Boar Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is knocked Prone.</content>
+  <content contentuid="h7dd9918bg91c7g54a8gbe51gaa19ed09bd30" version="1">Boar Charge</content>
+  <content contentuid="hb896c6eag039cg58c3ga251gcb9df6b0fef3" version="1">Add Boar Charge to your trophy rack (Legs). You gain Boar Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is knocked Prone.</content>
+  <content contentuid="h01bcd616ga43bg55dfg87c9ge7bbb72bcd04" version="1">Relentless</content>
+  <content contentuid="haeb83dfcg5053g5d39g98c3gc755f425174a" version="1">Once per long rest, when you would drop to 0 hit points you drop to 1 instead.</content>
+  <content contentuid="h9c90307dgcb6dg544egaed2ga1906ab8fa76" version="1">Relentless</content>
+  <content contentuid="ha3292703g6106g50fcg8d99g810f74bebb4b" version="1">Add Relentless to your trophy rack (Heart). Once per long rest, when you would drop to 0 hit points you drop to 1 instead.</content>
+  <content contentuid="hd04b3f7bga5e6g59f4g959ag67343aca88af" version="1">Hellhide</content>
+  <content contentuid="h4270dfa2g4a8dg5143ga5b7gca2e52d2535a" version="1">You resist Fire damage.</content>
+  <content contentuid="h84bc8652g5283g5298gb72bg574b64eee33e" version="1">Hellhide</content>
+  <content contentuid="h0e52dee0gb571g5b3ag818eg4135ef4f141f" version="1">Add Hellhide to your trophy rack (Hide). You resist Fire damage.</content>
+  <content contentuid="he6260be5ga13fg5309g88f2g58e882b3a08b" version="1">1d6 piercing, Dex save or catches fire</content>
+  <content contentuid="hf58a7b56gf9acg56e0g9defgb7eca0198a83" version="1">Burning Tusks</content>
+  <content contentuid="h8a25b43eg60e6g5d67g80cdgfc0e293456da" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or catches fire. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h1e47802egdffdg5ac6g80e3gd0cf2c05e456" version="1">Burning Tusks</content>
+  <content contentuid="h98ceba4fg1edcg58ebg8b0agbdd7125058e3" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or catches fire. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h31d5945eg268cg5ddcg978dgc7e17c7c703e" version="1">Burning Tusks</content>
+  <content contentuid="h6c87b336gb56cg550cgb3f2g770c5cbd6f98" version="1">Add Burning Tusks to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or catches fire. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h8cc4a546g1c83g5b8dgac25g32d24f55bb65" version="1">Hellfire Charge</content>
+  <content contentuid="h28b38299g0e84g58b5g9c5ag6a642dd4fa4b" version="1">You gain Hellfire Charge: a Boar Charge that leaves the ground burning where you stop.</content>
+  <content contentuid="h3206711bgc977g5bfeg90c4g57769d9db32b" version="1">Hellfire Charge</content>
+  <content contentuid="h3aa522c6g771fg5e5fgb1d0g7f7d07b44c51" version="1">Add Hellfire Charge to your trophy rack (Legs). You gain Hellfire Charge: a Boar Charge that leaves the ground burning where you stop.</content>
+  <content contentuid="h084d2bb3gda16g5af1ga0a5g60d69c01958e" version="1">1d10 slashing + unarmed, Dex save or loses 3m of movement</content>
+  <content contentuid="h67ef12bbg8735g50e2g9c96g2500ff290bdf" version="1">Digging Claws</content>
+  <content contentuid="hba5d4d78g0360g5205gb4cfg269c1dc613ac" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Dexterity save or loses 3m of movement. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha16789b3ga500g5dbbgaf90g9afa523c1bd7" version="1">Digging Claws</content>
+  <content contentuid="h411c1d3cg23adg5cbbgbeaege576d3c278ee" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Dexterity save or loses 3m of movement. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h381b685fg4e8bg524bgba94g7630b97f54f7" version="1">Digging Claws</content>
+  <content contentuid="h79b17839g7958g5c7egb177g70663bf9f7e6" version="1">Add Digging Claws to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Dexterity save or loses 3m of movement. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h39a77776g61f0g5831g8e3bg434755c61e14" version="1">Dig In</content>
+  <content contentuid="he634f743g1f5dg5630gbce6gb889a47d3aef" version="1">In combat, until you move on your turn you can't be knocked Prone or pushed.</content>
+  <content contentuid="h46a318ecgaaa3g5d01g98bcg793fdf8566e1" version="1">Dig In</content>
+  <content contentuid="h6abbd5a4ga761g5fa3gb05fg57d5ad2d685a" version="1">Add Dig In to your trophy rack (Legs). In combat, until you move on your turn you can't be knocked Prone or pushed.</content>
+  <content contentuid="h1d35bf95g0152g5e29ga006ge3f538185a02" version="1">1d6 piercing, deals an extra 1d4 piercing to a target below half its hit points</content>
+  <content contentuid="h9dae87b3g6231g59eegbd58g9c5a90a3aef4" version="1">Scavenger Bite</content>
+  <content contentuid="hb12124e8g6b3ag5b63gbb24g0b82a5b13c19" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing to a target below half its hit points. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h99657992gd36cg5da4g8e64g2f1e124e5a0b" version="1">Scavenger Bite</content>
+  <content contentuid="hc6b0ced9g99acg53d4gb4feg0e9b2c55de4b" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing to a target below half its hit points. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h1c5e4405ga64fg5a44g82f8g514ff1a7f24c" version="1">Scavenger Bite</content>
+  <content contentuid="h9c16ffbcg9a46g5543g8923gf3ace9d93c2e" version="1">Add Scavenger Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 piercing to a target below half its hit points. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h0fc57e93g6710g509fgac43gd89547c6adf3" version="1">Rampage</content>
+  <content contentuid="h16cb4f86g86c7g5622gbc64ga5ed0849bd4f" version="1">When your melee attack kills a creature you gain 4.5m of movement and an extra bonus action for a bite. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h964cf059gfa7cg502cgb815g3b8d71e9a8d4" version="1">Rampage</content>
+  <content contentuid="h842749e1gf579g5dafg868cg87da99ffbf9f" version="1">Add Rampage to your trophy rack (Heart). When your melee attack kills a creature you gain 4.5m of movement and an extra bonus action for a bite. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hf512c9e5g9091g5552gb3ddg470ef637d4d2" version="1">Smell Weakness</content>
+  <content contentuid="hfeb77e35g1747g5d0cgbedag9bc435a770b8" version="1">+2 to attack rolls against Bleeding creatures (a Gaping Wound counts).</content>
+  <content contentuid="hebe658b2gf727g5ddbg8e4fg39df71a987fd" version="1">Smell Weakness</content>
+  <content contentuid="hce714a0fgd596g55d3ga70agebf4599f26d3" version="1">Add Smell Weakness to your trophy rack (Senses). +2 to attack rolls against Bleeding creatures (a Gaping Wound counts).</content>
+  <content contentuid="h8c2203beg7fbdg5ba8ga24fg9544e106a683" version="1">Pounce</content>
+  <content contentuid="h7f3245f7gc7edg5fedg8867g07cd5a75da88" version="1">Once you've used half your movement in a turn, your first melee hit deals an extra 1d8 slashing and the target makes a Strength save or falls Prone.</content>
+  <content contentuid="h8ad0fd63g3c44g5be4gaa53g97858636dc59" version="1">Pounce</content>
+  <content contentuid="h3ae30727g38c5g543bg9010g5a4ec1015297" version="1">Add Pounce to your trophy rack (Legs). Once you've used half your movement in a turn, your first melee hit deals an extra 1d8 slashing and the target makes a Strength save or falls Prone.</content>
+  <content contentuid="h1f757bb6g0eddg51aegabebg1a8cc421a19c" version="1">Dark Pelt</content>
+  <content contentuid="h953ca8dcg6088g5d3cg84ccg9462dc67fa37" version="1">You have Advantage on Stealth checks.</content>
+  <content contentuid="ha4f8dcbdga75dg59f2gbfd7g60b7c0e1dbce" version="1">Dark Pelt</content>
+  <content contentuid="h7e8d48c7g56c6g5865g9a8dgbaeb5b9057dc" version="1">Add Dark Pelt to your trophy rack (Hide). You have Advantage on Stealth checks.</content>
+  <content contentuid="h020db6c3gbcc4g5585g8988g3c1d5e8f39a5" version="1">1d6 piercing, Str save or held: it can't move until your next turn</content>
+  <content contentuid="hb27be301g86b2g5342g92c0g6007f8eb8b8b" version="1">Hound Bite</content>
+  <content contentuid="h60fe0d5cgf76bg5ab8g85c8g11dcf592c1c3" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is held: it can't move until your next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h62974875g6a5eg5584gb8e5g98cd38280bf5" version="1">Hound Bite</content>
+  <content contentuid="hc17f4bbdgf21eg5240g9037ge61e80100707" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is held: it can't move until your next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h062481bcgeca6g541fg8a89gdcae101afe71" version="1">Hound Bite</content>
+  <content contentuid="h8397be29ga0b3g5a50ga0c1g1f4c899e48ce" version="1">Add Hound Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is held: it can't move until your next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hb45f0c24gd519g52e8g803fg0b8ac4e82d06" version="1">Watchdog</content>
+  <content contentuid="hd4866a36ge647g5482gb2c0ge62d99592127" version="1">You can't be Surprised.</content>
+  <content contentuid="h9262465egc9deg5e9fg81a9gf8b388337813" version="1">Watchdog</content>
+  <content contentuid="h34d4ac7dg916cg52efga80dg7243c46ec0f2" version="1">Add Watchdog to your trophy rack (Senses). You can't be Surprised.</content>
+  <content contentuid="h5c19dec3g5524g53afg9fe4g801891ee335a" version="1">Bat Ears</content>
+  <content contentuid="h04f4469egaadcg5a3cga000g9ef4e0779f38" version="1">Blindsight 3m: you can't be Blinded, and invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h0f90e3cfge088g5feegb72cgb8039e7df90e" version="1">Bat Ears</content>
+  <content contentuid="h88df3edbg2b08g55a9g886bg18b47cd57f40" version="1">Add Bat Ears to your trophy rack (Senses). Blindsight 3m: you can't be Blinded, and invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h2eb74c52g20f0g5677g9760ga21d2e9b9f06" version="1">1d8 piercing, you regain 1 hit point</content>
+  <content contentuid="h73c4a152g747eg5424gaf84gcef20cedf8a9" version="1">Blood Bite</content>
+  <content contentuid="hf7d7f241ge896g5756g8dabgfb92e9853d90" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. You regain 1 hit point. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hf7719008g9b93g5390gb67bg2180d4a45b55" version="1">Blood Bite</content>
+  <content contentuid="he17a86cdg4e53g586dgb56cg527aa0dded2d" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. You regain 1 hit point. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd9fc81ddg8d47g5eb7g9059gd5449c71db45" version="1">Blood Bite</content>
+  <content contentuid="h8b6a864dgf8eeg5189gbd40g2a4871d579d8" version="1">Add Blood Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. You regain 1 hit point. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h09d207f3g1467g536ag844bge9f54bccea5e" version="1">Distract</content>
+  <content contentuid="h1313e2c3gf748g5363gb915ge01259c09090" version="1">You gain Distract: as a bonus action, a creature within 9m has Disadvantage on its attacks until the end of its next turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h06b52028g24bbg5ee8g8182g2238b2de74c1" version="1">Distract</content>
+  <content contentuid="h033779edg9430g5af8gbcf2gd7a25826ed86" version="1">Add Distract to your trophy rack (Heart). You gain Distract: as a bonus action, a creature within 9m has Disadvantage on its attacks until the end of its next turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h30230df2g2466g500agbe9cg8ee5fe74ed81" version="1">Raven Eyes</content>
+  <content contentuid="ha9ed0960g8422g5b86g89c1g5f2857ff5b26" version="1">+2 to Perception.</content>
+  <content contentuid="hfa3fe5bcgda1dg5744g8084g898f3b52e439" version="1">Raven Eyes</content>
+  <content contentuid="h2a26b0a3g5e91g5eedgb433g1124a08cfb19" version="1">Add Raven Eyes to your trophy rack (Senses). +2 to Perception.</content>
+  <content contentuid="h2287737eg5fbfg5804ga6bdgee64fc79b64b" version="1">1d8 piercing, Dex save or has Disadvantage on its next attack</content>
+  <content contentuid="heb1e64a2g7a32g518ag8e54gc73d49709834" version="1">Eye Peck</content>
+  <content contentuid="hafa2d87agfa6eg5d04gbcfeg743075528c63" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or has Disadvantage on its next attack. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd41270f4g7b49g53d3g942fga2d02c7984fc" version="1">Eye Peck</content>
+  <content contentuid="hc8d81e25g11e2g5fe7g9892gcfe1940b1469" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or has Disadvantage on its next attack. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h662c041fgc2c8g5071ga905gced708ca68b7" version="1">Eye Peck</content>
+  <content contentuid="h7c53ba58g2561g5db8g9ce1gc8c234f0b529" version="1">Add Eye Peck to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Dexterity save or has Disadvantage on its next attack. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h28fda1acg77beg5459g814bg5bc15a635d6e" version="1">Take Wing</content>
+  <content contentuid="hf80fb227g64b1g5d0bgbb8aga524f605b661" version="1">You gain Take Wing: as a bonus action, fly up to 9m. Flying doesn't provoke opportunity attacks. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h1c1a7dc9gd661g5746g81a4gf9ffddc4bc51" version="1">Take Wing</content>
+  <content contentuid="h0f99e1dbgc97dg545ag8ff1gcc621fee2793" version="1">Add Take Wing to your trophy rack (Heart). You gain Take Wing: as a bonus action, fly up to 9m. Flying doesn't provoke opportunity attacks. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hcba14ceeg079cg5abbga553gfc47041f2b39" version="1">Shadow Eyes</content>
+  <content contentuid="hc1518f11gb849g55bdg9c6eg8438432730df" version="1">Devil's Sight: you see normally in magical darkness, and in the dark up to 12m.</content>
+  <content contentuid="h9d6ce344g19ccg5b67ga7f9g2f236874c585" version="1">Shadow Eyes</content>
+  <content contentuid="h58244fd9gc366g5c5bga50fg3994c3c8e140" version="1">Add Shadow Eyes to your trophy rack (Senses). Devil's Sight: you see normally in magical darkness, and in the dark up to 12m.</content>
+  <content contentuid="hf55f5df5g6239g5a9cg9153ga08b7ff22074" version="1">Cursed Feathers</content>
+  <content contentuid="h1725c87eg559eg586cg8da8g7015da1a74ca" version="1">You resist Necrotic damage.</content>
+  <content contentuid="h3ccdbd50gbad5g58d3ga311ge6b0c0c775e0" version="1">Cursed Feathers</content>
+  <content contentuid="ha91eb109g87d5g5ecdga62bg37c9e20e2628" version="1">Add Cursed Feathers to your trophy rack (Hide). You resist Necrotic damage.</content>
+  <content contentuid="hd805eb96g8c5eg5a3dgbbe8g905089c241d9" version="1">Eagle Eye</content>
+  <content contentuid="hb0dff4d5gcc9eg5d38gb2f5g886cb39dc78c" version="1">+1 to ranged weapon attack rolls.</content>
+  <content contentuid="hea5a36feg98aeg5377g8088g7bc7bcafbff7" version="1">Eagle Eye</content>
+  <content contentuid="h4d864ea8g1447g560fg9024gbd430d57933b" version="1">Add Eagle Eye to your trophy rack (Senses). +1 to ranged weapon attack rolls.</content>
+  <content contentuid="h8f0c5ea8gc877g5194g9e4eg7b4dd74c1b34" version="1">Dive</content>
+  <content contentuid="hb1e998f2gdd6eg5425g90ebg725743f95561" version="1">You gain Dive: jump up to 9m, and your next attack this turn deals an extra 1d4.</content>
+  <content contentuid="h59a0d7fag62d6g58aag804cgf16d45e8b000" version="1">Dive</content>
+  <content contentuid="hf2550261g34c4g5905ga9e2g926afe8207b1" version="1">Add Dive to your trophy rack (Legs). You gain Dive: jump up to 9m, and your next attack this turn deals an extra 1d4.</content>
+  <content contentuid="hffa98d78g1234g52e7g84b8gc8361762695b" version="1">Carrion Sense</content>
+  <content contentuid="haef7f791gcd54g50f1g8d14g186f91e3bac6" version="1">Harvest works on bodies up to 9m away.</content>
+  <content contentuid="h53ff1bdagbfe3g5035ga3ffg0491507bbeec" version="1">Carrion Sense</content>
+  <content contentuid="h93b89e34g8461g57bfgade8g3411e9692772" version="1">Add Carrion Sense to your trophy rack (Senses). Harvest works on bodies up to 9m away.</content>
+  <content contentuid="hdb1d64c5gd726g55bag85ccgf33d2d058b96" version="1">1d6 piercing, Con save or Poisoned</content>
+  <content contentuid="h2cdca359ga073g5b59gbacfg4843b03a30b4" version="1">Filthy Bite</content>
+  <content contentuid="h377b23d9gf8c9g5a7fgaba2g7c89f7a4bc3b" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h70dd57dag14a5g53d9gbd91g47fa538b2914" version="1">Filthy Bite</content>
+  <content contentuid="hec3b4f39g6c9dg557dg8175g675693bf133a" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd6988ca6g47ffg591dgbaf0g2a7efa2d7f0b" version="1">Filthy Bite</content>
+  <content contentuid="hd082dcd3g82f2g5fceg9fadg31293fcfb026" version="1">Add Filthy Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h6118df27ga34fg5429g9adag612dfbc479b5" version="1">Sewer Hide</content>
+  <content contentuid="hcb27b0f8gc121g5f22gafc3g7f6967d7e3be" version="1">You resist Poison damage.</content>
+  <content contentuid="h761b5ce0g0ee9g5123gb5d2g9038e46d72bf" version="1">Sewer Hide</content>
+  <content contentuid="h19a4ad32g6a22g5d27ga663gf1d23261a8d0" version="1">Add Sewer Hide to your trophy rack (Hide). You resist Poison damage.</content>
+  <content contentuid="h245e7c67g8da0g52acg831cge0e78acacfaa" version="1">1d6 piercing, Con save or takes an extra 1d4 poison damage</content>
+  <content contentuid="h0d256297g9676g545eg937ag0a5f69395fdc" version="1">Viper Fangs</content>
+  <content contentuid="h0783b553g22cfg5c0cg9f68g157b13a45825" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 poison damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5e13d652gdea5g5a2ag9395gc87380a65e6b" version="1">Viper Fangs</content>
+  <content contentuid="h5cd727ddgfc3eg5b67gb879g295f1e9a363c" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 poison damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he3e340aegcd56g5277g809cg78c4c35c2224" version="1">Viper Fangs</content>
+  <content contentuid="h76c9da0dg4dc1g5a7fga5bcg252742f9ecda" version="1">Add Viper Fangs to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 poison damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd901180cg8069g56e2g9fbegccd860bd20d2" version="1">Shed Skin</content>
+  <content contentuid="h68bbde5cg7814g575bg8413gd3aa434b6492" version="1">You gain Shed Skin: as a bonus action, end Poisoned, Restrained and Webbed on yourself. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="ha47abc7fg89ceg5d4bg8da9ga50690e8882d" version="1">Shed Skin</content>
+  <content contentuid="h01e8797egf686g518dgb53fg4d7362581040" version="1">Add Shed Skin to your trophy rack (Heart). You gain Shed Skin: as a bonus action, end Poisoned, Restrained and Webbed on yourself. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hb0790018ge0b7g5c6dg980fgd86ed21c7ccd" version="1">Frog Legs</content>
+  <content contentuid="hda2509acg990dg5908g8d3ege9a41f00b95a" version="1">You jump 4.5m further.</content>
+  <content contentuid="hd8a2523ega813g53edgadb5g103f7f24f2fe" version="1">Frog Legs</content>
+  <content contentuid="h28f41469gf312g5762g89e9g07de357557d7" version="1">Add Frog Legs to your trophy rack (Legs). You jump 4.5m further.</content>
+  <content contentuid="h847ef4d2g15dbg5e18g9ddcgade787d56040" version="1">Slick Skin</content>
+  <content contentuid="heedd8d1bg3e45g53b8g966fg7c7e57c176da" version="1">You have Advantage on saves against being Restrained or Webbed.</content>
+  <content contentuid="hd6408401gb7acg54d1g96d5g8b492c2b5674" version="1">Slick Skin</content>
+  <content contentuid="hed71c5d6g3314g5957g8de4g5271f0ac5300" version="1">Add Slick Skin to your trophy rack (Hide). You have Advantage on saves against being Restrained or Webbed.</content>
+  <content contentuid="h85fd5309g73b9g5307gbb7eg1531c099cb33" version="1">Crab Shell</content>
+  <content contentuid="h739ce9fega4b4g5e0egb5dag04db400be885" version="1">You resist Bludgeoning damage.</content>
+  <content contentuid="hebc419b4ge73fg53dfga912g671664b7fd3c" version="1">Crab Shell</content>
+  <content contentuid="hcc43caa0gff41g5647g80ccg05c29e9f18ab" version="1">Add Crab Shell to your trophy rack (Hide). You resist Bludgeoning damage.</content>
+  <content contentuid="hb22e76a6g53bdg5691ga596gebb897955203" version="1">1d6 bludgeoning + unarmed, Str save or can't move on its next turn</content>
+  <content contentuid="hef170f2egb67dg51adga826g84e3df46b639" version="1">Pincer</content>
+  <content contentuid="hec47d277gaa9bg5eb8g93f1g90bfde272e07" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or can't move on its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h1101b930g06d0g50efga1e8g3caf03636724" version="1">Pincer</content>
+  <content contentuid="h79621238g19bfg5b7fg9ff0ge097021b3245" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or can't move on its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd3e8d50egfd69g53dbg836ega804920e3c2d" version="1">Pincer</content>
+  <content contentuid="h2042d3bfgb1b3g5097ga102g234bbdaf2039" version="1">Add Pincer to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or can't move on its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h3d0e4e7bgb447g5006g8f58gfe4a56fd6070" version="1">Cat's Landing</content>
+  <content contentuid="h8ba9fe37gcd55g582dg937fg7c90e0bcbacb" version="1">Falls never knock you Prone, and you take half falling damage.</content>
+  <content contentuid="h0b96975dgd4d5g58dagb34dg320e7ece6ff7" version="1">Cat's Landing</content>
+  <content contentuid="h08c65f87g9f76g5084g8a16g8895fcd1ee8e" version="1">Add Cat's Landing to your trophy rack (Legs). Falls never knock you Prone, and you take half falling damage.</content>
+  <content contentuid="h680df746g7deag527eg8b77g8cd323c19f47" version="1">Cat Eyes</content>
+  <content contentuid="h4ae9595cg1e87g5734ga323geca5db1fa810" version="1">You have Darkvision out to 12m, and Advantage on Stealth checks while you're in darkness or shadow.</content>
+  <content contentuid="hfd428eb7gb01cg5888g915bgb78029c8280d" version="1">Cat Eyes</content>
+  <content contentuid="h0374ca4fg0920g5b70g9bd4gb1bec2756369" version="1">Add Cat Eyes to your trophy rack (Senses). You have Darkvision out to 12m, and Advantage on Stealth checks while you're in darkness or shadow.</content>
+  <content contentuid="h740d4bb9g0ad3g595dg9235ga35122d902ea" version="1">Tressym Eyes</content>
+  <content contentuid="he806eeeag5afag5cd5ga180g5d71a210b0c2" version="1">Invisible enemies within 6m make a Dexterity save or are revealed.</content>
+  <content contentuid="h4a134646g223cg580fg8e66gb9868b03f752" version="1">Tressym Eyes</content>
+  <content contentuid="h37ea8cf8g3c21g5ebdg9361g4d7ff42b08ab" version="1">Add Tressym Eyes to your trophy rack (Senses). Invisible enemies within 6m make a Dexterity save or are revealed.</content>
+  <content contentuid="h2edb9d3egefd0g528egb477ga4aa7682e183" version="1">Tressym Glide</content>
+  <content contentuid="h42c67290g4590g55ebga6f7g79a35672f6f1" version="1">You take no falling damage. When a jump or leap drops you 3m or more, you have Advantage on your next melee attack this turn.</content>
+  <content contentuid="h3c32d56ag5558g58bfg89ccg5c0002593a92" version="1">Tressym Glide</content>
+  <content contentuid="h0114ebd5g5afdg5e51g823ag8399b95bb821" version="1">Add Tressym Glide to your trophy rack (Legs). You take no falling damage. When a jump or leap drops you 3m or more, you have Advantage on your next melee attack this turn.</content>
+  <content contentuid="hbfefdf62g44c6g5e0fga03cg715999463879" version="1">Chicken Heart</content>
+  <content contentuid="h4fc0ecfcg15fdg5ec6g9090g0f05566569ab" version="1">When an enemy's hit drops you below half your hit points you Disengage for free. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hd0f51b1bg2eafg515dg8991g1258046348de" version="1">Chicken Heart</content>
+  <content contentuid="h1db70160g2d4eg554cgb0f8gf7d4a07e83f1" version="1">Add Chicken Heart to your trophy rack (Heart). When an enemy's hit drops you below half your hit points you Disengage for free. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h107f5055g77c0g5f8dgae62gbc6f1cc7eacf" version="1">Early Riser</content>
+  <content contentuid="h17c7b99fg2648g5e14gb6d4g89e575729ed1" version="1">Magic can't put you to sleep, and at the start of your turn you wake sleeping allies within 3m.</content>
+  <content contentuid="h911b7934g7196g5484g8230g71887b49fe00" version="1">Early Riser</content>
+  <content contentuid="h378e352ege887g5a50g905bg556ca8b29f48" version="1">Add Early Riser to your trophy rack (Senses). Magic can't put you to sleep, and at the start of your turn you wake sleeping allies within 3m.</content>
+  <content contentuid="he1c05571g04bdg57bdg97d9g1e336bc3a2ff" version="1">Sure-Footed</content>
+  <content contentuid="h25f976c0g5e3ag528ag8c06g60ae885db3a8" version="1">You have Advantage on saves against slipping Prone, and +3 to Athletics.</content>
+  <content contentuid="hdebfdf81g5089g5c7aga52bg80eaa18217ca" version="1">Sure-Footed</content>
+  <content contentuid="h7aa0d19agca31g5c96g847bgc3c283398d0c" version="1">Add Sure-Footed to your trophy rack (Legs). You have Advantage on saves against slipping Prone, and +3 to Athletics.</content>
+  <content contentuid="h5164e318gda37g5310g9842g8d240fa2f1e2" version="1">Ox Hide</content>
+  <content contentuid="h4b0cbc3bg7ea2g5a14gb3c1g74b53d1d7d04" version="1">You have Advantage on Constitution saves, concentration included.</content>
+  <content contentuid="h0ed6b836g6337g564bg9ad1g288dab6323c4" version="1">Ox Hide</content>
+  <content contentuid="h23de301eg9ee7g52fdg99c9g9f7bdd5c4dcb" version="1">Add Ox Hide to your trophy rack (Hide). You have Advantage on Constitution saves, concentration included.</content>
+  <content contentuid="h689a9249g16deg54e0g8e20ge0788ed26466" version="1">Truffle Snout</content>
+  <content contentuid="h564f6073g44f6g533bga45eg1eae22d37048" version="1">You have Advantage on Perception checks to find hidden objects and traps.</content>
+  <content contentuid="he8f7c5aagd94cg551agb98dgd93160d5de84" version="1">Truffle Snout</content>
+  <content contentuid="he0cc992fg934ag5b4ag8532g80de02476a40" version="1">Add Truffle Snout to your trophy rack (Senses). You have Advantage on Perception checks to find hidden objects and traps.</content>
+  <content contentuid="hcd7cc51fg7ee6g5e1fg906cg73a015a9612b" version="1">Thick Fat</content>
+  <content contentuid="h2b141c57ge0b1g5adfgb465gff87aa2c7378" version="1">You resist Cold damage.</content>
+  <content contentuid="h15b72d55gc08cg5ce4ga2fdg71024e8073a9" version="1">Thick Fat</content>
+  <content contentuid="h92631a2dgdd30g5affg98e0g89e66d7a9a37" version="1">Add Thick Fat to your trophy rack (Hide). You resist Cold damage.</content>
+  <content contentuid="h6d42bb57gdb5bg53a5gb579g783424423f0a" version="1">Rothe Charge</content>
+  <content contentuid="h69a457b0g34edg59f2gbdccgd7a6128f1f73" version="1">You gain Rothe Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is knocked Prone.</content>
+  <content contentuid="h485c9b1cg5882g5d5fgbe7fg88d0bd5ba9bd" version="1">Rothe Charge</content>
+  <content contentuid="h3ca283f1g09f2g59cbg8a64g570293164e7e" version="1">Add Rothe Charge to your trophy rack (Legs). You gain Rothe Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is knocked Prone.</content>
+  <content contentuid="hbdcdcc67gc98eg52d9g894egf31cb69fae19" version="1">Rothe Hide</content>
+  <content contentuid="ha08511b6g111eg564ag8164g3e59c52b5bd6" version="1">+1 Armour Class (+2 with Perfect Predator) while an ally is within 2m of you. Stacks with armour.</content>
+  <content contentuid="h9b5e1601g7674g57dag9bb3g25a80927e7b1" version="1">Rothe Hide</content>
+  <content contentuid="h732c1351g57e6g591dga33bg90eab9e74887" version="1">Add Rothe Hide to your trophy rack (Hide). +1 Armour Class (+2 with Perfect Predator) while an ally is within 2m of you. Stacks with armour.</content>
+  <content contentuid="had67ff7eg011fg5373gb9efg16d829f1753d" version="1">Underdark Eyes</content>
+  <content contentuid="hd71dd8a1g8e2bg5500g82afge99c4fb841f4" version="1">You have Darkvision out to 12m, and magical darkness doesn't blind you while you're inside it.</content>
+  <content contentuid="h8dda7dd3gb36eg5b9fg9102g37d62246dcf8" version="1">Underdark Eyes</content>
+  <content contentuid="haa0ecb16g8515g554ag98ccgee67820bfad9" version="1">Add Underdark Eyes to your trophy rack (Senses). You have Darkvision out to 12m, and magical darkness doesn't blind you while you're inside it.</content>
+  <content contentuid="h09a7c7bag8313g56d3g8a0dg23c20fa50ec8" version="1">Spring Legs</content>
+  <content contentuid="hd7fb76efgb34eg52dcga0aagd4406148ff91" version="1">You jump twice as far.</content>
+  <content contentuid="h3a002297gb9d4g526eg94dfg70917f267732" version="1">Spring Legs</content>
+  <content contentuid="hcc9b6605gc49ag5f18g9288g19195476ec3a" version="1">Add Spring Legs to your trophy rack (Legs). You jump twice as far.</content>
+  <content contentuid="hf31a4198g405fg5f3fg8341g0e321ab0d8cc" version="1">1d6 piercing, deals an extra 1d4 psychic damage, no save: the bite reaches through the Ethereal</content>
+  <content contentuid="h1fcb8976g34fcg5673gbb93gca0b32f74ed2" version="1">Phase Fangs</content>
+  <content contentuid="h43c15fbeg4c05g5ec5gb3ffg1a5d0fa2f2d8" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 psychic damage, no save: the bite reaches through the Ethereal. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h98819d8eg9ed6g5dd0g9a86ga5d8b46aecf7" version="1">Phase Fangs</content>
+  <content contentuid="ha1c9be80g86e5g58ceg8bccgfe1659a93981" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 psychic damage, no save: the bite reaches through the Ethereal. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h325985beg48c7g5effgb841g930241e6f1c5" version="1">Phase Fangs</content>
+  <content contentuid="h55abfef2g798bg5788g911bgb34a49f3e57b" version="1">Add Phase Fangs to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. Deals an extra 1d4 psychic damage, no save: the bite reaches through the Ethereal. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h68a67f2ag3263g58c7gb839gf39c0205e1c9" version="1">Ethereal Sight</content>
+  <content contentuid="hc5ffb3b3gfbb6g5b67ga23bg15611edda6bd" version="1">Invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h65035747gb63cg50a4ga10egfcaaa9f960f5" version="1">Ethereal Sight</content>
+  <content contentuid="h9180f1c9g4ed5g581fga3b5gfd0ed69b5ff6" version="1">Add Ethereal Sight to your trophy rack (Senses). Invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h5bf14d72g1102g5cb0ga043ge276255a3417" version="1">Blade Legs</content>
+  <content contentuid="h58a7a812g6ae1g5989g8393g8cbeff3b404d" version="1">You gain Scuttle: a bonus action leap of up to 9m, up walls and onto ledges. You also take no falling damage.</content>
+  <content contentuid="h48341391ga86dg5eb2g9ab7gee942fe62609" version="1">Blade Legs</content>
+  <content contentuid="h5aa98cd4gcb42g5d6bg9861g6f82b25b87c7" version="1">Add Blade Legs to your trophy rack (Legs). You gain Scuttle: a bonus action leap of up to 9m, up walls and onto ledges. You also take no falling damage.</content>
+  <content contentuid="h14d08a94gc414g5ae6g91e4gf1d54cc76df5" version="1">1d8 slashing + unarmed, Con save or Bleeding for 2 turns</content>
+  <content contentuid="h247a1f57gc628g54f2g805eg09310528469e" version="1">Blade Limbs</content>
+  <content contentuid="h6a53f066g5969g5e83g8b51g2fd0b7df5bdb" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or starts Bleeding for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha4293a47g90b4g5496g8f02gd946bf6f7527" version="1">Blade Limbs</content>
+  <content contentuid="hacdee113ge1b1g58d8g8f50g5d464e52528c" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or starts Bleeding for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="haaf3605dgbe57g578eg8f89g8d4927644102" version="1">Blade Limbs</content>
+  <content contentuid="h3a5bd8bbgf7b6g5949g86dcg71fb8b8f940d" version="1">Add Blade Limbs to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or starts Bleeding for 2 turns. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h944712d3gc99eg5af4ga456g018b6e8c41fc" version="1">Spider Plates</content>
+  <content contentuid="h1bc3bbaagd8ceg58aaga218gdde8e55d1bc1" version="1">Silk-lined plates. Once per turn, when a melee attack hits you, the attacker makes a Dexterity save or can't move until the end of its next turn.</content>
+  <content contentuid="hd2ad7e8ag4b57g5eeagb1a0gc78a6adadd30" version="1">Spider Plates</content>
+  <content contentuid="h616f0e5agadddg527dg8b95ga518b10ad79e" version="1">Add Spider Plates to your trophy rack (Hide). Silk-lined plates. Once per turn, when a melee attack hits you, the attacker makes a Dexterity save or can't move until the end of its next turn.</content>
+  <content contentuid="h8ccc20c5g2a07g524fg8b90ge4a98d56f8e4" version="1">1d8 slashing + unarmed, Con save or Poisoned</content>
+  <content contentuid="h7a499394g64e8g5415g9e31g49868893d944" version="1">Ettercap Claws</content>
+  <content contentuid="h961a1789g21fbg5f0ag95cagc9b326a9927f" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h512f4c9bg471ag5673gadd4gc1aa6fdae9b6" version="1">Ettercap Claws</content>
+  <content contentuid="h03bfbb29gc67ag5f09gbeafg60e8c6a713d0" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h67d23319g5541g598egb30dga14c4b059a44" version="1">Ettercap Claws</content>
+  <content contentuid="h191b49bcg3f8dg5988g97a8g5c50f307e785" version="1">Add Ettercap Claws to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Poisoned. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hcc558fa2gaedcg510cgbe5cge2b05afe9ed9" version="1">Web Walker</content>
+  <content contentuid="h52edf3a8gc580g5d7cgae31g3a80eca4292b" version="1">Webs don't stick to you or slow you down.</content>
+  <content contentuid="hcc23f486gdd93g5514gbd73g234849ef5d55" version="1">Web Walker</content>
+  <content contentuid="h7b3e1912g7348g5731gb09cg28f3974b5050" version="1">Add Web Walker to your trophy rack (Legs). Webs don't stick to you or slow you down.</content>
+  <content contentuid="h19343951g272ag55f6g9e75gbd26a908f8cf" version="1">Owlbear Hide</content>
+  <content contentuid="h04110d63gbc8fg5141ga092gcbbb7cb1d5df" version="1">You resist Slashing damage.</content>
+  <content contentuid="h7ab1e8a0g9f61g5789g841bgeb18df8dd3bc" version="1">Owlbear Hide</content>
+  <content contentuid="hb69bd2d6g7b32g5bdega830g3ca8628e7aa9" version="1">Add Owlbear Hide to your trophy rack (Hide). You resist Slashing damage.</content>
+  <content contentuid="hbbd397ecg6246g5f74g86a5g7ba9d68f9be0" version="1">Rending Hug</content>
+  <content contentuid="h6a9eac34gd3fdg529cgaac7gdbe7fe4f4586" version="1">You gain Rending Hug: grab a creature next to you. It makes a Strength save or is Restrained for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h21109ae0g9e28g5566g8cc4gc1e1883615ae" version="1">Rending Hug</content>
+  <content contentuid="h4d46b047gca94g55c6g84ceg43b6167de15f" version="1">Add Rending Hug to your trophy rack (Heart). You gain Rending Hug: grab a creature next to you. It makes a Strength save or is Restrained for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h78d3259bga857g5f07g82b5g4a71986f985a" version="1">Tumble</content>
+  <content contentuid="h65e8f451gbe9dg579dgb807ge8ebd8492a24" version="1">Getting up from Prone doesn't cost you any movement.</content>
+  <content contentuid="h96ae8a4egbb09g517aga392g81f650f259bf" version="1">Tumble</content>
+  <content contentuid="h044f6f66g960eg5c83g9637gd4b4ac346c1a" version="1">Add Tumble to your trophy rack (Legs). Getting up from Prone doesn't cost you any movement.</content>
+  <content contentuid="ha21acfd1gc2ccg5370ga3c4g8f5240a28ec1" version="1">1d6 piercing, Str save or shoved 1.5m away</content>
+  <content contentuid="hc6ab25b1g6e84g557cg9c45g969c567b7f22" version="1">Cub Nip</content>
+  <content contentuid="h964ccb8fg5d7cg59d4g90b4g91eb2c357091" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is shoved 1.5m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5a920b41g515cg54bdg87bfgc31ccff2ecf6" version="1">Cub Nip</content>
+  <content contentuid="h8a24e22cgf9afg54d1gb29cg1e3bf6462b4f" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is shoved 1.5m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h05d18eb4g193fg5056gba95g469d90fbd4d5" version="1">Cub Nip</content>
+  <content contentuid="h023c4e2eg5932g54bdg823fg57c8d237d3be" version="1">Add Cub Nip to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is shoved 1.5m away. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h4e458764ga5fag519egb813gcdccb9a0dac1" version="1">1d6 piercing, Con save or Bleeding</content>
+  <content contentuid="h6a820c09gcfe4g5c63ga53dg844a6817fab4" version="1">Worg Bite</content>
+  <content contentuid="h0f7d80abg19eag524dgb376ga513c4211b32" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or starts Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha25ce8a5gee41g5ea9g8687g9b236fcd9a20" version="1">Worg Bite</content>
+  <content contentuid="h2b0c84feg5802g5877g91dcg308854f38204" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or starts Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha153d441gbad2g56b9g9c1ag2260e2bbf134" version="1">Worg Bite</content>
+  <content contentuid="h08f55730ged82g5997ga40ag3780f71f58d8" version="1">Add Worg Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or starts Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h1256079dgaf38g5dedg8b2cg5986ad9fae8b" version="1">Worg Senses</content>
+  <content contentuid="h36f56debg1d63g5150ga420g4dfabf067dda" version="1">A night hunter's senses: +1 to attack rolls against Lightly or Heavily Obscured creatures, and Advantage on Perception checks while you're in the dark.</content>
+  <content contentuid="h47d4f20dg9c94g5ee4ga2b8ga963f184d59f" version="1">Worg Senses</content>
+  <content contentuid="h88798c2bg2091g574egbb21g7b0c614409d7" version="1">Add Worg Senses to your trophy rack (Senses). A night hunter's senses: +1 to attack rolls against Lightly or Heavily Obscured creatures, and Advantage on Perception checks while you're in the dark.</content>
+  <content contentuid="h9ca95296g5148g5dc7g8857g6e6ef85b1196" version="1">Run Down</content>
+  <content contentuid="hf99831b9gaad2g555eg8c00geafa4ef54511" version="1">After you hit with a melee attack you gain 3m of movement this turn.</content>
+  <content contentuid="h42c60c7egd516g5ffbga721gfdb33ecb35c4" version="1">Run Down</content>
+  <content contentuid="hae035b19g059bg5e5cg865dg01e3de9012aa" version="1">Add Run Down to your trophy rack (Legs). After you hit with a melee attack you gain 3m of movement this turn.</content>
+  <content contentuid="h03b73b13g028bg55a0g8bc3g051666df151d" version="1">1d8 piercing + unarmed, Str save or pulled 1.5m towards you and knocked Prone</content>
+  <content contentuid="h8729fbb2g4d60g53c3gadadgbf1f06be1daa" version="1">Hooks</content>
+  <content contentuid="h9be5c755g9f6cg5280g8257g39412ad52200" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pulled 1.5m towards you and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hde548b9ag42ceg5a80gb10cgf4061e41075f" version="1">Hooks</content>
+  <content contentuid="h2f195f2eg6035g538dgbbceg68400d7149cd" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pulled 1.5m towards you and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5cf24418g9981g5407gb45bg04499a79d383" version="1">Hooks</content>
+  <content contentuid="h833b4c31g9bb6g5a19g9dc2g1b74f619eaf3" version="1">Add Hooks to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pulled 1.5m towards you and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hdcf2b521g74fbg5cddg8486ga6477bc3ffbc" version="1">Echolocation</content>
+  <content contentuid="hde6319d0gf198g50f1g9053g4c14b609bed0" version="1">Blindsight 3m: you can't be Blinded, and invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h5f70af8cgd63eg5d81gbda2g78adafff007e" version="1">Echolocation</content>
+  <content contentuid="h3b169dbcg54f0g5720gae4eg34edc1eaa90b" version="1">Add Echolocation to your trophy rack (Senses). Blindsight 3m: you can't be Blinded, and invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h7781d33fgce45g5ed0g9a35gbe9a536cbd09" version="1">Hook Horror Shell</content>
+  <content contentuid="h24a88514gcee6g5495gb99bg337cf44ee8c8" version="1">You resist Piercing damage.</content>
+  <content contentuid="h98dc458eg3c37g5aefgacafg33232c720670" version="1">Hook Horror Shell</content>
+  <content contentuid="ha8444255g26fbg5d1cgb4f9g12e94d1c51a5" version="1">Add Hook Horror Shell to your trophy rack (Hide). You resist Piercing damage.</content>
+  <content contentuid="h1f81acd5gc16fg55afga444gf1770591bd13" version="1">Deadly Leap</content>
+  <content contentuid="h09512aeegc12ag57f3gb497gc5aece28970a" version="1">You gain Deadly Leap: once per short rest, leap up to 9m as a bonus action. Enemies within 3m of where you land take 2d8 bludgeoning damage and are knocked Prone, or half the damage and stay up on a Dexterity save.</content>
+  <content contentuid="h9ff6ee83g9ea4g5334ga4abg72e3743fc4a6" version="1">Deadly Leap</content>
+  <content contentuid="h46c0b146g917eg5f18gbd72gcb67a7319de2" version="1">Add Deadly Leap to your trophy rack (Legs). You gain Deadly Leap: once per short rest, leap up to 9m as a bonus action. Enemies within 3m of where you land take 2d8 bludgeoning damage and are knocked Prone, or half the damage and stay up on a Dexterity save.</content>
+  <content contentuid="hbec130d4g9c4bg5789g80c2gcc25bc7e22f1" version="1">Bulette Plates</content>
+  <content contentuid="hd320c42bg2bdfg5bdcg8fa1g1223b7c1cb96" version="1">+2 Armour Class. Stacks with armour.</content>
+  <content contentuid="hbdbc46a3gf544g5e56ga25bgaca1a5345e5f" version="1">Bulette Plates</content>
+  <content contentuid="hb009d4c3g510dg5f1cgaac9gedc9a3b99f54" version="1">Add Bulette Plates to your trophy rack (Hide). +2 Armour Class. Stacks with armour.</content>
+  <content contentuid="hd61f7374g7fd5g51e7gbc08g57aa86c0f909" version="1">Tremorsense</content>
+  <content contentuid="h01d0c916g11dag599ag9489gb71163d15781" version="1">You feel movement through the ground: you can't be Blinded or Surprised and have Advantage on Perception checks. Invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h13211effg055fg5804ga6d8g398797b27559" version="1">Tremorsense</content>
+  <content contentuid="h700b7e26g8900g5c16g82d0g7d85e986868c" version="1">Add Tremorsense to your trophy rack (Senses). You feel movement through the ground: you can't be Blinded or Surprised and have Advantage on Perception checks. Invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h6ed0cc97g91f1g55d7gb55cg90940047c509" version="1">1d10 piercing, Str save or knocked Prone</content>
+  <content contentuid="he2bd0271g8bb5g541dga84bgf7681c7bbfa8" version="1">Bulette Bite</content>
+  <content contentuid="hde0edea2g4817g5ae3g9761g50da6eb9fa95" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hd6aee16dg5cb4g5a86g9643gf713ac7e03dd" version="1">Bulette Bite</content>
+  <content contentuid="hc33f81f2gcbb6g50afg88ccgd75a8adaf9df" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h471126ffg6fdcg5761g8d81gd5ee968de8a8" version="1">Bulette Bite</content>
+  <content contentuid="h40041fa4g89cbg5cdagbfd6g202665a6e537" version="1">Add Bulette Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h6b8d480cgdd02g5de3g9919g81cac5775fb9" version="1">Gore Charge</content>
+  <content contentuid="hf0341085gf847g51a0g8c8eged4d98bcd7d2" version="1">You gain Gore Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is pushed 3m and knocked Prone.</content>
+  <content contentuid="h11abfe86g63fcg5b44gb59dg9d1206b0a9cd" version="1">Gore Charge</content>
+  <content contentuid="h411dfd7fgfeabg5c21g8d69gb7203cf9988b" version="1">Add Gore Charge to your trophy rack (Legs). You gain Gore Charge: rush up to 6m in a line and gore an enemy for 1d6 piercing. It makes a Strength save or is pushed 3m and knocked Prone.</content>
+  <content contentuid="h33e3dc8bgf7b6g58cfg86c3g392070d59b50" version="1">Reckless Fury</content>
+  <content contentuid="hecae8609gbf87g5d6agb606g6fd8376ea927" version="1">You gain Reckless Fury: as a bonus action, you have Advantage on attacks until your next turn, and attacks against you have Advantage too. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h8c4dabc4ge2adg5d91gaec2gaa83576fb629" version="1">Reckless Fury</content>
+  <content contentuid="h463869c8g282cg5bbfgb902gb97c5e3ddfcc" version="1">Add Reckless Fury to your trophy rack (Heart). You gain Reckless Fury: as a bonus action, you have Advantage on attacks until your next turn, and attacks against you have Advantage too. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h066a8398ge92eg5a6ag935ag344efe358d23" version="1">Labyrinth Sense</content>
+  <content contentuid="h14fb0640ge21ag536bg906cg44a83e587ab2" version="1">You can't be Surprised and get +2 to Perception.</content>
+  <content contentuid="h839dfc36g963bg5533gac31g036a75d6100d" version="1">Labyrinth Sense</content>
+  <content contentuid="h4bd62ed6g64e4g5991gbd50g50bd4c08fa3e" version="1">Add Labyrinth Sense to your trophy rack (Senses). You can't be Surprised and get +2 to Perception.</content>
+  <content contentuid="hd2757c8cge7cfg553eg9cdfg0e52e2a965e9" version="1">Displacement</content>
+  <content contentuid="h3a077973g9305g5a1eg9c1bgd65f7b3ad450" version="1">In combat, the first attack against you each round has Disadvantage.</content>
+  <content contentuid="h030142efg1293g52f3gb6afg128c99be90cf" version="1">Displacement</content>
+  <content contentuid="hbf1c6807g574eg50ffg8401g56a62925e7d7" version="1">Add Displacement to your trophy rack (Hide). In combat, the first attack against you each round has Disadvantage.</content>
+  <content contentuid="h083d436fge850g5a36g97f1gf357f5868609" version="1">1d10 bludgeoning + unarmed, reaches 3m. Str save or shoved 3m away and knocked Prone</content>
+  <content contentuid="h2f4fbadfgd464g5a3egb690ga55acd5c99ec" version="1">Tentacle Lash</content>
+  <content contentuid="h36d44b5cg016bg5a29ga57cg5c9c3bdfc0ac" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. Reaches 3m. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hfcf6bebeg9f13g5a4fgbc99g2f01380e9f48" version="1">Tentacle Lash</content>
+  <content contentuid="h081d1ab2g371fg5366ga7dbg14b144a79a5f" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. Reaches 3m. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hcb1e986ag3a31g53ecg84f8g32bd10ec1c2c" version="1">Tentacle Lash</content>
+  <content contentuid="hbc9dc873gea7fg5271g8aadg6f2c7e5412f8" version="1">Add Tentacle Lash to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. Reaches 3m. The target makes a Strength save or is shoved 3m away and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h2f236ab2gb726g5805g97d6g2867ab7f484e" version="1">Displacement Strike</content>
+  <content contentuid="hf95e281bg0304g58a7g8d9dg318694353484" version="1">You gain Displacement Strike: as a bonus action, teleport together with a creature within 3m to a spot up to 18m away, leaving an illusory displacer beast behind for 3 turns that breaks on the first hit. The creature makes an Intelligence save and takes 3d8 psychic damage, half on a success. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h59d529e7g683cg5499gaa48gfa068d288e7b" version="1">Displacement Strike</content>
+  <content contentuid="h71423bccgc8f3g543fgb5cfgb40cf94124f3" version="1">Add Displacement Strike to your trophy rack (Heart). You gain Displacement Strike: as a bonus action, teleport together with a creature within 3m to a spot up to 18m away, leaving an illusory displacer beast behind for 3 turns that breaks on the first hit. The creature makes an Intelligence save and takes 3d8 psychic damage, half on a success. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hbf9b279bg37efg59d3g8d86gab055b89777c" version="1">Shadow Sight</content>
+  <content contentuid="h48ae41a9g4da4g502egafc3g175ba5a3c606" version="1">Superior darkvision: you can see in the dark up to 24m.</content>
+  <content contentuid="hf6e91849gee52g583ag84b0ga3bf427c546d" version="1">Shadow Sight</content>
+  <content contentuid="h0c1413b9g4c28g5f30gbbd1gb5159dbe949e" version="1">Add Shadow Sight to your trophy rack (Senses). Superior darkvision: you can see in the dark up to 24m.</content>
+  <content contentuid="h94a37515gd003g5489gb12dg53ea88514934" version="1">Shadow Fur</content>
+  <content contentuid="hfba7f83egef4bg5a1fg8fbfgec98dc97d610" version="1">You resist Necrotic damage.</content>
+  <content contentuid="h964afc79g3e05g54c9ga8b6g71e2704df5b3" version="1">Shadow Fur</content>
+  <content contentuid="hc55a7d4bgb951g5b28gaea5gcd3d8c499a57" version="1">Add Shadow Fur to your trophy rack (Hide). You resist Necrotic damage.</content>
+  <content contentuid="h083295fcg51fcg523bgb4a3gcfe3fdbf17b7" version="1">Shadow Blend</content>
+  <content contentuid="hb4b978e1ge28dg5d27g8ea6ga86e155974bd" version="1">You gain Shadow Blend: as a bonus action, become Invisible while you stay in darkness, until you attack. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h090ea489gddcbg5ff8gb479g4d02cb0ea601" version="1">Shadow Blend</content>
+  <content contentuid="hc191eeedg0557g50d9g9b7ag36540bb1cd4a" version="1">Add Shadow Blend to your trophy rack (Heart). You gain Shadow Blend: as a bonus action, become Invisible while you stay in darkness, until you attack. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hea1c86aegaf96g55ddg936cgd6d8eff0286d" version="1">1d6 piercing, Wis save or Frightened</content>
+  <content contentuid="he567c63eg2efeg5707g939egcc7bab226cf4" version="1">Shadow Bite</content>
+  <content contentuid="he6d10f22gb3d1g539fg94b1g6492b72fa810" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Wisdom save or is Frightened. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h7491283fg7cd3g5c0dg8518g34ee67b11cdf" version="1">Shadow Bite</content>
+  <content contentuid="h8acaec23gab72g5feag87e4g802387f4474c" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Wisdom save or is Frightened. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h136d5f83g3523g5d5fga2a9g267ab4579065" version="1">Shadow Bite</content>
+  <content contentuid="hb046081ag7cf4g5282g9300g3d14fe6a3ffb" version="1">Add Shadow Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Wisdom save or is Frightened. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5f39d9fcg8981g5d9fg8f3bg5dd22100776f" version="1">Disguise</content>
+  <content contentuid="h634113adg4058g57edg9cf4g500acf076449" version="1">You gain Disguise: pass for a chest like a mimic. You're Invisible until you attack or cast a spell, and the first attack out of it deals an extra 2d6. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hdb73da0cg826dg5b53gb299gebbbee351679" version="1">Disguise</content>
+  <content contentuid="h881d6e44g96acg5a5bgbd12gd49b6d543e13" version="1">Add Disguise to your trophy rack (Heart). You gain Disguise: pass for a chest like a mimic. You're Invisible until you attack or cast a spell, and the first attack out of it deals an extra 2d6. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hbef5f212g33a8g536eg8fbbgde4656bb9a64" version="1">1d6 piercing, Con save or takes an extra 1d4 acid damage</content>
+  <content contentuid="h2b0aa93fg795bg54c9g893cga7d0ec0b5576" version="1">Acid Maw</content>
+  <content contentuid="he2286f92g8a48g5cf0g8cf3g0a5c59b8a650" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 acid damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h93efa4e8g5dccg53c9g9ec2g9614f519977d" version="1">Acid Maw</content>
+  <content contentuid="hd0fe17e1ge987g5870g97cdg8aca6e500310" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 acid damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h832751ecg3c1bg5c06g9ae9gcd00c9ebdd79" version="1">Acid Maw</content>
+  <content contentuid="hfdc9a731g7330g53e6gbf86g2e866bc4f787" version="1">Add Acid Maw to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or takes an extra 1d4 acid damage. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he9f26117gb619g5480gb93cg4e43b45faf90" version="1">Sticky Skin</content>
+  <content contentuid="h25708f6cg2d21g54f6g9fc4g4af5763f740f" version="1">Once per turn, when a melee attack hits you, the attacker makes a Strength save or drops its weapon.</content>
+  <content contentuid="hd4b19fc8g173ag586ag918aga8d525842e6b" version="1">Sticky Skin</content>
+  <content contentuid="he2043d92gdf8ag5992gbdfbgddff58d95863" version="1">Add Sticky Skin to your trophy rack (Hide). Once per turn, when a melee attack hits you, the attacker makes a Strength save or drops its weapon.</content>
+  <content contentuid="ha9feddfcge3c4g5814g8ea9g7315b078623a" version="1">Spell Snack</content>
+  <content contentuid="hbcd565b4g1625g5426ga2bfg9843d46526ef" version="1">When an enemy's spell damages you, you gain temporary hit points equal to 3 times its level. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h68ebe892g2770g5f1agaa2fgb9ff44872b3f" version="1">Spell Snack</content>
+  <content contentuid="hc40a813eg78fbg566ag86feg209db7acb7e6" version="1">Add Spell Snack to your trophy rack (Heart). When an enemy's spell damages you, you gain temporary hit points equal to 3 times its level. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hb1820fe1g548dg5b3aga0f9g90e711b11b10" version="1">Arcane Hide</content>
+  <content contentuid="h033cd793gc64bg511cgbdcbgc136fd34f8dd" version="1">You resist Force damage.</content>
+  <content contentuid="h2fc1d8afg97a5g56adgbeffgd3f28fc8053e" version="1">Arcane Hide</content>
+  <content contentuid="haa1cbd5bg3ef1g5565g91f5g2bc9f6205648" version="1">Add Arcane Hide to your trophy rack (Hide). You resist Force damage.</content>
+  <content contentuid="h8b747eb7g6aa4g585eg8064g3d59f18c9410" version="1">1d6 piercing, Con save or gets a Gaping Wound for 3 turns: 1d4 slashing at the start of each of its turns, and healing doesn't close it. It counts as Bleeding</content>
+  <content contentuid="h7e19bcc6g94e5g52e7ga432gdd58e30a1166" version="1">Raptor Bite</content>
+  <content contentuid="h60fd9efeg6e8eg50a6g9febg56c4aadbe8a4" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or gets a Gaping Wound for 3 turns: 1d4 slashing at the start of each of its turns, and healing doesn't close it. It counts as Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hb51fb5a7g533bg5f29ga50fg1db4c8c0e3fe" version="1">Raptor Bite</content>
+  <content contentuid="heaee451dg2f2cg5b94ga535g67c69237e0c1" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or gets a Gaping Wound for 3 turns: 1d4 slashing at the start of each of its turns, and healing doesn't close it. It counts as Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="habb5863fge63fg5104gae4cg7ae7e423ce1e" version="1">Raptor Bite</content>
+  <content contentuid="h65fcb4efg0d86g5734gac0dg0e1d2b58cfb9" version="1">Add Raptor Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or gets a Gaping Wound for 3 turns: 1d4 slashing at the start of each of its turns, and healing doesn't close it. It counts as Bleeding. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h5ac212d9g1474g52bbg9ab7g5ea76a2b3fd7" version="1">Raptor Sprint</content>
+  <content contentuid="h4ece8a81g4bfeg56a5gbf17g0d4078c8ed27" version="1">Your movement speed increases by 3m.</content>
+  <content contentuid="hde917645gfdf7g5305g8c40gac7695f7d3d5" version="1">Raptor Sprint</content>
+  <content contentuid="h8b6c9213g986eg5f6cga6f7ga9fc6a266a96" version="1">Add Raptor Sprint to your trophy rack (Legs). Your movement speed increases by 3m.</content>
+  <content contentuid="h34e54dedg74a2g59d9g9cbeg1098395bd064" version="1">Venom Spit</content>
+  <content contentuid="h8dd9975fg1f6ag56d4ga326g34890bc1df2a" version="1">You gain Venom Spit: spit at a creature within 6m. It makes a Constitution save or is Blinded for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h399f7211g1d0cg56e1ga228gde27df16585a" version="1">Venom Spit</content>
+  <content contentuid="hee89084bg6765g512cg8343ge247c57ecb29" version="1">Add Venom Spit to your trophy rack (Heart). You gain Venom Spit: spit at a creature within 6m. It makes a Constitution save or is Blinded for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hcafa714ag974dg5609g9d02ga7d92193bb7c" version="1">Ambush Eyes</content>
+  <content contentuid="hfd3a34a4ge7a5g5251gb6f3g7899674bc1ed" version="1">+2 to Initiative.</content>
+  <content contentuid="h82d7db97gb02bg5788gb133ga4ebb7db4b1a" version="1">Ambush Eyes</content>
+  <content contentuid="h5ebc497dg7c22g5392g98e8geb2f220089fa" version="1">Add Ambush Eyes to your trophy rack (Senses). +2 to Initiative.</content>
+  <content contentuid="h2561f035g3a36g5c3cgbcafg43430a562340" version="1">Acid-Proof Hide</content>
+  <content contentuid="h43fc65e2g14b8g5ae8gbd8fge8acabfc14ca" version="1">You resist Acid damage.</content>
+  <content contentuid="h3ad3122ag3fa9g5cc9g84c4g5b5d68ae8156" version="1">Acid-Proof Hide</content>
+  <content contentuid="h5bf9da99g9247g5d73g96e1g3b38ebac7d83" version="1">Add Acid-Proof Hide to your trophy rack (Hide). You resist Acid damage.</content>
+  <content contentuid="hab4083aega75ag5b91g8caag3d63104a6d9c" version="1">Merregon Mail</content>
+  <content contentuid="hd8702c9eg993eg563dga4b5gdb154c3fad2e" version="1">+1 Armour Class (+2 with Perfect Predator). Stacks with armour. You also resist Fire damage.</content>
+  <content contentuid="h29cdf643g128ag5539ga742ga446f5ccfb94" version="1">Merregon Mail</content>
+  <content contentuid="h64ca815eg7ef2g5ca1gbcbag6f3b7c5d36dd" version="1">Add Merregon Mail to your trophy rack (Hide). +1 Armour Class (+2 with Perfect Predator). Stacks with armour. You also resist Fire damage.</content>
+  <content contentuid="hf56d78b1gedfeg5d7aga0a3gfb25b894dfb1" version="1">Faceless Guard</content>
+  <content contentuid="ha06a5ebcg99f3g5064ga852gb1c70f9ba010" version="1">As a reaction when an enemy attacks an ally next to you, you put yourself in the way: the attack has Disadvantage. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="haa8e16c6gede5g5bb4g8932g5973ed0143cc" version="1">Faceless Guard</content>
+  <content contentuid="ha5ce63c2gcc40g5f67g83a8gdeaa0bdd75e3" version="1">Add Faceless Guard to your trophy rack (Heart). As a reaction when an enemy attacks an ally next to you, you put yourself in the way: the attack has Disadvantage. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h0101cfadg9760g58d5g9a77ge9d67e20b3e7" version="1">Brood Mother</content>
+  <content contentuid="h5c06c50bg0a22g5dd3ga30eg64f0af9a91d7" version="1">You gain Brood Mother: call 2 spiderlings to fight for you for 3 turns. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h117c72d9gd226g5c0fg834eg1206b038de78" version="1">Ethereal Stride</content>
+  <content contentuid="h2efefb8bg569cg5dd1gb5d9g272f0ed902de" version="1">You gain Ethereal Stride: Phase Step twice per short rest.</content>
+  <content contentuid="hb9790935g87dcg5e5cg9581g41cb53147580" version="1">Matriarch Carapace</content>
+  <content contentuid="h03f3d302g7ba2g5c0cgbb1aga1a0c61f332a" version="1">+2 Armour Class. Stacks with armour.</content>
+  <content contentuid="h95f314e3gc9b8g5b52gb14dg963783986798" version="1">1d12 slashing + unarmed, Con save or Bleeding for 2 turns and is knocked Prone</content>
+  <content contentuid="h66e37e07g517eg5132g86c2gef144a578ea3" version="1">Matriarch Talons</content>
+  <content contentuid="h04cdf04dgcdb0g59a3g8333g00bd79002c91" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or starts Bleeding for 2 turns and is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h9d23493eg46a2g5a2dgb07bgf9554c08edf8" version="1">Matriarch Talons</content>
+  <content contentuid="h0190d7d3ga1aag558aga8b4g3e078236f0b2" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or starts Bleeding for 2 turns and is knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h59e073a1g364ag5abdgbbfbg838f975e2ac4" version="1">Thick Plumage</content>
+  <content contentuid="h93d9cc59g8454g5200ga4d6g4be6199f4074" version="1">+2 Armour Class. Stacks with armour.</content>
+  <content contentuid="he3b718b7g2d0fg55b5g9d1cg847e48c4d4a5" version="1">Frenzy Musk</content>
+  <content contentuid="h4d8f92c0g175bg5a38g8933g3aa66308dbb0" version="1">You gain Frenzy Musk: as a bonus action, you resist all damage except Psychic for 2 turns. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hde51e5bfg09f2g5ae4g920fg026602f88814" version="1">Colossa Pounce</content>
+  <content contentuid="h772b395bg3bd3g5d43ga771g500948a0bd60" version="1">You gain Colossa Pounce: twice per short rest, leap up to 6m onto a target as a bonus action. Enemies within 3m of where you land make a Strength save or are knocked Prone.</content>
+  <content contentuid="h6568b04egf67ag50a2g8f4dgc47896fc20aa" version="1">1d8 piercing, Str save or knocked Prone and loses 3m of movement</content>
+  <content contentuid="h27f2c03bg8a83g580dg859bgc698071d1817" version="1">Colossa Bite</content>
+  <content contentuid="h950876c4gef6bg593bgb6a1g44c8e8747d41" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone and loses 3m of movement. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he1fef476gada3g54c6gbff8g60d457d5f5e1" version="1">Colossa Bite</content>
+  <content contentuid="h7d74b06ag20b9g5053g861fgb2b484ff133b" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Strength save or is knocked Prone and loses 3m of movement. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h51734a4dgc943g522bg85e1g6fcf5f145967" version="1">Colossa Scales</content>
+  <content contentuid="h4adbf410gc3e0g50e2gb2abga0ae58b5070c" version="1">Damage you take is reduced by 2.</content>
+  <content contentuid="h87489936g390dg5e0egab2ag193c7280757d" version="1">Mammon's Hold</content>
+  <content contentuid="hc4f03d83gedabg577fga4dag13b156cf80bb" version="1">You gain Mammon's Hold: touch a creature next to you. It makes a Constitution save or turns to gold for 1 turn: it can't move or act and resists all damage. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h97f5010fgd825g5cb1ga6b9g3db58b5f9f82" version="1">Gilded Charge</content>
+  <content contentuid="haf338a0eg1aeeg555dg95f0g750c63cea18f" version="1">You gain Gilded Charge: twice per short rest, charge up to 9m in a line, goring everyone in the way for 2d8 piercing. Each one hit makes a Strength save or is pushed 3m and knocked Prone.</content>
+  <content contentuid="h53ab67cege8d9g518fg8f6fg0208ea68c395" version="1">1d12 piercing + unarmed, Str save or pushed 3m and knocked Prone</content>
+  <content contentuid="h0cd13213g8da9g5bc6g8dcag26badc38d421" version="1">Gilded Horns</content>
+  <content contentuid="h31b37030g1a02g5493gaddegea857e6a8c4c" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pushed 3m and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he46dd0d0gf900g5b7bg9f57g5fdeb9a6fa4f" version="1">Gilded Horns</content>
+  <content contentuid="h71478bb6g32d0g53e8g9c03g176dca693e81" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pushed 3m and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he7a15f4cgbc1fg5fd1g93d8gd572be113496" version="1">Golden Hide</content>
+  <content contentuid="h700df88ag8654g5c49g8f96g4e64a4e228d7" version="1">+2 Armour Class. Stacks with armour.</content>
+  <content contentuid="h9aaed3c8ga7b0g562bgacceg99cef587f9d2" version="1">1d12 piercing + unarmed, Str save or pulled 1.5m towards you and knocked Prone</content>
+  <content contentuid="hcdc3a7ceg3817g5f02g8aa2g8be002857ba3" version="1">Ancient Hooks</content>
+  <content contentuid="h608d4999gd3eag5f50ga1d4g0a2b41bd5648" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pulled 1.5m towards you and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hb790254dg882cg571dgab5bg3e6c37865558" version="1">Ancient Hooks</content>
+  <content contentuid="h376eda86g94f3g5593gb4c0gb6988c151f64" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Strength save or is pulled 1.5m towards you and knocked Prone. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he62bb142gc943g5570g9aecg043e03762492" version="1">Ancient Shell</content>
+  <content contentuid="h04760de2gfeebg5e10g96e4g46b3e7bcd909" version="1">+2 Armour Class. Stacks with armour.</content>
+  <content contentuid="hea8a38d4g6ae3g5195gaddbg6a60df6c23fb" version="1">Deep Echo</content>
+  <content contentuid="h06915a10gc5cfg5522g8a07gc20b568596eb" version="1">Blindsight 6m: you can't be Blinded, you see in the dark up to 6m, and invisible enemies within 6m make a Dexterity save or are revealed.</content>
+  <content contentuid="hbc4a04f8gb877g58b7ga014g7ffa59e69b16" version="1">Cavern Leap</content>
+  <content contentuid="hf1bcd4d5g10f4g5762g8531g0ec19aca71de" version="1">You gain Cavern Leap: twice per short rest, jump up to 9m as a bonus action.</content>
+  <content contentuid="h2ff20b4cg4cb4g5aceg8cbaga49a7d4d4cc2" version="1">Shadow Veil</content>
+  <content contentuid="h9c7d9eedgd55cg5a3eg9b15gbb108161a449" version="1">While you're Lightly or Heavily Obscured you resist Bludgeoning, Piercing and Slashing damage.</content>
+  <content contentuid="heb52b095g7a9fg5ac3gb9a2g334423093098" version="1">Shadowy Retreat</content>
+  <content contentuid="hff048aa7g7b85g5b52ga4f8gd70767636a7a" version="1">You gain Shadowy Retreat: twice per short rest, while Lightly or Heavily Obscured, Disengage as a bonus action and turn Invisible until you attack or cast a spell.</content>
+  <content contentuid="h97d9a7b3g3150g5576ga715gfcb0ee14cec5" version="1">Phantasms</content>
+  <content contentuid="h141b2ed8gf443g5ca0ga497g25bd263f21d7" version="1">You gain Phantasms: as a bonus action, two illusory copies of you appear, like Mirror Image. Each one gives +3 Armour Class and pops when an attack misses you. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hf3cee5b4gb249g51cdg9c9dg74575eccba61" version="1">Phantasms</content>
+  <content contentuid="hffb269bdg8568g5f94g87ebg85c2d0eb57c7" version="1">Add Phantasms to your trophy rack (Heart). You gain Phantasms: as a bonus action, two illusory copies of you appear, like Mirror Image. Each one gives +3 Armour Class and pops when an attack misses you. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h6db915aeg8480g5062g9539g05db12142e48" version="1">1d6 piercing, Con save or Blinded until the end of its next turn</content>
+  <content contentuid="hca4c8fb9gb425g5589ga8c3g95303e6cb3a8" version="1">Engulfing Bite</content>
+  <content contentuid="hdae8d54cgb44eg54a5gaf9bg37141aefa765" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Blinded until the end of its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="he6c2ad9fg0961g5c18g8544g8de94d43ba35" version="1">Engulfing Bite</content>
+  <content contentuid="h3e0b413cgf87fg5413gb4c3ga4c269a0ea33" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Blinded until the end of its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h78076bf9gded9g5f36gaa6agb5bd083c4e8f" version="1">Engulfing Bite</content>
+  <content contentuid="h934fa814gbfbag56b3g8ce2g134a9e84b012" version="1">Add Engulfing Bite to your trophy rack (Jaws). After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target makes a Constitution save or is Blinded until the end of its next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h283683f9g377bg5bb4g8af2g90132717d065" version="1">Devour Intellect</content>
+  <content contentuid="he0389b55g1610g5c79g99edg9d91e8e725c3" version="1">You gain Devour Intellect: touch a creature next to you. It makes an Intelligence save or is Stunned for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hdab33673g55cag5dbfg94e9g15c48769d253" version="1">Devour Intellect</content>
+  <content contentuid="h2c47d522gc134g54a6g8cdcg5285c0c03e4f" version="1">Add Devour Intellect to your trophy rack (Heart). You gain Devour Intellect: touch a creature next to you. It makes an Intelligence save or is Stunned for 1 turn. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h916da2c1gd87dg5b08gac7cgc8bf5a9e51dd" version="1">Brain Carapace</content>
+  <content contentuid="h8c30a35eg0c4cg5f77g87a5gf197d0defc84" version="1">You resist Psychic damage.</content>
+  <content contentuid="h3fe38be4g803bg5f60ga8ccgf63dab7bd99a" version="1">Brain Carapace</content>
+  <content contentuid="hbe190dcdg2956g53bag8c0agc82573c0e327" version="1">Add Brain Carapace to your trophy rack (Hide). You resist Psychic damage.</content>
+  <content contentuid="h5e5c0a69g2feag57d3g801bg8535cc988cf8" version="1">1d8 slashing + unarmed, Con save or Frightened for 1 turn, frozen in place</content>
+  <content contentuid="hda42e11bg7702g5053gaa4fgbbb55ebaab77" version="1">Meenlock Claws</content>
+  <content contentuid="hb07976f1g5204g5b0eg9f59gc33605705c97" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Frightened for 1 turn, frozen in place. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hbb1f8415g521dg522dgb1f5gb958df1d8367" version="1">Meenlock Claws</content>
+  <content contentuid="hfae11285g07cfg5871g9ef5ga6a6c39c28e1" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Frightened for 1 turn, frozen in place. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h25faecadg4565g554bg9e1cge985b3a7df8d" version="1">Meenlock Claws</content>
+  <content contentuid="h1d5a215eg97bag5acagb088ga25316f4d03e" version="1">Add Meenlock Claws to your trophy rack (Claws). Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Constitution save or is Frightened for 1 turn, frozen in place. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="ha082d96ag5cfdg5c3ag8ab1g2f8929ba4a69" version="1">Shadow Teleport</content>
+  <content contentuid="h9e4330d0gb717g59cfgaac4gc399308dfcf5" version="1">You gain Shadow Teleport: as a bonus action, teleport up to 16m to a spot that's Lightly or Heavily Obscured. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h9fe854e3gce43g5c9cg8434g55aed9c41802" version="1">Shadow Teleport</content>
+  <content contentuid="h426b9b85g37e5g5b05gb18fg06b6fcaa5567" version="1">Add Shadow Teleport to your trophy rack (Heart). You gain Shadow Teleport: as a bonus action, teleport up to 16m to a spot that's Lightly or Heavily Obscured. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="hc08861f2ge893g5023gaf9fg6609b7910720" version="1">Eye Ray</content>
+  <content contentuid="h809f5ebcg5a98g5350g98c1g3aa0ee74a9c6" version="1">You gain Eye Ray: an action, one ray at a creature within 18m. Paralyzing Ray: Constitution save or Paralyzed for 1 turn. Fear Ray: Wisdom save or Frightened for 2 turns. Wounding Ray: 3d10 necrotic damage, half on a Constitution save. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h3953d28dg8aa3g5ac4gbeebgd9d993ab690c" version="1">1d8 piercing, the target has Disadvantage on saving throws against you until the end of your next turn</content>
+  <content contentuid="hbb72e055g6700g5dceg8af4g7bc5d58a7258" version="1">Gazing Bite</content>
+  <content contentuid="h75ff5ba6g3564g566ag86bfg844d8a807b47" version="1">After you hit with a melee attack, you can bite as a bonus action for [1] (magical). Uses Strength or Dexterity, whichever is higher. The target has Disadvantage on saving throws against you until the end of your next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hf2f80c7cge548g5451ga4b4g711c9b6ecd45" version="1">Gazing Bite</content>
+  <content contentuid="he13eef9bg8d17g569cga8d7g7f26c96f0f83" version="1">After you hit with a melee attack, you can bite as a bonus action. Uses Strength or Dexterity, whichever is higher. The target has Disadvantage on saving throws against you until the end of your next turn. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="hdf3fb42dgc6d5g52c6gac5cgfc8674db8b1f" version="1">Paranoia</content>
+  <content contentuid="h0e003c96g42feg5a3cga24cgb4d3dd928cf4" version="1">You can't be Surprised, and you have Advantage on saves against being Stunned, Paralyzed or Frightened.</content>
+  <content contentuid="h14bedd60g4a58g5ec0g8d90g43d623d716f7" version="1">1d12 slashing + unarmed, Dex save or catches fire</content>
+  <content contentuid="h6f3a6338gc5f0g52c5gac9cg0d4944734b08" version="1">Red Talon</content>
+  <content contentuid="h43e3bb17g42b6g5e27gaaf8g3d4dadb6505e" version="1">Claw an enemy for [1] (magical) on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Dexterity save or catches fire. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect.</content>
+  <content contentuid="h658bc9e4g6891g5782gacb5g31f2f704a3d4" version="1">Red Talon</content>
+  <content contentuid="h607f4d08g0256g53b3g9bbagdef16bf988a3" version="1">Your claws add their die on top of your unarmed strike damage. Claws are unarmed attacks, so gear and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or Dexterity, whichever is higher. Not while holding a shield. The target makes a Dexterity save or catches fire. Only your first claw, bite or Barbed Shots hit each turn carries its extra effect. While you wear it you have Advantage on Sleight of Hand checks: a dragon knows gold.</content>
+  <content contentuid="h7f691b0bg81d5g5b2agb7cegbbb40ca1cd91" version="1">Red Scales</content>
+  <content contentuid="he488e5f7g419dg5620gb22bg1ca1d815224b" version="1">You resist Fire damage. When a melee attack hits you, the attacker takes 1d6 fire damage.</content>
+  <content contentuid="he44f3e98g3262g56adg9287g4ec47267461b" version="1">Dread Sense</content>
+  <content contentuid="h94186fb5gadd7g5fb7gb963g75f759706511" version="1">You have Advantage on attack rolls against Frightened creatures within 9m.</content>
+  <content contentuid="h8c2ee658gb003g5e39g9605g3ad76ab3f933" version="1">Fire Breath</content>
+  <content contentuid="h415ebc62gcb53g5b97g848fge56f0507ed29" version="1">You gain Fire Breath: breathe fire in a 9m cone. Everything in it takes 6d6 fire damage, half on a Dexterity save. Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h8294a439g2777g5c8dga308gdd44cee001df" version="1">Jaws Ready</content>
+  <content contentuid="h4d95c1b3g2b1bg5604g97bbg32bc6636ab2d" version="1">You hit in melee this turn and can bite as a bonus action.</content>
+  <content contentuid="h025344dbg411cg5b60gbc5fg756dd096f90b" version="1">Trophy Effect Spent</content>
+  <content contentuid="h87e274f0g846dg5a90g9ff4g788c6c97254e" version="1">Your claws, bites and Barbed Shots already carried an extra effect this turn.</content>
+  <content contentuid="h462149dfgc301g5514g96cdgaef590535fab" version="1">Still Warm</content>
+  <content contentuid="hb0e8b23agd797g5ee2gbbf4gf4297bd964c7" version="1">Your claws carry their extra effect on every hit.</content>
+  <content contentuid="hb67fb45fgb5fbg54b1g811fg5a4fc41d3122" version="1">Your bites carry their extra effect on every hit.</content>
+  <content contentuid="h83d416a0gc2b4g5293g84fcgb1cb7782373d" version="1">+2 Armour Class.</content>
+  <content contentuid="ha46e2149g810ag5724gb108gba31124908fd" version="1">Your movement speed is doubled.</content>
+  <content contentuid="hc2aea4dagc742g5509ga685gbf31d1b38ff2" version="1">You score a critical hit on a 19 or 20.</content>
+  <content contentuid="h628ddd7dg3dbbg5d03g9becg509741251bdd" version="1">One use of your Heart trophy without spending a charge.</content>
+  <content contentuid="hf60a87b9ga570g53efgb658g11e0d92638d9" version="1">Phase Step</content>
+  <content contentuid="h23990f65ge78ag5a82g9924gd0fc0115fedb" version="1">Blink through the Ethereal like a phase spider and reappear up to 9m away.</content>
+  <content contentuid="hd4557cfbged70g55fag9970g02b6b1548d00" version="1">Ethereal Stride</content>
+  <content contentuid="h09100be5gb5fcg564bg9841g68bf967522f3" version="1">Step through the Ethereal like the matriarch and reappear up to 9m away.</content>
+  <content contentuid="he7c625f8gb3a4g5fa3gbf05gd2a0e2139a3f" version="1">Ettercap Web</content>
+  <content contentuid="h71bef296g1013g5257g90abgb832c044b834" version="1">Spray sticky webbing over an area, like the Web spell.</content>
+  <content contentuid="hfa960806gc600g5f33gb2f5g87755c9c8c8b" version="1">Scuttle</content>
+  <content contentuid="hfb7f5008ga8eag5ed6ga4e2g3ba2cc31c826" version="1">Leap like a giant spider, up to 9m, onto ledges and high ground.</content>
+  <content contentuid="hdc8cc3ecg4788g5f9fg9f5dg93223b24fd10" version="1">Pack Howl</content>
+  <content contentuid="h9c8f5e81gd4fbg5990gb9cege11653dd53c1" version="1">Howl to your allies within 9m: they add 1d4 to attack rolls for 2 turns.</content>
+  <content contentuid="h40e6cd72g01acg5f42g8e76g2871c2841f56" version="1">+1d4 to attack rolls.</content>
+  <content contentuid="h8856e478g3a87g5fd9ga7c1g673048587596" version="1">Alpha Howl</content>
+  <content contentuid="h79c9d613g6452g5a34gb510g50883a42117a" version="1">Enemies within 6m make a Wisdom save or are Frightened for 1 turn.</content>
+  <content contentuid="h24f562fbg2918g521cgaf0dgd0660d56462d" version="1">Honey Feast</content>
+  <content contentuid="h422ffdd1g1122g56b2gb69aga13aac31d296" version="1">Gorge on honey like a black bear: heal [1] and end Poisoned on yourself.</content>
+  <content contentuid="hbabc2c28gb990g5ee9gb308g7a89f740a387" version="1">Maul</content>
+  <content contentuid="h053bef2egb3d2g5702g8b36gc5c544e75f9b" version="1">Strike twice like a cave bear, [1] each. After the first hit the target makes a Strength save or is knocked Prone.</content>
+  <content contentuid="h5d65329eg4375g5695g8f29g6b646366e0c7" version="1">Distract</content>
+  <content contentuid="h3ca2f3begda5dg52c9ga923g43885a810d69" version="1">Caw and flap at a creature within 9m. It has Disadvantage on its attacks until the end of its next turn.</content>
+  <content contentuid="hd50fd305ga173g5753ga003gbd1ddf4380b4" version="1">Distracted</content>
+  <content contentuid="hd86988fagb66eg5071g8809g0430cb92f7ec" version="1">Disadvantage on the next attack roll.</content>
+  <content contentuid="h5ee6f432ge02cg52cag995dgcfdddd5e2bd6" version="1">Disadvantage on attack rolls.</content>
+  <content contentuid="hed2d8b83ga722g5f02g9b95ge1e13bd30b7d" version="1">Take Wing</content>
+  <content contentuid="hdcb2d51cg18d9g54e8g931eg29f1106f6337" version="1">Fly up to 9m. Flying doesn't provoke opportunity attacks.</content>
+  <content contentuid="h2eb96b77g2e85g5585g934ag490d46b1fffb" version="1">Shed Skin</content>
+  <content contentuid="h85188fe4g7f04g5635g88d6gdea4a0c23170" version="1">Wriggle out of your skin, ending Poisoned, Restrained and Webbed on yourself.</content>
+  <content contentuid="had018f56gce4fg5101g899ag10046834fd29" version="1">Boar Charge</content>
+  <content contentuid="hc235d663g881eg52d4ga125g0f81d21ffa40" version="1">Rush up to 6m in a line and gore an enemy for [1]. It makes a Strength save or is knocked Prone.</content>
+  <content contentuid="hf7a0651dga0eag5551gbb50g2f8054a853da" version="1">Rothe Charge</content>
+  <content contentuid="hd43590cag1ae1g5344g9e1bgf8da6d5ce67b" version="1">Hellfire Charge</content>
+  <content contentuid="h6d80748dgdf40g5226g9a01g8624955a1b07" version="1">Rush up to 6m in a line and gore an enemy for [1]. It makes a Strength save or is knocked Prone, and the ground where you stop catches fire.</content>
+  <content contentuid="h23232c4bgbf8fg552bg9b0cgc9b43c36904a" version="1">Dive</content>
+  <content contentuid="h4c21bfe7ge897g593egbc80g483dc7366da4" version="1">Jump up to 9m like a diving eagle. Your next attack this turn deals an extra 1d4.</content>
+  <content contentuid="h8889fa9cg7fb8g53d3gb475gc14787d2b073" version="1">Your next attack deals an extra 1d4.</content>
+  <content contentuid="hce324698gc040g5407g8405g30e437f64860" version="1">Hobbled</content>
+  <content contentuid="h4d452039g3a5cg5feag8511g788b233f545c" version="1">Movement reduced by 3m.</content>
+  <content contentuid="h7f5a85bcged15g5d54g918dge44855afd891" version="1">Pinned</content>
+  <content contentuid="h91425da0g104eg53a7g956bgaff18fe97b0c" version="1">Can't move.</content>
+  <content contentuid="h1b6587f1ga804g574fga6ffgfa3a751cf83c" version="1">Dug In</content>
+  <content contentuid="hd292fb49g3846g5f37g9b28gcc22f25eea5a" version="1">Can't be knocked Prone or pushed until you move.</content>
+  <content contentuid="hf6f82db5g8d6fg5b01ga77dgd0c8a13bdf2a" version="1">Rampage</content>
+  <content contentuid="h603a4584g21c4g5bb2gb40cg1499ec5f3a1a" version="1">4.5m more movement and an extra bonus action this turn.</content>
+  <content contentuid="h36e4887fgd2d0g58d9gb1f5g04a47fa1ee0a" version="1">Chicken Heart</content>
+  <content contentuid="hd5d3f81dgc566g56bfg9964gb07fd078f40a" version="1">Disengaged: moving doesn't provoke opportunity attacks.</content>
+  <content contentuid="hef8cc675g81e1g5626gbe27g791dcc650129" version="1">+1d4 acid</content>
+  <content contentuid="hcd3694ecg83deg58b2gb089gb3009ea7bb4a" version="1">+1d4 piercing</content>
+  <content contentuid="h2f54c1f1gff05g51abg9282gefa1e17b385d" version="1">+1d4 poison</content>
+  <content contentuid="hbe67cc15gadfeg5585ga828g77888b24b4f4" version="1">+1d4 psychic</content>
+  <content contentuid="ha9301818g27aeg5ff5gae81g68dedec36280" version="1">Knocked Down</content>
+  <content contentuid="h3c248760ga1adg5a1egbdc6g8f5d04cdb884" version="1">Wary</content>
+  <content contentuid="hbaaa4a30g7d45g59fcg9b6ag741a833eeaef" version="1">Got back up from a Skinwalker's knockdown. That Skinwalker can't knock it Prone again until their next turn.</content>
+  <content contentuid="h40bcbc7fgcfc9g551eg958egf6236cf18c34" version="1">Held</content>
+  <content contentuid="h863f0d12g4acfg5deagb3e8g6c909f1b689d" version="1">Caught in a hound's jaws. Can't move.</content>
+  <content contentuid="h307becbeg8121g5f58g99e0gd68bda676650" version="1">Gaping Wound</content>
+  <content contentuid="ha5d85105gad86g5d2bgb5e7g41695fdd73d4" version="1">Takes [1] damage at the start of each turn, and healing doesn't close it. Counts as Bleeding. Disadvantage on Constitution saving throws.</content>
+  <content contentuid="h49799045gd8f4g5dd4gb491g42a74df60b88" version="1">Stuck in Silk</content>
+  <content contentuid="h9b302d6eg285cg5590g9671g1f6460f177c3" version="1">Can't move.</content>
+  <content contentuid="ha0f2f4a5gda25g5358g9d3ag0b2f6e0d0774" version="1">Herd</content>
+  <content contentuid="hdab727a2g33eag5c03gbef6gd471caefba68" version="1">An ally is close by: +1 Armour Class.</content>
+  <content contentuid="h0333ff21g7666g5022g91b8gc8666538f628" version="1">Dive from Above</content>
+  <content contentuid="h9e9e749egd997g5788gbccag88aaf92a8b7e" version="1">Advantage on your next melee attack this turn.</content>
+  <content contentuid="hb48f59e1g1af6g58a4g8067g0b1c4f23bc6f" version="1">Paranoia: Shook It Off</content>
+  <content contentuid="h266735e1g7791g5eaega77ag8c34839e8abe" version="1">Failed the save, rolled again with Paranoia and made it.</content>
+  <content contentuid="h6be8d4adg2ee9g555bg8df2g179d716cdfbd" version="1">Early Riser</content>
+  <content contentuid="h6614d305g6ec7g5a4eg82e1g2f96204e133c" version="1">Rending Hug</content>
+  <content contentuid="hdba5c709g9471g5ff4ga314gdb57740adbbe" version="1">Crush a creature next to you in an owlbear's hug. It makes a Strength save or is Restrained for 1 turn.</content>
+  <content contentuid="h05cf14dagf0cfg5de2gb5c3g7a17df309e4a" version="1">Run Down</content>
+  <content contentuid="h1deb1134g1953g5bb6g91b2g0850ea75be5f" version="1">3m more movement this turn.</content>
+  <content contentuid="h68be2fe3gf68ag598bga7a7g567e8000b795" version="1">Deadly Leap</content>
+  <content contentuid="h8e88b003g51c2g502cgaf9bg6e3f036878bf" version="1">Leap up to 9m like a bulette. Enemies within 3m of where you land take [1] and are knocked Prone, or half the damage and stay up on a Dexterity save.</content>
+  <content contentuid="h69fec5c1ga399g56b6gb12egb90ad2bac686" version="1">Gore Charge</content>
+  <content contentuid="he4aa203bg3cc5g5dfag9413gdf9b8dba70dc" version="1">Rush up to 6m in a line like a minotaur and gore an enemy for [1]. It makes a Strength save or is pushed 3m and knocked Prone.</content>
+  <content contentuid="hab45c860g6bacg50bfg8ed1g6ab02eb69f27" version="1">Reckless Fury</content>
+  <content contentuid="h49a67edfg5131g5c87g8bdfgb3d1775618b8" version="1">Roar and throw caution away: Advantage on your attacks until your next turn, but attacks against you have Advantage too.</content>
+  <content contentuid="ha6e45676g51ecg5ed6ga4a3g46707ae32c8e" version="1">The next attack against you has Disadvantage.</content>
+  <content contentuid="h03cf04a5gb984g5acaga0cegc70b7814aaf4" version="1">Shadow Blend</content>
+  <content contentuid="h2e5a1a37g40a0g58a9gad61ga5f2f5f9eb7d" version="1">Melt into the shadows like a shadow mastiff: Invisible while you stay in darkness, until you attack.</content>
+  <content contentuid="ha411f522gd46bg5793g9ec5g6752e5f50714" version="1">Disguise</content>
+  <content contentuid="h9504df64g92aeg5c92ga756ga1723074353e" version="1">Pass for a chest, like a mimic. You're Invisible until you attack or cast a spell, and the first attack out of it deals an extra 2d6.</content>
+  <content contentuid="h70c9c1cfg7579g5789gb985g1eb72c14b142" version="1">Passing for a chest. Invisible until you attack or cast a spell, and that attack deals an extra 2d6.</content>
+  <content contentuid="hc99585a3gde4fg50ffg9bdbge384333692f1" version="1">Fed on a spell: temporary hit points.</content>
+  <content contentuid="h646239abg5392g5a12gb5abg0b7bcfeb7fe4" version="1">Venom Spit</content>
+  <content contentuid="h19fba88cg0609g5372gb57dg92887cfa18d1" version="1">Spit venom in a creature's eyes. It makes a Constitution save or is Blinded for 1 turn.</content>
+  <content contentuid="h7403e9b0g3a69g5316g9077g91ef1c164b69" version="1">Displacement Strike</content>
+  <content contentuid="h42baddfagfe1fg552agb294g8a6097f68035" version="1">Teleport yourself and a creature within 3m to a spot up to 18m away and leave an illusory displacer beast behind for 3 turns that breaks on the first hit. The creature makes an Intelligence save, taking [1] on a failure or half as much on a success.</content>
+  <content contentuid="h9c9e7cacg42b9g54a2gbb4dg9d6dbf85167e" version="1">Decoy</content>
+  <content contentuid="h720ffcc8g2d6fg5689gb955g7633264c7582" version="1">An illusion. The first hit breaks it.</content>
+  <content contentuid="h8f5e3f81gfe32g5fa2g9a18g0ee95e90cfbd" version="1">Faceless Guard</content>
+  <content contentuid="h83e35983g4e36g5c93gbfdcgc5b5bed0e798" version="1">Put yourself in the way of an attack on an ally next to you, like a merregon. The attack has Disadvantage.</content>
+  <content contentuid="h3662c2fcg829fg5841gad32gf11f12259131" version="1">Brood Mother</content>
+  <content contentuid="hc182b707g8c01g5748ga1abg90f8c2ea4275" version="1">Call 2 spiderlings to your side. They fight for you for 3 turns.</content>
+  <content contentuid="hcbd62ee7g5f86g5e00g85eag69c888b5cd48" version="1">Become the Beast</content>
+  <content contentuid="h7f0c26bcg1fb6g55ddg8207g36319ff1a5f3" version="1">Let your trophies take over for 3 turns: claw and bite attacks roll one extra damage die, you gain temporary hit points equal to your Ranger level that last until the form ends, and your Heart trophy recharges.</content>
+  <content contentuid="h7e503c62gf7cag5d68gb700gbf729d4d765d" version="1">Claw and bite attacks roll one extra damage die.</content>
+  <content contentuid="h3440d29eg32a2g568egba75g4ecaf74aef5d" version="1">Beast Hide</content>
+  <content contentuid="h58abc9b7g2fddg58abg9a5agaad99bac7565" version="1">Temporary hit points from Become the Beast.</content>
+  <content contentuid="hd5a6365cg1510g5d7dg9f46gf5325f75699b" version="1">Frenzy Musk</content>
+  <content contentuid="ha6e4adc7g9422g55afg9dcfg40e81cc5fbb8" version="1">Drench yourself in the Colossa's musk and go into a frenzy: you resist all damage except Psychic for 2 turns.</content>
+  <content contentuid="hc731954ag4f9bg5564gb888gc847c90f1498" version="1">Resistant to all damage except Psychic.</content>
+  <content contentuid="h0cba6aa3gee5ag5673gbad3g28be305bc83c" version="1">Colossa Pounce</content>
+  <content contentuid="h9ffb029age8f3g5240ga734g80b06d98a0a4" version="1">Leap up to 6m onto a target like the Colossa. Enemies within 3m of where you land make a Strength save or are knocked Prone.</content>
+  <content contentuid="hfba8a061g8fa2g5b9eg95adgcd74f1be79e0" version="1">Mammon's Hold</content>
+  <content contentuid="hfe506bb5gddbfg534cg88d0g1318bfcc5de6" version="1">Touch a creature with Mammon's blessing. It makes a Constitution save or turns to gold for 1 turn: it can't move or act, and resists all damage.</content>
+  <content contentuid="heca5e69ag2ef5g504dga520g86342d6fabcd" version="1">Gilded Charge</content>
+  <content contentuid="he941f952g97d6g570ag9a20gedb45bd738c9" version="1">Charge up to 9m in a line like Mammon's minotaurs, goring everyone in the way for [1]. Each one hit makes a Strength save or is pushed 3m and knocked Prone.</content>
+  <content contentuid="h724c0c1bg6e2dg5ca3g9aa9g212617c49009" version="1">Cavern Leap</content>
+  <content contentuid="h033cc346g4930g508agae18ge0e60b1990f7" version="1">Leap up to 9m like the ancient hook horror.</content>
+  <content contentuid="h9df3ef8eg31cag5b4ag90c5g559172b522bc" version="1">Lightly or Heavily Obscured: Resistant to Bludgeoning, Piercing and Slashing damage.</content>
+  <content contentuid="h2dc8f053g41a8g5e50gb9e3gf1e92b414a41" version="1">Blindsight</content>
+  <content contentuid="h6e0b001bg990cg5433g9a48g1838c69e173a" version="1">Invisible enemies within 3m make a Dexterity save or are revealed.</content>
+  <content contentuid="h577642a8g6d07g5fd9gb4d6gbb0d5c45905a" version="1">Invisible enemies within 6m make a Dexterity save or are revealed.</content>
+  <content contentuid="hfd7e5b46g4660g5b7ag80eag8971c6fc285e" version="1">Web Sense</content>
+  <content contentuid="h89333e23g4f5ag51cbgbc44gbafe08dcae8b" version="1">Invisible enemies standing in a web within 18m make a Dexterity save or are revealed.</content>
+  <content contentuid="he03c7c4bgb47cg54bfgb275g44c36759dd99" version="1">You and allies within 9m can't be Surprised.</content>
+  <content contentuid="h93d1a499g4797g5af6g8adcg3737a3d9bfb5" version="1">A Skinwalker's pack sense: can't be Surprised.</content>
+  <content contentuid="ha24fdff6g36e2g5804g8e4cge7586a0c6867" version="1">Shadowy Retreat</content>
+  <content contentuid="h719046d7g8204g5017g9da2g686024ddd861" version="1">Slip back into the shadows like the alpha mastiff: Disengage and turn Invisible until you attack or cast a spell. Only while Lightly or Heavily Obscured.</content>
+  <content contentuid="hb1b2237fg054cg567eg9ee3g9e0e31e10939" version="1">Invisible until you attack or cast a spell.</content>
+  <content contentuid="h20f19b19gd3d5g5fe2gb299gd130f5183549" version="1">Phantasms</content>
+  <content contentuid="hc2ca5d14g46f5g5de7g8509gdf990e294c6b" version="1">Two illusory copies of you appear, like a cloaker's phantasms. Each gives +3 Armour Class and pops when an attack misses you. They last 10 turns.</content>
+  <content contentuid="h5543324fg5f09g52f6gb200g5845f0a26618" version="1">Devour Intellect</content>
+  <content contentuid="h17ca4076gff21g5b62g811ag17bbcabb7052" version="1">Grab at a creature's mind like an intellect devourer. It makes an Intelligence save or is Stunned for 1 turn.</content>
+  <content contentuid="h4676e0dfgd3efg5ec1ga2a8g58846196fa21" version="1">Shadow Teleport</content>
+  <content contentuid="h4b5e6100g1574g5471g8321gda14188ca65e" version="1">Slip into the shadows like a meenlock and step out of others up to 16m away. Only lands somewhere Lightly or Heavily Obscured.</content>
+  <content contentuid="hcd2429d2g3967g58f1gbac3g66073ba1fc49" version="1">Paralyzing Ray</content>
+  <content contentuid="hd10cf685gf926g502cg828ag900995b97640" version="1">The target makes a Constitution save or is Paralyzed for 1 turn.</content>
+  <content contentuid="hd8a0e28fg9eabg526dg94dfgbed8bfbbe42f" version="1">Fear Ray</content>
+  <content contentuid="h652d0ac0g1257g59b9ga81cg9da77c14ebc7" version="1">The target makes a Wisdom save or is Frightened for 2 turns.</content>
+  <content contentuid="ha3be2a2fg939cg56b5gad35g4db54fa4f2a2" version="1">Wounding Ray</content>
+  <content contentuid="hb43b507eg0198g5d6ega4b2g2a9b5f31eebe" version="1">The target takes [1], half as much on a Constitution save.</content>
+  <content contentuid="h74fa87ffg1e4bg581dgac48g350c9fafe796" version="1">Eye Ray</content>
+  <content contentuid="hedd2cfc8g2aa8g5703gb350gd869e5510cc5" version="1">Fire one of a spectator's eye rays at a creature within 18m: paralyze, fear or wound it.</content>
+  <content contentuid="h9fba156egff21g51daga827gbb54d2ba23b5" version="1">Gazed</content>
+  <content contentuid="hee3f5492gc4bfg5d3bga22agba048f0e918f" version="1">Disadvantage on saving throws against the Skinwalker who bit it.</content>
+  <content contentuid="h298d80eegb11fg5890gafd0gf263923ceec4" version="1">Fire Breath</content>
+  <content contentuid="hec58ca45g102dg5d3egbcb8gbb3bb73f44c0" version="1">Breathe fire like Qudenos in a 9m cone. Everything in it takes [1], half as much on a Dexterity save.</content>
+  <content contentuid="h60928501gde51g505egbc1bgf73656dc8b65" version="1">Harvest refund</content>
+  <content contentuid="h4bf986ecg1ebbg56bdg93e9g36ae008cbb7f" version="1">Heart refill</content>
+  <content contentuid="ha98fa92ag9eb1g5c1bgbeb3geae7d35a3a5f" version="1">Harvest</content>
+  <content contentuid="hde3b0c5fg37beg59d2g8729gcd67fbabe2c5" version="1">Take one trophy from a beast or monster that died this fight or in the last 3 minutes. Each body can only be harvested once, and only offers the parts it has.</content>
+  <content contentuid="h5864e442g58b8g5bfcga1e6g5da12471a2ae" version="1">Trophy Rack</content>
+  <content contentuid="h4e1c356fgb7f1g5bdagac72g978866695ab5" version="1">Look over your trophies and choose which ones to wear. Outside a fight you can change them any time.</content>
+  <content contentuid="h95954ef6g2cadg5508gb4feg19f31970c802" version="1">Harvest</content>
+  <content contentuid="h02727a87g9256g5278ga3e1g8a541821b919" version="1">As a bonus action, take a trophy from a beast or monster that died recently. You pick which part from what the body has. Only beasts and monsters count: nothing humanoid that can talk, no undead, and the meenlock is the only fey.</content>
+  <content contentuid="h2e174984g9a29g5b71g94f7gab743f3bdfcd" version="1">Trophy Rack</content>
+  <content contentuid="hdcb1cebcg53f9g5ae3gbdf3g7797f9533b05" version="1">Your trophies go in a rack with no size limit. Outside a fight you can wear any of them, one per slot (Claws, Jaws, Hide, Senses, Legs, Heart): 2 at level 3, 3 at 5, 4 at 7, 5 at 9, 6 at 11.</content>
+  <content contentuid="h8905f915g38a5g5c05g8ea2gdee3ee5f1451" version="1">First Hunt</content>
+  <content contentuid="h26fad4efgfaf4g58e6g99adgf704bb862a3b" version="1">You start with two trophies from common beasts. Anything better you have to harvest.</content>
+  <content contentuid="heb1b86a0gec3bg57e0g8f14g4dca405d14bd" version="1">Hunter's Tally</content>
+  <content contentuid="h42f3c7ccg1770g5c9fgb48bg219f2433b227" version="1">Your claw and bite attacks count as magical. With 10 different trophies in your rack they get +1 to hit and damage, +2 at 20, +3 at 30.</content>
+  <content contentuid="h762a1ae9g5d21g52b2gbec9gdcea27751123" version="1">Barbed Shots</content>
+  <content contentuid="h5e615cb8gb6c2g5c85gb519g1de93d096107" version="1">When you hit with a ranged weapon attack, the hit also carries the extra effect of your worn Claws or Jaws trophy. Only one extra effect lands per turn, shared with your claw and bite attacks.</content>
+  <content contentuid="hd1572b90g88dbg5f3fga8eegbfff40e6b103" version="1">Fresh Kill</content>
+  <content contentuid="h9742369fgfb60g5455g97cdga038fa7c39d7" version="1">Once per short rest, when you Harvest during a fight you can put on a trophy from that body straight away: the new one, or one you already have from that creature.</content>
+  <content contentuid="h15bba36dgb362g5cf4g9da3ga0dd11879acd" version="1">Hunter's Memory</content>
+  <content contentuid="ha12cac84gc59cg5780g8b5bgc898c32e2832" version="1">You remember the beasts you hunted before: pick two more trophies for your rack.</content>
+  <content contentuid="ha7020b67g020dg587eg9141g773e5c51071d" version="1">Apex Predator</content>
+  <content contentuid="h2ccc6a70g2755g5f53gabb6g24280862021c" version="1">You can wear a second boss trophy.</content>
+  <content contentuid="h64b20da5gcc4bg5beegab9dg4c13e6b49cb6" version="1">Become the Beast</content>
+  <content contentuid="hcd5d10ccg7aaag548fg85eeg440c0614219f" version="1">Once per short rest, as a bonus action, let your trophies take over for 3 turns: claw and bite attacks roll one extra damage die, you gain temporary hit points equal to your Ranger level that last until the form ends, and your Heart trophy recharges.</content>
+  <content contentuid="h8dfb240ag8f5dg5e55g9f20g1a8747080046" version="1">Perfect Predator</content>
+  <content contentuid="h7e22876egd3ddg5d1ag91fdg2ad1f84d8110" version="1">Every trophy damage die is one size bigger (d4 to d6 up to d12) and Armour Class hides give +2. Still Warm: for 3 turns after Fresh Kill, the trophy you put on is stronger. Claws and Jaws carry their extra effect on every hit, Hide gives +2 Armour Class, Legs double your movement speed, Senses score a critical hit on a 19 or 20, and Heart gives one use without spending a charge.</content>
+  <content contentuid="h43157835gc3fdg5c62ga29dg75901244f0ad" version="1">Endless Hunt</content>
+  <content contentuid="he39670acg8525g50d5g92a0gc63c34cf4c2d" version="1">Become the Beast lasts 5 turns.</content>
+  <content contentuid="h1c041faage7aag5131gbfa1g4836a4175c7a" version="1">Strong Heart</content>
+  <content contentuid="hac20d6ddgb0dag584agb834gd216dbc18e10" version="1">Your Heart trophy has 2 charges instead of 1. They all come back on a short rest.</content>
+  <content contentuid="hbf4db9dagc3feg5528g9feag52e16d052294" version="1">Stronger Heart</content>
+  <content contentuid="h39d4aae9g9dd7g538eg90a2ge678c8d384b5" version="1">Your Heart trophy has 3 charges. They all come back on a short rest.</content>
+  <content contentuid="h0bf0867cg0387g5959gbb6dg652ff3f1449a" version="1">Mighty Heart</content>
+  <content contentuid="h6e15e4afgd55bg5dd3g8bd9gefa74c563dfb" version="1">Your Heart trophy has 4 charges. They all come back on a short rest.</content>
+  <content contentuid="h14966039gd47bg50d7g9aadgf39fd4b8423a" version="1">Know Your Prey</content>
+  <content contentuid="h767a3fb6gcec3g5c17gb383gd1d6d6b025f2" version="1">You add 1d4 to saving throws against creatures of a type you wear a trophy from (beasts, monstrosities, fiends...).</content>
+  <content contentuid="ha2552874g2030g552bgbab2g108145f8ab0e" version="1">Feral Flurry</content>
+  <content contentuid="hfc722525gf4ffg5cf9gbbbegd1f994948e07" version="1">When you attack with your claws, you can attack three times instead of twice.</content>
+  <content contentuid="h9ef04fc2g3461g522dgb24agd034f6d45826" version="1">Hunter's Tally: +1</content>
+  <content contentuid="h1029aeb4g4052g55dbg9edcg88effa6787a4" version="1">Your claw and bite attacks get +1 to hit and +1 damage.</content>
+  <content contentuid="hd77687bcg2c7dg54fag833bg8a15074c32de" version="1">Hunter's Tally: +2</content>
+  <content contentuid="hbf0d31dag5a8eg5444ga02cge6c8c600ba4f" version="1">Your claw and bite attacks get +2 to hit and +2 damage.</content>
+  <content contentuid="hb3ee5f14g4a40g5819g9aa9g493daf686f22" version="1">Hunter's Tally: +3</content>
+  <content contentuid="h4af31735g99d3g55f5g8892gf0a92566b251" version="1">Your claw and bite attacks get +3 to hit and +3 damage.</content>
+  <content contentuid="h689dceacgf145g5dacg9db4g2f524acd01d8" version="1">Know Your Prey</content>
+  <content contentuid="hd8031bf6g0427g5b0dgb3b5g68ccce30d08a" version="1">Know Your Prey</content>
+  <content contentuid="h23b25de9g8693g5a56ga33dg878974d865a9" version="1">Know Your Prey</content>
+  <content contentuid="haf626688g806ag518dga279g9bcfb897bbd5" version="1">Know Your Prey</content>
+  <content contentuid="hd9cf4493gef49g5e3aga5c1gdbb64fb4c894" version="1">Know Your Prey</content>
+  <content contentuid="hc13838adgea66g5cf1g8b21gd1bf773e6bd1" version="1">Know Your Prey</content>
+  <content contentuid="h10cbcb78gd856g511egb9c1g593b2a4b5a6d" version="1">Skinwalkers take trophies from the beasts and monsters they kill: claws, jaws, hides, eyes, legs and hearts. Each long rest they choose which ones to wear, and fight with whatever those creatures had.</content>
+  <content contentuid="h14a817dcg7a1ag5e72g83f8g52d9e3ae37f0" version="1">Skinwalker</content>
+  <content contentuid="h28fed644g7a75g578cg9248g89e2b5efffc8" version="1">Uses of your Heart trophy's ability left before your next short rest: 1, 2 from level 7, 3 from 11, 4 from 15.</content>
+  <content contentuid="h95567068g7bc3g5917gad7fg628ae5ccc74d" version="1">Heart</content>
+  <content contentuid="hfc4ea7e5gc1c0g5897gbee1gbf9fa2a24557" version="1">Ethereal Stride uses left before your next short rest.</content>
+  <content contentuid="h13015ee5g7dd7g5790g8160gb0668c8d2f88" version="1">Ethereal Stride</content>
+  <content contentuid="h98497778gdcb8g5815ga00cge4fece8507b5" version="1">Colossa Pounce uses left before your next short rest.</content>
+  <content contentuid="h243012edg306ag5e06g90b8g728f531f3e36" version="1">Colossa Pounce</content>
+  <content contentuid="h43bd86adg2a4bg59f9g97a9gb4ccf65c0c74" version="1">Gilded Charge uses left before your next short rest.</content>
+  <content contentuid="h06361018g4b92g5ed7g9123g960fbaa9fa30" version="1">Gilded Charge</content>
+  <content contentuid="h2bf5af85g52c3g5b67gac9dg74df4a351f56" version="1">Cavern Leap uses left before your next short rest.</content>
+  <content contentuid="h4ed6947eg3acfg53cdg9a2ag978cc0968239" version="1">Cavern Leap</content>
+  <content contentuid="h9a284349g7009g56aegad29gd2030e8cc99f" version="1">Shadowy Retreat uses left before your next short rest.</content>
+  <content contentuid="h35ebbf03g5e53g52d7gb621gdee4cc36dbb1" version="1">Shadowy Retreat</content>
+  <content contentuid="h3813a10dgcd74g52efg890dg4a69d73be042" version="1">Choose two trophies to start your rack with.</content>
+  <content contentuid="h7a7ff8e0g81ceg5c07g86b4g80741987431b" version="1">First Hunt</content>
+  <content contentuid="hb7fe959fgddd3g5c64g9beagee174cf65ea6" version="1">Choose two trophies from hunts you remember.</content>
+  <content contentuid="hdc78deb4g4d92g502fg8bbaga65eb68ee164" version="1">Hunter's Memory</content>
+</contentList>

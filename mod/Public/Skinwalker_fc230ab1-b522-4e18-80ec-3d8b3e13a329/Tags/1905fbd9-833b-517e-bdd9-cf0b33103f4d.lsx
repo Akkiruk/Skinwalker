@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="Tags">
+        <node id="Tags">
+            <attribute id="UUID" type="guid" value="1905fbd9-833b-517e-bdd9-cf0b33103f4d"/>
+            <attribute id="Name" type="FixedString" value="SW_HARVESTABLE"/>
+            <attribute id="Description" type="LSString" value="Skinwalker corpse marker"/>
+            <attribute id="Icon" type="FixedString" value=""/>
+            <children>
+                <node id="Categories">
+                    <children>
+                        <node id="Category">
+                            <attribute id="Name" type="LSString" value="Code"/>
+                        </node>
+                    </children>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

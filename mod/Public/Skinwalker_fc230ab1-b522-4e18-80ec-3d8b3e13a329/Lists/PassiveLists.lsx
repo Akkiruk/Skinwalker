@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="PassiveLists">
+        <node id="root">
+            <children>
+                <node id="PassiveList">
+                    <attribute id="Name" type="FixedString" value="SkinwalkerTrophies"/>
+                    <attribute id="Passives" type="LSString" value="SW_Start_WolfJaws,SW_Start_WolfNose,SW_Start_BoarHide,SW_Start_BearClaws,SW_Start_SpiderEyes,SW_Start_HyenaLope,SW_Start_BearHide,SW_Start_HiveHide,SW_Start_SpiderJaws,SW_Start_SpiderLegs,SW_Start_OwlbearClaws,SW_Start_PhaseHeart,SW_Start_EttercapHeart,SW_Start_PackHowl,SW_Start_DireBite,SW_Start_PackAlert,SW_Start_AlphaHowl,SW_Start_Hibernate,SW_Start_Maul,SW_Start_BoarCharge,SW_Start_Relentless,SW_Start_Hellhide,SW_Start_BurningTusks,SW_Start_HellfireCharge,SW_Start_DiggingClaws,SW_Start_DigIn,SW_Start_ScavengerBite,SW_Start_Rampage,SW_Start_SmellWeakness,SW_Start_DarkPelt,SW_Start_HoundBite,SW_Start_Watchdog,SW_Start_BatEars,SW_Start_BloodBite,SW_Start_Distract,SW_Start_RavenEyes,SW_Start_EyePeck,SW_Start_TakeWing,SW_Start_ShadowEyes,SW_Start_CursedFeathers,SW_Start_EagleEye,SW_Start_Dive,SW_Start_CarrionSense,SW_Start_FilthyBite,SW_Start_SewerHide,SW_Start_ViperFangs,SW_Start_ShedSkin,SW_Start_FrogLegs,SW_Start_SlickSkin,SW_Start_CrabShell,SW_Start_Pincer,SW_Start_CatLanding,SW_Start_CatEyes,SW_Start_TressymEyes,SW_Start_TressymLanding,SW_Start_ChickenHeart,SW_Start_EarlyRiser,SW_Start_SureFooted,SW_Start_OxHide,SW_Start_TruffleSnout,SW_Start_ThickFat,SW_Start_RotheCharge,SW_Start_RotheHide,SW_Start_UnderdarkEyes,SW_Start_SpringLegs,SW_Start_PhaseFangs,SW_Start_EtherealSight,SW_Start_BladeLegs,SW_Start_BladeLimbs,SW_Start_SpiderPlates,SW_Start_EttercapClaws,SW_Start_WebWalker,SW_Start_OwlbearHide,SW_Start_RendingHug,SW_Start_Tumble,SW_Start_CubNip,SW_Start_WorgBite,SW_Start_WorgSenses,SW_Start_RunDown,SW_Start_Hooks,SW_Start_Echolocation,SW_Start_HookShell,SW_Start_GoreCharge,SW_Start_RecklessFury,SW_Start_LabyrinthSense,SW_Start_ShadowSight,SW_Start_ShadowFur,SW_Start_ShadowBlend,SW_Start_ShadowBite,SW_Start_Disguise,SW_Start_AcidMaw,SW_Start_StickySkin,SW_Start_SpellSnack,SW_Start_ArcaneHide,SW_Start_RaptorBite,SW_Start_RaptorSprint,SW_Start_VenomSpit,SW_Start_AmbushEyes,SW_Start_AcidProofHide,SW_Start_MerregonMail,SW_Start_FacelessGuard,SW_Start_Phantasms,SW_Start_EngulfingBite,SW_Start_DevourIntellect,SW_Start_BrainCarapace,SW_Start_MeenlockClaws,SW_Start_ShadowTeleport"/>
+                    <attribute id="UUID" type="guid" value="bade6c3b-e558-57a3-b50a-97fb98492c14"/>
+                </node>
+                <node id="PassiveList">
+                    <attribute id="Name" type="FixedString" value="SkinwalkerStarters"/>
+                    <attribute id="Passives" type="LSString" value="SW_Start_Pincer,SW_Start_WolfJaws,SW_Start_FilthyBite,SW_Start_HoundBite,SW_Start_SewerHide,SW_Start_ThickFat,SW_Start_WolfNose,SW_Start_CatEyes,SW_Start_TruffleSnout,SW_Start_RavenEyes,SW_Start_CatLanding,SW_Start_FrogLegs,SW_Start_ChickenHeart,SW_Start_Distract"/>
+                    <attribute id="UUID" type="guid" value="79c4494f-24f5-5824-8918-b4af37e1a9bd"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

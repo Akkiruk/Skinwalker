@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="ActionResourceDefinitions">
+        <node id="root">
+            <children>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h28fed644g7a75g578cg9248g89e2b5efffc8" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h95567068g7bc3g5917gad7fg628ae5ccc74d" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_HeartCharge"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="752c9f6b-7917-524e-9c77-e73c8bebd36f"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="hfc4ea7e5gc1c0g5897gbee1gbf9fa2a24557" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h13015ee5g7dd7g5790g8160gb0668c8d2f88" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_EtherealStride"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="d7ba1310-d386-5b74-82d6-ec7349dc270a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h98497778gdcb8g5815ga00cge4fece8507b5" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h243012edg306ag5e06g90b8g728f531f3e36" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_ColossaPounce"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="687d87d5-ce7f-57de-9201-f9ef2d9893a0"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h43bd86adg2a4bg59f9g97a9gb4ccf65c0c74" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h06361018g4b92g5ed7g9123g960fbaa9fa30" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_GildedCharge"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="46306187-da6c-5430-9d01-806ec17fa53f"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h2bf5af85g52c3g5b67gac9dg74df4a351f56" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4ed6947eg3acfg53cdg9a2ag978cc0968239" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_CavernLeap"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="36103cdf-f581-5287-99b7-eb10e7a124db"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h9a284349g7009g56aegad29gd2030e8cc99f" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h35ebbf03g5e53g52d7gb621gdee4cc36dbb1" version="1"/>
+                    <attribute id="Name" type="FixedString" value="SW_ShadowyRetreat"/>
+                    <attribute id="ReplenishType" type="FixedString" value="ShortRest"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="fc3fcfde-4c01-59a0-b737-86c8b3826cba"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
