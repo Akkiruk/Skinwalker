@@ -34,7 +34,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d10,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_SpiderJaws"
 type "SpellData"
@@ -72,7 +72,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d10,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_DireBite"
 type "SpellData"
@@ -129,7 +129,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d10,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_ScavengerBite"
 type "SpellData"
@@ -262,7 +262,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d6,Bludgeoning);DealDamage(UnarmedDamage,Bludgeoning)"
 data "DamageType" "Bludgeoning"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_PhaseFangs"
 type "SpellData"
@@ -300,7 +300,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d8,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Claws_EttercapClaws"
 type "SpellData"
@@ -319,7 +319,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d8,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_CubNip"
 type "SpellData"
@@ -376,7 +376,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d8,Piercing);DealDamage(UnarmedDamage,Piercing)"
 data "DamageType" "Piercing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_BuletteBite"
 type "SpellData"
@@ -414,7 +414,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d10,Bludgeoning);DealDamage(UnarmedDamage,Bludgeoning)"
 data "DamageType" "Bludgeoning"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 data "TargetRadius" "3"
 
 new entry "Target_SW_Bite_ShadowBite"
@@ -491,7 +491,7 @@ data "SpellSuccess" "IF(not HasStatus('SW_BEAST',context.Source)):DealDamage(1d1
 data "TooltipDamageList" "DealDamage(1d12,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_ColossaBite"
 type "SpellData"
@@ -529,7 +529,7 @@ data "SpellSuccess" "IF(not HasStatus('SW_BEAST',context.Source)):DealDamage(1d1
 data "TooltipDamageList" "DealDamage(1d12,Piercing);DealDamage(UnarmedDamage,Piercing)"
 data "DamageType" "Piercing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Claws_AncientHooks"
 type "SpellData"
@@ -548,7 +548,7 @@ data "SpellSuccess" "IF(not HasStatus('SW_BEAST',context.Source)):DealDamage(1d1
 data "TooltipDamageList" "DealDamage(1d12,Piercing);DealDamage(UnarmedDamage,Piercing)"
 data "DamageType" "Piercing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_EngulfingBite"
 type "SpellData"
@@ -586,7 +586,7 @@ data "SpellSuccess" "IF(not HasPassive('SW_PerfectPredator',context.Source) and 
 data "TooltipDamageList" "DealDamage(1d8,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_Bite_GazingBite"
 type "SpellData"
@@ -624,7 +624,7 @@ data "SpellSuccess" "IF(not HasStatus('SW_BEAST',context.Source)):DealDamage(1d1
 data "TooltipDamageList" "DealDamage(1d12,Slashing);DealDamage(UnarmedDamage,Slashing)"
 data "DamageType" "Slashing"
 data "UseCosts" "ActionPoint:1"
-data "RequirementConditions" "not HasShieldEquipped(context.Source)"
+data "RequirementConditions" "not HasShieldEquipped(context.Source) and (not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) and not WieldingWeapon('Twohanded',false,false,context.Source)))"
 
 new entry "Target_SW_PhaseStep"
 type "SpellData"

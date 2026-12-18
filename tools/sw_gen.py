@@ -634,6 +634,8 @@ PREDATOR = "HasPassive('SW_PerfectPredator',context.Source)"
 MONK_DEX = "HasPassive('MartialArts_DextrousUnarmedAttacks',context.Source)"
 HEART_LINE = "Uses a Heart charge: 1 per short rest, 2 from level 7, 3 from 11, 4 from 15."
 BEAST = "HasStatus('SW_BEAST',context.Source)"
+FREE_HAND = ("(not WieldingWeapon('Melee',false,false,context.Source) or (IsOffHandSlotEmpty(context.Source) "
+             "and not WieldingWeapon('Twohanded',false,false,context.Source)))")
 
 def bigger(sides):
     return min(sides + 2, 12)
@@ -695,9 +697,10 @@ for trophy in TROPHIES:
                        + f";IF(not {MONK_DEX}):DealDamage({dex_topup},{trophy['dmg']},Magical)")
             desc = (f"Claw an enemy for [1] on top of your unarmed strike damage. Claws are unarmed attacks, so gear "
                     f"and feats that boost unarmed attacks boost them too. Works with Extra Attack. Uses Strength or "
-                    f"Dexterity, whichever is higher. Not while holding a shield. {rider_text}")
-            # the designer's nerf: claws and a shield together got a ranger to AC 26
-            fields = {"UseCosts": "ActionPoint:1", "RequirementConditions": "not HasShieldEquipped(context.Source)"}
+                    f"Dexterity, whichever is higher. Needs a free hand, and not while holding a shield. {rider_text}")
+            # the designer's nerf: claws and a shield together got a ranger to AC 26. and a claw needs a hand to
+            # swing it: two weapons or a two-hander means no claws
+            fields = {"UseCosts": "ActionPoint:1", "RequirementConditions": f"not HasShieldEquipped(context.Source) and {FREE_HAND}"}
             if "reach" in trophy:
                 fields["TargetRadius"] = str(trophy["reach"])
         else:
